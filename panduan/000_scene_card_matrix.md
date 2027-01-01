@@ -940,3 +940,23 @@ Metadata waktu wajib dipakai pada Scene Card terdampak:
 - B53: 21 Mei, perjalanan 07.00–sekitar 09.30/10.00, pertemuan 10.00–11.00.
 - B54: 21 Mei 11.15–13.00.
 Pertemuan Ayah–Ki pada 12 Mei adalah peristiwa off-page yang memberi Ki pengetahuan; jangan tampilkan sebagai pengetahuan Jatmika sampai MSG-016 diteruskan pada B52. Seluruh slot FIC-R. Scene Card tetap PROVISIONAL.
+
+## ROUTE-PATCH-001 — batas kontinuitas perjalanan B53/B54
+
+- **B53 / RT-007:** Jatmika berangkat dari tempat singgah fiktif di kawasan Banjarmangu pada 21 Mei 1833 pukul 07.00 dan tiba di PT-008 sekitar 09.30–10.00. Rentang 4–6 km, 2–3 jam, dan moda berjalan kaki (`MD-01`) adalah asumsi rekonstruksi fiktif, bukan data sejarah.
+- Pertemuan berlangsung 10.00–11.00. Jika Jatmika tiba pada 09.30, jangan mengisi jeda tunggu hingga 10.00 dengan kejadian atau tokoh baru tanpa keputusan adegan.
+- **B54:** slot mulai 11.15. Ada selang 15 menit setelah pertemuan B53; jangan mengasumsikan perjalanan ke lokasi lain. Pastikan lokasi B54 kompatibel dengan B53 atau buat keputusan perpindahan terpisah yang dapat diuji.
+- Jangan menambah titik antara, jembatan, penyeberangan, nama dusun/jalan, atau koordinat PT-008. PT-008 tetap lokasi fiktif tanpa padanan situs nyata.
+- MSG-002 dan MSG-001 tidak memiliki rute upstream yang dapat direkonstruksi. MSG-016 adalah relay lisan, bukan perjalanan kurir.
+
+**Status:** B53 tetap `PROVISIONAL — narrative-feasible only`; Scene Card dan audit global tidak memperoleh sertifikasi dari patch ini.
+
+
+## SCENE-CERTIFICATION-AUDIT-001 — hasil audit kesiapan Bab 1–60
+
+- Audit selesai 1 Januari 2027 terhadap 60/60 rancangan bab.
+- Hasil: `0/60 CERTIFIED`; seluruh bab tetap `PROVISIONAL`.
+- Blocker universal: belum ada pemecahan konsisten menjadi Scene Card individual `Bxx-Sxx` dengan metadata per adegan sesuai template dan gate P0.
+- Temuan P0/P1 per bab, cross-audit B01/B04/B42 dan B47–B54, serta daftar tindakan korektif terdapat pada `000_scene_certification_audit_001.md`.
+- Tidak ada perubahan kanon, waktu, lokasi, provenance, custody, pengetahuan, atau status bukti dalam audit ini. Unknown tetap unknown; RT-007 tetap rekonstruksi fiktif yang hanya lolos uji konsistensi naratif.
+- **Keputusan:** `COMPLETED — CERTIFICATION WITHHELD / 0 OF 60 CERTIFIED`.

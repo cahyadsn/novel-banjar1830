@@ -736,3 +736,18 @@ MSG-002 tetap `NO ROUTE CLAIM`; MSG-001 tetap rantai informasi lisan tanpa rute 
 | Patch | Dampak | Status |
 |---|---|---|
 | `ROUTE-PATCH-001` | Menguji konsistensi waktu RT-007 dan menjaga semua rute upstream/koridor yang belum didukung tetap OPEN/UNKNOWN. | APPLIED — PASS WITH OPEN LIMITATIONS; certification WITHHELD |
+
+
+## SCENE-CERTIFICATION-AUDIT-001 — kontrol hasil dan status
+
+**Status:** `COMPLETED — PASS WITH OPEN LIMITATIONS; CERTIFICATION WITHHELD`.
+
+- Cakupan audit: 60/60 bab pada `000_scene_card_matrix.md` v10 dan cross-check terhadap Panduan Utama, Timeline v8, Route Ledger v6, POV Knowledge Ledger v6, Character Matrix v2, Evidence Register v7, Custody Ledger v7, Message Ledger v9, dan Mystery Ledger v7.
+- Hasil sertifikasi: `0/60 CERTIFIED`; seluruh status bab tetap `PROVISIONAL`.
+- Blocker universal: rancangan masih pada tingkat ringkasan bab, belum dipecah menjadi Scene Card individual `Bxx-Sxx` dengan seluruh field wajib.
+- Temuan per bab dan prioritas P0/P1 dicatat dalam `000_scene_certification_audit_001.md`.
+- Tidak ada perubahan kanon atau kenaikan status register. Batas UNKNOWN/SOURCE GAP dipertahankan. RT-007 tetap FIC-R/narrative-feasible only, bukan validasi geografis/historis.
+
+| Audit | Cakupan | Hasil | Status sertifikasi |
+|---|---:|---|---|
+| `SCENE-CERTIFICATION-AUDIT-001` | 60 bab | `0/60 CERTIFIED`; blocker universal scene-level decomposition dan gap P0/P1 per bab | `WITHHELD` |
