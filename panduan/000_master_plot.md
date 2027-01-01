@@ -651,3 +651,7 @@ Untuk seluruh rujukan Bab 1, 4, 42, 48, 53, dan 54, gunakan satu kanon: surat fi
 ## FIC-PATCH-002 — jalur informasi dan waktu B48–54
 
 Jatmika tidak memperoleh lokasi Ayah langsung dari EV-05 atau dari surat. Setelah inferensi B48, ia menelusuri rumah keluarga (B49), menguji silang tiga bagian Serat (B50), lalu mengungkap identitas saksi tersamar (B51). Pada B52 Ki Wirasentika menyampaikan `MSG-016`: instruksi lisan bersyarat yang sebelumnya diberikan Ayah kepada Ki. Petunjuk itu hanya menunjuk PT-008 dan janji bahwa seseorang menunggu; tidak mengautentikasi identitas orang tersebut. Jatmika berjalan melalui RT-007 pada 21 Mei 1833 dan baru memperoleh konfirmasi langsung di B53. B54 berlangsung sesudahnya pada hari yang sama.
+
+## TEMPORAL-PATCH-001 — sinkronisasi sebab-akibat akhir
+
+Urutan waktu yang mengikat untuk rangkaian misteri Ayah adalah: penerimaan surat dan rumor B01 (2 Mei) → akses ulang surat B04 (3 Mei) → pertemuan Ayah–Ki sebagai sumber MSG-016 (12 Mei) → akses ulang surat B42 (14 Mei) → EV-05 B47 dan inferensi B48 (16 Mei) → B49–B52 (17–20 Mei) → relay MSG-016 B52 → perjalanan/pertemuan B53 (21 Mei) → penjelasan Ayah B54 (21 Mei). Pertemuan 12 Mei tidak membocorkan pengetahuan kepada Jatmika sebelum relay 20 Mei. B48 tetap inferensi; B53 adalah konfirmasi langsung pertama Jatmika. Semua tanggal/jam merupakan FIC-R dan tidak menambah fakta sejarah atau menutup gap bab lain.

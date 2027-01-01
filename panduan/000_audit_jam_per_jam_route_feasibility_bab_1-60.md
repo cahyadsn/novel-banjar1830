@@ -517,3 +517,11 @@ Urutan propagasi mengikuti Project Document Control: Master Plot/Timeline → Ch
 - Metadata kurir MSG-002, detail upstream rumor MSG-001, EV-05 pra-penemuan, dan rincian ancaman MSG-014 tetap terbuka.
 
 **Status pembaruan:** `PASS WITH OPEN LIMITATIONS — NOT CERTIFIED`; lihat `000_regression_audit_fic_patch_002_enam_bab.md`.
+
+## TEMPORAL-PATCH-001 — supersesi audit waktu untuk jangkar yang telah diputuskan
+
+Bagian awal audit yang menyatakan belum ada tanggal/jam untuk seluruh rangkaian tidak berlaku untuk jangkar yang kemudian ditetapkan oleh FIC-PATCH-002, PROVENANCE-PATCH-003/004, dan TEMPORAL-PATCH-001. Jangkar kini tersedia untuk B01, B04, B42, B47–B54 serta pertemuan sumber MSG-016 pada 12 Mei. Gunakan urutan dan waktu pada TEMPORAL-PATCH-001 sebagai data terbaru.
+
+**Hasil uji terbatas:** urutan B47 pagi→B48 sore konsisten; waktu sumber MSG-016 12 Mei terpisah dari relay 20 Mei; B53 perjalanan 07.00→tiba 09.30–10.00→pertemuan 10.00–11.00 mendahului B54 11.15; B01 penerimaan surat dan rumor berjarak 1 jam 45 menit. Tidak ditemukan konflik aritmetis di antara jangkar tersebut.
+
+**Batas:** audit jam-per-jam Bab 1–60 tetap NOT CERTIFIED. Kalender bab lain, upstream route MSG-001/002, kematian kedua B41, pengejaran B44, serta beberapa jalur pesan/custody belum memiliki data cukup. Jangan mengubah OPEN menjadi jam pasti.
