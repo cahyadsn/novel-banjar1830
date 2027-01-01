@@ -34,7 +34,7 @@ Pada 1833, **Raden Jatmika** kembali ke kawasan Banjarmangu setelah menerima kab
 Repositori terdiri dari dua direktori utama:
 
 - **`panduan/`** — Dokumen induk, riset sejarah, register/ledger kanonis, matriks karakter, matriks kartu adegan, dan dokumen audit utama (20 file).
-- **`docs/`** — Patch kanonis, resolusi temuan kritis (P0), uji kelayakan rute/waktu, dan laporan *regression audit* (21 file).
+- **`docs/`** — Patch kanonis, resolusi temuan kritis (P0), uji kelayakan rute/waktu, dan laporan *regression/certification audit* (22 file).
 
 ### 1. Dokumen Induk & Kendali (`panduan/`)
 
@@ -92,6 +92,7 @@ Repositori terdiri dari dua direktori utama:
 - [000_regression_audit_scene_card_expansion_001.md](docs/000_regression_audit_scene_card_expansion_001.md)
 - [000_regression_audit_scene_card_integration_002.md](docs/000_regression_audit_scene_card_integration_002.md)
 - [000_regression_audit_p0_resolution_patch_003.md](docs/000_regression_audit_p0_resolution_patch_003.md)
+- [000_scene_certification_audit_002.md](docs/000_scene_certification_audit_002.md)
 
 ---
 
@@ -178,9 +179,17 @@ flowchart TD
 
 ## Change Log
 
-Riwayat perubahan di bawah ini disusun berdasarkan perubahan *working tree* terkini serta catatan commit Git repositori (urut dari terbaru ke terawal).
+Riwayat perubahan di bawah ini disusun berdasarkan catatan commit Git repositori (urut dari terbaru ke terawal).
 
-### 2027-01-01 — *(Uncommitted / Working Tree)* — P0-RESOLUTION-PATCH-003 & Pembersihan Duplikat
+### 2027-01-01 — `4a80727` — SCENE-CERTIFICATION-AUDIT-002
+**Perubahan:** `+151` baris pada 3 file.
+- **Ditambahkan (`docs/`):**
+  - `docs/000_scene_certification_audit_002.md` — Audit sertifikasi adegan B11, B19, dan B23 terhadap `P0-RESOLUTION-PATCH-003` (`CANONICAL CONSISTENCY PASS; SCENE CERTIFICATION WITHHELD`, hasil `0/3 CERTIFIED`).
+- **Diperbarui (`panduan/`):**
+  - `panduan/000_project_document_control.md` (`+16` baris)
+  - `panduan/000_scene_card_matrix.md` (`+12` baris)
+
+### 2027-01-01 — `090dfec` — P0-RESOLUTION-PATCH-003
 **Perubahan:** 2 file baru di `docs/`, 1 file duplikat dihapus dari `docs/`, dan `+131` baris propagasi pada 11 file di `panduan/`.
 - **Ditambahkan (`docs/`):**
   - `docs/000_p0_resolution_patch_003.md` — Keputusan kanonis B11 (*Malam Berdarah*, `EV-06` / `CU-012`), B19 (*Malam di Penginapan*, `EV-09` / `CU-013` dan tiruan `EV-10` / `CU-014`), serta B23 (*Pengkhianatan Pertama*, kebocoran lisan `MSG-005`).
