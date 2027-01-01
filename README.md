@@ -179,7 +179,16 @@ flowchart TD
 
 ## Change Log
 
-Riwayat perubahan di bawah ini disusun berdasarkan catatan commit Git repositori (urut dari terbaru ke terawal).
+Riwayat perubahan di bawah ini disusun berdasarkan perubahan *working tree* terkini serta catatan commit Git repositori (urut dari terbaru ke terawal).
+
+### 2027-01-01 — *(Uncommitted / Working Tree)* — SCENE-CARD-STAGING-PATCH-001 (B11 & B19)
+**Perubahan:** `+112` baris pada 1 file di `panduan/`.
+- **Diperbarui (`panduan/`):**
+  - `panduan/000_scene_card_matrix.md` (`+112` baris) — Menambahkan *staging* rinci tingkat adegan (`B11-S01`–`S03` dan `B19-S01`–`S03`) beserta *regression audit* khusus staging (`STAGING COMPLETE / RESOLVED FOR DRAFTING; CERTIFICATION NOT GRANTED`).
+
+### 2027-01-01 — `c77d58c` — SCENE-CARD-STAGING-PATCH-001
+**Perubahan:** `+12 / -3` baris pada `README.md`.
+- Memperbarui dokumentasi repositori dan Change Log hingga `SCENE-CERTIFICATION-AUDIT-002`.
 
 ### 2027-01-01 — `4a80727` — SCENE-CERTIFICATION-AUDIT-002
 **Perubahan:** `+151` baris pada 3 file.

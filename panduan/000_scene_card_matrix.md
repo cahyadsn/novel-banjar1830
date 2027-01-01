@@ -2031,3 +2031,130 @@ Tidak mengubah urutan B11, tidak mengungkap Bagus sebelum Bab 46, tidak menetapk
 - Tidak ada bab yang dinaikkan menjadi `CERTIFIED`. B11 memerlukan kartu individual dan staging serangan yang lebih lengkap; B19 memerlukan kartu individual serta penutupan akses/staging pencurian; B23 memerlukan konsolidasi MSG-005 dan keputusan apakah perjalanan menuju persimpangan ditampilkan sehingga dapat diuji melalui Route Ledger.
 - Blok P0-001/P0-002 yang masih memuat status HELD/OPEN harus dibaca sebagai catatan historis yang disupersesi oleh P0-003 pada aspek yang diputuskan. Penanda supersesi eksplisit masih diperlukan.
 - Audit lengkap dan tindakan korektif tersimpan pada `000_scene_certification_audit_002.md`.
+
+---
+
+# SCENE-CARD-STAGING-PATCH-001 — staging mikro B11 dan B19
+
+**Tanggal:** 1 Januari 2027  
+**Status:** `APPLIED TO SCENE CARD MATRIX — STAGING COMPLETED; CANONICAL IDENTITY/CUSTODY UNCHANGED`  
+**Otoritas:** P0-RESOLUTION-PATCH-003; `000_panduan_utama.md` §§39–41; Evidence Register; Custody Ledger; POV Knowledge Ledger; SCENE-CERTIFICATION-AUDIT-002.  
+**Cakupan:** B11-S01–S03 dan B19-S01–S03 saja.
+
+## 0. Mandat dan batas patch
+
+Patch ini hanya melengkapi blocking, orientasi ruang, posisi relatif tokoh, urutan gerak, batas pengamatan POV, dan transisi antar-scene. Patch ini **tidak** mengubah identitas tokoh/objek, kepemilikan, kustodian, akses yang telah diputuskan, status hilang, atau keputusan misteri P0-003.
+
+Semua detail tata ruang mikro yang tidak tercatat dalam ledger diberi label **`STAGING-REKONSTRUKSI`**: keputusan koreografi fiksi untuk membuat adegan dapat ditulis, bukan klaim geografi atau arsitektur historis terverifikasi. Tidak ada ukuran, koordinat, jam kalender, jarak perjalanan, moda, atau ETA baru.
+
+## 1. B11 — Malam Berdarah
+
+### B11-S01 — Peninjauan EV-06 sebelum serangan
+- **Waktu/batas:** malam yang sama dengan akhir B10-S03; berlangsung setelah EV-06 ditemukan dan sebelum serangan. Jam absolut tetap UNKNOWN.
+- **Lokasi dan orientasi:** celah batu tetap di tepi sungai yang telah ditetapkan. `STAGING-REKONSTRUKSI`: permukaan batu yang menjadi tempat Jatmika meninjau catatan berada di sisi darat dari bibir air; celah menghadap ke ruang terbuka tepi sungai. Jangan menetapkan nama sungai, koordinat, bentuk tebing, atau jalur akses historis.
+- **Posisi awal:** Jatmika berada paling dekat dengan celah batu dan memegang EV-06. Bagus berada cukup dekat untuk melihat lembar setelah Jatmika mengangkatnya, tetapi tidak menyentuh atau mengambilnya. Tidak ada tokoh ketiga di staging ini.
+- **Tujuan/hambatan:** Jatmika ingin memahami petunjuk dan menentukan apakah catatan perlu segera dibawa; keterbatasan isi dan risiko diamati pihak lain menahan kesimpulannya.
+- **Aksi/blocking:** Jatmika mengangkat dan membaca EV-06; Bagus mengamati dari posisinya. Jatmika mempertahankan lembar dalam penguasaan fisiknya sepanjang scene. Tidak ada penyerahan, penyimpanan baru, atau pembacaan oleh Bagus yang melampaui akses yang sudah ditetapkan.
+- **Informasi baru:** teks EV-06 sebagaimana dikunci P0-003. Tafsir tentang “batu yang tetap” dan “sisi yang tidak disalin” tetap pertanyaan, bukan jawaban lokasi atau identitas.
+- **Bukti/custody:** EV-06/CU-012; penemu dan kustodian Jatmika. Bagus hanya saksi akses visual. Tidak ada objek tambahan.
+- **Exit beat:** perhatian Jatmika terputus oleh tanda/gerak yang mengawali ancaman; transisi langsung ke B11-S02 tanpa menyatakan ia telah mengetahui identitas atau motif personal penyerang.
+- **Status:** `STAGING COMPLETE — RESOLVED FOR DRAFTING`.
+
+### B11-S02 — Upaya merebut catatan
+- **Waktu/batas:** sesudah B11-S01, di lokasi yang sama dan pada malam yang sama. Durasi dan jam absolut UNKNOWN.
+- **Lokasi dan orientasi:** staging tetap pada ruang tepi sungai di sekitar celah batu. `STAGING-REKONSTRUKSI`: ruang terbuka di sisi darat memberi ruang gerak terbatas bagi tiga orang; jangan membuat jalur pengejaran atau jarak tempuh.
+- **Posisi saat ancaman muncul:** Jatmika tetap menjadi pemegang EV-06 dan berada dekat celah batu. Bagus berada di dekatnya, dalam jarak yang memungkinkan bantuan langsung. Penyerang tak dikenal muncul dari sisi luar bidang perhatian mereka; titik kedatangan, wajah, pakaian, dan ciri pengenal tidak ditetapkan.
+- **Tujuan/hambatan:** penyerang berusaha merebut EV-06; Jatmika berusaha mempertahankannya dan melindungi diri. Adegan tidak boleh mengisyaratkan tujuan pembunuhan.
+- **Aksi/blocking:** serangan berlangsung singkat dan kacau. Jatmika menahan upaya perebutan; lengan bawah kirinya tersayat dangkal dalam perlawanan. Bagus membantu Jatmika melepaskan diri dari tekanan. Penyerang gagal memperoleh EV-06 lalu melarikan diri. Jangan menambahkan senjata spesifik, benda jatuh, barang bukti, saksi tambahan, atau koreografi taktis yang tidak diperlukan.
+- **Batas POV:** Jatmika hanya mengalami/menangkap gerak, suara, sentuhan, rasa sakit, dan keberadaan sosok penyerang secara terbatas. Bagus tidak menjadi POV; tidak ada akses ke pikiran atau identitas penyerang.
+- **Kondisi fisik:** Jatmika mengalami luka sayat dangkal pada lengan bawah kiri; bukan cedera yang mengancam nyawa dan tidak membatasi perjalanan jangka panjang. Jangan menambahkan luka Bagus atau penyerang.
+- **Bukti/custody:** EV-06 tetap pada Jatmika; penyerang tidak berhasil mengambilnya. Tidak ada barang bukti yang ditinggalkan. CU-012 tidak berubah kustodi.
+- **Exit beat:** penyerang menghilang dari jangkauan pengamatan; fokus adegan beralih dari mempertahankan lembar ke memastikan keadaan Jatmika dan keberadaan EV-06.
+- **Status:** `STAGING COMPLETE — RESOLVED FOR DRAFTING`.
+
+### B11-S03 — Pemeriksaan akibat dan keputusan keluar
+- **Waktu/batas:** segera setelah penyerang melarikan diri; masih malam yang sama. Tidak ada jeda panjang atau perpindahan lokasi yang disisipkan.
+- **Posisi awal:** Jatmika dan Bagus tetap di sekitar celah batu/ruang serangan. Jatmika memeriksa luka lengan bawah kiri dan memastikan EV-06 masih berada dalam penguasaannya. Bagus tetap bersama Jatmika.
+- **Tujuan/hambatan:** Jatmika menilai apakah ia dapat melanjutkan penyelidikan dan apa yang dapat disimpulkan dari serangan; rasa sakit dan keterbatasan pengamatan menghalangi kepastian.
+- **Aksi/blocking:** Jatmika memeriksa luka secara sederhana dan memastikan lembar masih ada; Bagus memberi kesaksian langsung tentang hal yang ia lihat/alami. Keduanya tidak dapat mengenali penyerang. Mereka tidak menemukan benda yang ditinggalkan penyerang karena tidak ada barang bukti semacam itu dalam kanon.
+- **Pengetahuan baru:** serangan ditujukan untuk merebut EV-06; Jatmika dan Bagus mengetahui upaya itu gagal. Mereka tidak mengetahui siapa penyerang, siapa yang mengutusnya, atau luas jaringan yang terlibat.
+- **Bukti/custody:** EV-06/CU-012 tetap pada Jatmika. Tidak ada objek baru, perpindahan custody, atau pesan fisik. Luka adalah kondisi tubuh Jatmika, bukan ID bukti baru.
+- **Konsekuensi:** Jatmika harus memperhitungkan ancaman fisik dan menjaga catatan; Bagus menjadi saksi langsung, bukan tersangka atau pelaku.
+- **Exit beat/transisi B11→B12:** setelah memastikan EV-06 tetap aman dan kondisi Jatmika memungkinkan, investigasi berlanjut ke rangkaian temuan B12. B12 tidak boleh mengklaim bahwa serangan meninggalkan peta/fragmen atau bahwa EV-06 berubah menjadi objek lain.
+- **Status:** `STAGING COMPLETE — RESOLVED FOR DRAFTING`.
+
+## 2. B19 — Malam di Penginapan
+
+### B19-S01 — Penempatan dan kondisi sebelum kamar ditinggalkan
+- **Waktu/batas:** setelah custody EV-09 ditetapkan pada B17 dan sebelum kegaduhan halaman yang memicu Jatmika/Sekar keluar kamar. Jam kalender dan durasi sejak B17 tidak ditetapkan di sini.
+- **Lokasi dan orientasi:** kamar penginapan yang ditempati Jatmika dan Sekar. `STAGING-REKONSTRUKSI`: kamar memiliki pintu utama ke area dalam penginapan dan pintu samping yang membuka ke sisi luar/lorong samping; pintu samping tidak terkancing sempurna. Ini tata ruang fiksi untuk staging, bukan klaim bentuk penginapan historis tertentu.
+- **Posisi benda:** tas perjalanan Jatmika berada di dalam kamar. EV-09 berada di kantong dokumen di dalam tas, sesuai CU-013. Jangan memindahkan EV-09 ke meja, pakaian, atau tempat lain sebelum pencurian.
+- **Posisi tokoh/akses:** Jatmika mengetahui dan menguasai tas serta kantong dokumen. Sekar mengetahui keberadaan kantong dan pernah membaca entri yang dibuka bersama. Bagus mengetahui Jatmika membawa daftar/berkas, tetapi tidak mengetahui posisi persis kantong dan tidak membaca isi EV-09. `STAGING-REKONSTRUKSI`: Bagus tidak berada di kamar saat Jatmika dan Sekar meninggalkannya; ia berada di area umum penginapan. Posisi ini tidak memberinya akses tambahan ke EV-09.
+- **Tujuan/hambatan:** Jatmika dan Sekar bermaksud menjaga dokumen sambil menanggapi kegaduhan di halaman; gangguan mendadak memecah perhatian mereka.
+- **Aksi/blocking:** sebelum keluar, EV-09 tetap di dalam kantong dokumen pada tas. Jatmika dan Sekar meninggalkan kamar untuk memeriksa kegaduhan. Mereka tidak menyerahkan EV-09 kepada siapa pun dan tidak meminta Bagus menjaganya. Pintu samping tetap tidak terkancing sempurna.
+- **Bukti/custody:** EV-09/CU-013; kustodian sebelum pencurian Jatmika. EV-10 belum hadir dalam pengetahuan tokoh pada scene ini.
+- **Exit beat:** kamar menjadi tidak dijaga; kesempatan akses terbuka tanpa menetapkan siapa yang memanfaatkannya.
+- **Status:** `STAGING COMPLETE — RESOLVED FOR DRAFTING`.
+
+### B19-S02 — Pencurian EV-09 dan penempatan EV-10
+- **Waktu/batas:** selama interval Jatmika dan Sekar berada di luar kamar untuk memeriksa kegaduhan halaman; terjadi setelah mereka keluar dan sebelum mereka kembali. Durasi tepat UNKNOWN. Jangan menetapkan jam atau berapa lama pencuri berada di kamar.
+- **Lokasi dan orientasi:** kamar yang sama. Pintu samping menjadi akses masuk/keluar yang sudah tidak terkancing sempurna; jangan membuat kerusakan pintu, kunci rusak, atau tanda paksa baru.
+- **Posisi benda:** tas perjalanan tetap berada di dalam kamar. EV-09 diambil dari kantong dokumen dalam tas. EV-10 diletakkan di tempat EV-09 semula disimpan, yaitu kantong dokumen yang sama. Jangan menggambarkan EV-10 sebagai EV-09 yang berubah atau sebagai salinan yang dibawa dari luar oleh tokoh bernama.
+- **Posisi tokoh:** Jatmika dan Sekar berada di halaman/area kegaduhan, bukan di kamar. Bagus berada di area umum penginapan dan tidak diberi akses ke kamar atau kantong. Pelaku adalah pencuri tak dikenal; identitas, rupa, asal, dan jalur sebelum/sesudah interval tidak ditetapkan.
+- **Aksi/blocking:** pencuri tak dikenal masuk melalui pintu samping, mengambil EV-09 dari kantong dokumen, lalu menempatkan EV-10 di tempat yang sama dan keluar melalui akses samping. Urutan ini adalah fakta staging kanonis P0-003; jangan menambahkan saksi, alat, bantuan orang dalam, atau bukti pelaku.
+- **Batas pengetahuan:** aksi pencurian tidak ditampilkan sebagai pengetahuan langsung Jatmika/Sekar/Bagus. Jika adegan ditulis dari POV Jatmika, peristiwa ini harus disampaikan melalui hasil yang ia temukan setelah kembali, bukan melalui narasi mahatahu yang membocorkan identitas pencuri.
+- **Bukti/custody:** EV-09 keluar dari penguasaan Jatmika dan status pascapencurian `MISSING`; kustodian/lokasi berikutnya UNKNOWN. EV-10 ditinggalkan di tempat EV-09 semula disimpan; pembuat dan custody sebelum ditinggalkan UNKNOWN. CU-013 dan CU-014 tetap terpisah; CU-010 tidak terlibat.
+- **Exit beat:** Jatmika dan Sekar kembali ke kamar setelah kegaduhan; mereka belum tahu bahwa pertukaran objek telah terjadi sampai memeriksa tas/kantong.
+- **Status:** `STAGING COMPLETE — RESOLVED FOR DRAFTING`.
+
+### B19-S03 — Penemuan dan pembandingan EV-10
+- **Waktu/batas:** setelah Jatmika dan Sekar kembali dari halaman dan sebelum mereka meninggalkan penginapan/beralih ke B20. Penemuan terjadi dalam pemeriksaan pertama setelah kembali; tidak ada interval panjang yang disisipkan.
+- **Lokasi dan orientasi:** kamar yang sama; pemeriksaan berpusat pada tas perjalanan dan kantong dokumen. Pintu samping tetap menjadi konteks akses, tetapi Jatmika tidak melihat pelaku keluar atau memperoleh identitas darinya.
+- **Posisi tokoh:** Jatmika memeriksa tas dan menemukan EV-10 di tempat penyimpanan EV-09. Sekar berada cukup dekat untuk mengikuti pemeriksaan/pembandingan sesuai akses yang telah ditetapkan. Bagus tidak menjadi pemeriksa, tidak membaca isi EV-10, dan tidak mengetahui hasil pembandingan kecuali kelak diberi informasi melalui adegan terpisah yang sah.
+- **Tujuan/hambatan:** Jatmika ingin mengetahui apakah EV-09 masih ada dan apakah lembar yang tertinggal adalah lembar yang sama; ia hanya memiliki catatan pribadi dari B17 sebagai pembanding, bukan autentikasi final terhadap S-02.
+- **Aksi/blocking:** Jatmika menyadari EV-09 tidak ada dan menemukan satu lembar berbeda di tempat semula. Ia membandingkan dengan catatan pribadi B17: lembar yang ditemukan tidak memiliki takik sudut kanan bawah, tidak memuat koreksi margin, dan menukar urutan dua alias pada entri keempat/kelima. Sekar dapat menyaksikan pembandingan yang dilakukan bersama, tetapi kesimpulan tetap terbatas pada perbedaan yang tampak.
+- **Informasi baru/kesimpulan:** Jatmika menyimpulkan EV-10 kemungkinan tiruan/umpan dan EV-09 telah hilang. Ia belum mengetahui pembuat EV-10, pencuri EV-09, kapan EV-10 dibuat, atau di mana EV-09 berada. Jangan menyebut EV-09 sebagai naskah induk asli.
+- **Bukti/custody:** EV-10/CU-014 ditemukan dan diambil Jatmika. EV-09/CU-013 tetap `MISSING`; tidak ada pemulihan. Catatan pribadi B17 tetap catatan pembanding, bukan EV/CU baru dalam patch ini. EV-10 tidak menggantikan identitas EV-09.
+- **Exit beat/transisi B19→B20:** kehilangan EV-09 dan keberadaan lembar pengganti menaikkan urgensi untuk menelusuri petunjuk berikutnya. B20 hanya boleh dimulai dari petunjuk yang sudah ditanam di Master Plot/Mystery Ledger; jangan menyatakan pencuri meninggalkan petunjuk menuju sumur.
+- **Status:** `STAGING COMPLETE — RESOLVED FOR DRAFTING`.
+
+## 3. Regression audit khusus staging
+
+| Kontrol | Hasil | Catatan |
+|---|---|---|
+| B11 penemuan EV-06 mendahului serangan | PASS | Urutan B10-S03 → B11-S01 → B11-S02 → B11-S03 dipertahankan. |
+| Korban, saksi, penyerang, dan ketidakhadiran Ki | PASS | Jatmika korban; Bagus satu-satunya saksi langsung selain Jatmika; penyerang anonim; Ki tidak hadir. |
+| Luka dan kemampuan Jatmika | PASS | Luka dangkal lengan bawah kiri; tidak dibuat cedera tambahan atau hambatan perjalanan jangka panjang. |
+| EV-06/CU-012 | PASS | Jatmika tetap penemu/pemegang/kustodian; Bagus hanya melihat dan membantu. |
+| Tidak ada barang bukti serangan | PASS | Tidak ada benda jatuh/tertinggal atau jejak baru yang diberi status bukti. |
+| B19 EV-09/EV-10 | PASS | Dua unit berbeda; EV-09 dicuri dan MISSING; EV-10 ditemukan Jatmika di tempat semula. |
+| Akses Bagus | PASS | Bagus mengetahui keberadaan daftar, bukan isi atau posisi kantong; tidak diberi akses kamar. |
+| Akses kamar | PASS WITH LIMITATION | Pintu samping tidak terkancing sempurna; tata ruang mikro berlabel STAGING-REKONSTRUKSI, bukan fakta sejarah. |
+| Identitas pencuri/pembuat | PASS | Tetap anonim/UNKNOWN; tidak ada atribusi kepada Bagus atau tokoh bernama lain. |
+| CU-010 dan ID baru | PASS | CU-010 tidak dialihkan; tidak ada ID EV/CU/MSG/CL baru. |
+| Waktu/rute | PASS | Hanya interval relatif; tidak ada tanggal/jam kalender, jarak, moda, atau ETA baru. |
+| Batas POV | PASS | Pengetahuan tokoh dibatasi pada akses/pengamatan yang sah. |
+
+## 4. Status setelah patch
+
+- B11-S01–S03 dan B19-S01–S03: `STAGING COMPLETE / RESOLVED FOR DRAFTING`.
+- Identitas dan custody P0-003 tetap utuh; patch ini tidak membuka ulang keputusan yang sudah dikunci.
+- Sertifikasi final bab **belum otomatis diberikan**. Audit sertifikasi ulang tetap harus memeriksa seluruh field Scene Card, sinkronisasi owner ledger, dan kontinuitas B10→B11→B12 serta B17→B19→B20.
+- Catatan HELD/OPEN dalam blok P0-001/P0-002 yang bertentangan dengan keputusan P0-003 tetap merupakan catatan historis dan `SUPERSEDED BY P0-RESOLUTION-PATCH-003` pada aspek identitas/custody. Patch staging ini tidak menghapus riwayat versi tersebut.
+
+`SCENE-CARD-STAGING-PATCH-001 — APPLIED; B11/B19 STAGING COMPLETE; CANONICAL IDENTITY/CUSTODY UNCHANGED; CERTIFICATION NOT GRANTED.`
+
+
+---
+
+## SCENE-CERTIFICATION-AUDIT-003 — B11 & B19
+
+**Tanggal:** 1 Januari 2027  
+**Status:** `COMPLETED — B11 CERTIFIED; B19 CERTIFIED WITH HANDOFF LIMITATION`.
+
+- **B11:** `CERTIFIED FOR DRAFTING`. B11-S01–S03 lulus uji kartu individual, akses, staging, custody EV-06/CU-012, POV Jatmika, kondisi fisik, dan transisi B10→B11→B12. EV-06 tetap pada Jatmika; Bagus hanya melihat dan membantu; penyerang tetap anonim; Ki tidak hadir; tidak ada barang bukti tertinggal.
+- **B19:** `CERTIFIED FOR DRAFTING — HANDOFF LIMITATION`. B19-S01–S03 lulus uji akses kamar, posisi tas/kantong, interval kamar kosong, pencurian EV-09, penempatan/penemuan EV-10, custody CU-013/CU-014, dan batas POV. EV-09 tetap `MISSING`; EV-10 unit terpisah; Bagus tidak diberi akses kamar atau isi daftar.
+- **Kontinuitas B10→B11→B12:** PASS WITH GUARDRAIL. B12 tidak boleh menyatakan serangan meninggalkan peta/fragmen atau EV-06 berubah menjadi objek lain.
+- **Kontinuitas B17→B19→B20:** PASS WITH HANDOFF LIMITATION. B20 hanya boleh melanjutkan petunjuk yang telah ditanam pada Master Plot/Mystery Ledger; jangan menambah petunjuk dari pencuri/EV-10 atau menyatakan EV-09 pulih tanpa dasar terpisah.
+- **Regression:** identitas/custody P0-003 tetap unchanged; tidak ada ID, tanggal/jam kalender, jarak, moda, ETA, atau fakta sejarah baru.
+- Rincian audit lengkap berada pada `000_scene_certification_audit_003.md`.
