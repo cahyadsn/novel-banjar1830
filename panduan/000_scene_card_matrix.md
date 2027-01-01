@@ -2019,3 +2019,15 @@ Tidak mengubah urutan B11, tidak mengungkap Bagus sebelum Bab 46, tidak menetapk
 
 **Regression boundary:** tidak menamai penyerang/pencuri/penghubung; tidak mengungkap Bagus sebelum B46; tidak menambah rute/ETA; tidak melebur EV-06, EV-09, EV-10, S-02, peta, atau MSG-003.
 
+
+
+---
+
+## SCENE-CERTIFICATION-AUDIT-002 — B11, B19, B23
+
+**Status:** `COMPLETED — CANONICAL CONSISTENCY PASS; CERTIFICATION WITHHELD (0/3)`.
+
+- P0-RESOLUTION-PATCH-003 tetap menjadi keputusan kanonis terbaru untuk B11/B19/B23; status `RESOLVED FOR DRAFTING` dipertahankan.
+- Tidak ada bab yang dinaikkan menjadi `CERTIFIED`. B11 memerlukan kartu individual dan staging serangan yang lebih lengkap; B19 memerlukan kartu individual serta penutupan akses/staging pencurian; B23 memerlukan konsolidasi MSG-005 dan keputusan apakah perjalanan menuju persimpangan ditampilkan sehingga dapat diuji melalui Route Ledger.
+- Blok P0-001/P0-002 yang masih memuat status HELD/OPEN harus dibaca sebagai catatan historis yang disupersesi oleh P0-003 pada aspek yang diputuskan. Penanda supersesi eksplisit masih diperlukan.
+- Audit lengkap dan tindakan korektif tersimpan pada `000_scene_certification_audit_002.md`.

@@ -819,3 +819,19 @@ Status B11/B19/B23: `RESOLVED FOR DRAFTING`. Identitas penyerang B11, pencuri/pe
 ## REGRESSION AUDIT — P0-RESOLUTION-PATCH-003
 
 `000_regression_audit_p0_resolution_patch_003.md` disimpan sebagai audit silang pascapropagasi. Hasil `PASS WITH OPEN LIMITATIONS`: B11/B19/B23 `RESOLVED FOR DRAFTING`; identitas pelaku anonim tetap misteri sengaja; kelayakan rute B23 belum disertifikasi. Seluruh guardrail dan ID EV-06/09/10, CU-012/013/014, MSG-005/013 telah diperiksa.
+
+
+## SCENE-CERTIFICATION-AUDIT-002 — B11, B19, B23
+
+**Tanggal:** 1 Januari 2027  
+**Cakupan:** B11, B19, B23 berdasarkan P0-RESOLUTION-PATCH-003.  
+**Status:** `COMPLETED — CANONICAL CONSISTENCY PASS; CERTIFICATION WITHHELD (0/3)`.
+
+- Keputusan kanonis P0-003 dan propagasi utama konsisten; B11/B19/B23 tetap `RESOLVED FOR DRAFTING`.
+- B11 belum certified karena kartu individual/staging serangan belum lengkap. B19 belum certified karena kartu individual, bounded interval, dan staging akses kamar/pencurian belum lengkap. B23 belum certified karena entri master MSG-005/MSG-GAP-05 belum dikonsolidasikan dan kelayakan rute menuju persimpangan belum dapat diuji.
+- Blok status lama pada Scene Card Matrix dan Custody Ledger harus ditandai `SUPERSEDED BY P0-RESOLUTION-PATCH-003` agar tidak terbaca sebagai status aktif yang bertentangan.
+- Audit rinci: `000_scene_certification_audit_002.md`. Tidak ada ID atau fakta kanonis baru; tidak ada sertifikasi yang diberikan.
+
+| Audit | Cakupan | Hasil | Status sertifikasi |
+|---|---:|---|---|
+| `SCENE-CERTIFICATION-AUDIT-002` | 3 bab | Kanon konsisten dengan batasan; kartu/staging P0 belum lengkap | `0/3 CERTIFIED — WITHHELD` |
