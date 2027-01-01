@@ -556,3 +556,8 @@ Dokumen ini memuat profil lengkap sejauh yang telah ditetapkan oleh panduan indu
 ## Addendum FIC-PATCH-002 — pengetahuan Ki Wirasentika
 
 Dalam rekonstruksi fiktif kanonis, Ki Wirasentika bertemu Ayah pada 12 Mei 1833, 16.00–17.00, di ruang kerja fiktif Ki di kawasan Banjarmangu. Ayah menyampaikan instruksi lisan bersyarat tentang PT-008: Ki hanya boleh memberi tahu Jatmika setelah Jatmika mengungkap identitas saksi tersamar. Ki dengan demikian mengetahui Ayah hidup sejak tanggal tersebut, tetapi tidak boleh diperlakukan sebagai pemilik seluruh pengetahuan tentang motif dan ancaman Ayah. Pada B52 Ki menyampaikan instruksi itu melalui MSG-016.
+
+## P0-RESOLUTION-PATCH-003 — batas karakter yang berlaku
+
+Bagus mengalami ancaman fisik langsung dari seorang laki-laki tak dikenal setelah B22. Karena takut dicederai, ia membocorkan secara lisan rencana keberangkatan kelompok; tekanan menjelaskan motif tetapi tidak menghapus tanggung jawab. Bagus bukan pelaku yang ditetapkan untuk serangan B11 atau pencurian B19. Pada B11 ia justru menjadi saksi dan membantu Jatmika. Jatmika mengalami luka sayat dangkal pada lengan bawah kiri dan pulih tanpa gangguan perjalanan jangka panjang. Ki Wirasentika tidak hadir pada B11.
+

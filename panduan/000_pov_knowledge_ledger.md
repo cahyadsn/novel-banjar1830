@@ -629,3 +629,14 @@ Waktu pengetahuan yang mengikat:
 - B52 hanya memberi lokasi PT-008 dan kabar seseorang menunggu; identitas orang itu belum diketahui Jatmika.
 - Nyai bukan saksi kematian. Kurir surat dan perantara rumor adalah dua peran terpisah. Waktu upstream keduanya tetap bounded unknown.
 Detail akses, sumber, dan batas inferensi mengikuti matriks tokoh pada TEMPORAL-PATCH-001.
+
+## P0-RESOLUTION-PATCH-003 — batas pengetahuan B11/B19/B23
+
+- **Jatmika B10-S03/B11:** menemukan dan memegang EV-06 pada akhir B10-S03; pada B11-S01 meninjau/membaca teks yang terbaca dari unit yang sama; mengalami luka dangkal pada lengan bawah kiri; melihat seorang penyerang tak dikenal berusaha merebut catatan dan melarikan diri. Ia tidak mengenali wajah/identitas penyerang.
+- **Bagus B11:** melihat EV-06 setelah Jatmika mengangkatnya; menyaksikan serangan dan membantu Jatmika; tidak memegang EV-06. Ia tidak mengetahui identitas penyerang.
+- **Ki Wirasentika B11:** tidak hadir dan tidak memperoleh pengetahuan tentang serangan/EV-06 pada B11. Pengetahuan berikutnya hanya jika diberi tahu kemudian.
+- **Jatmika/Sekar B17–B19:** Jatmika menguasai EV-09; Sekar membaca entri yang dibuka bersama. Bagus hanya tahu keberadaan daftar, tidak membaca enam entri. Setelah B19 Jatmika menemukan EV-10; ia dapat menyimpulkan kemungkinan tiruan dari perbedaan yang tampak, bukan mengetahui pembuatnya. EV-09 tetap hilang.
+- **Bagus sebelum B23:** mengetahui rencana arah selatan dan kembali ke kawasan Banjarwatulembu dari pembicaraan yang ia hadiri; mengalami ancaman fisik dari laki-laki tak dikenal; menyampaikan rencana secara lisan. Ia tidak mengetahui atasan penghubung atau penerima akhir.
+- **Jatmika/Sekar B23:** mengetahui bahwa rencana keberangkatan bocor karena pengamat menunggu di persimpangan; identitas Bagus sebagai sumber tetap UNKNOWN/T.
+- **Jatmika B46:** mengetahui Bagus mengakui kebocoran dan ancaman; pengakuan tidak membuktikan identitas pengancam atau keseluruhan jaringan.
+

@@ -936,3 +936,10 @@ Hanya `RT-007` (B53) yang memiliki titik cerita dan jangkar waktu cukup untuk uj
 - Jangan menaikkan Scene Card B53 atau audit jam-per-jam global menjadi CERTIFIED.
 
 Lihat `000_route_patch_001_uji_kelayakan_perjalanan.md` dan `000_regression_audit_route_patch_001.md` untuk hasil lengkap.
+
+## P0-RESOLUTION-PATCH-003 — informasi rute yang bocor pada MSG-005
+
+MSG-005 membocorkan arah dan tujuan umum, bukan rute terukur: kelompok akan meninggalkan lokasi pertemuan Mbah Kertawana pada pagi berikutnya, bergerak ke arah selatan, dan kembali menuju kawasan Banjarwatulembu. Bagus memperoleh informasi dari pembicaraan rencana perjalanan yang ia hadiri; ia menyampaikannya secara lisan kepada penghubung tak dikenal. Informasi diteruskan kepada pengamat di persimpangan jalur selatan.
+
+**Batas route audit:** patch ini tidak menetapkan titik awal bernama, persimpangan spesifik, lintasan, jarak, moda, jam keberangkatan, ETA, atau waktu tempuh. Jangan menambah RT ID atau mengklaim kelayakan perjalanan sebelum titik dan jangkar tersedia. Yang terkunci adalah arah/tujuan umum yang bocor dan urutan relay informasi.
+

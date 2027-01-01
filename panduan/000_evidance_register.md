@@ -575,3 +575,14 @@ Patch ini tidak mengubah `MSG-001`, `MSG-002`, `MSG-003`, `MSG-014`, `EV-01`, `E
 `EV-02` merepresentasikan klaim rumor yang disampaikan Nyai pada 2 Mei 1833 10.15; waktu kematian dan waktu asal rumor tidak ditetapkan. Jangan memperlakukan waktu penerimaan rumor sebagai waktu peristiwa.
 
 `EV-05` diobservasi B47 pada 16 Mei 1833 09.00–10.30; waktu pembuatan, maker, custody pra-penemuan, dan akses sebelumnya tetap UNKNOWN. Inferensi B48 pada 16.00–17.00 tidak menaikkan autentikasi atau atribusi EV-05.
+
+## P0-RESOLUTION-PATCH-003 — aktivasi unit bukti B11 dan B19
+
+| Evidence ID | Identitas kanonis | Relasi | Status/autentikasi | Batas inferensi |
+|---|---|---|---|---|
+| EV-06 | Satu lembar catatan kecil terlipat yang ditemukan Jatmika di celah batu tetap di tepi sungai pada akhir B10-S03, sebelum serangan B11; B11-S01 meninjau unit yang sama, bukan penemuan baru. Teks: “Jangan ukur dari air yang berjalan. Batu yang tetap menyimpan hitungan. Nama berada di sisi yang tidak disalin.” | CL-11; CU-012 | PLANTED / FICTIONAL-IN-WORLD; isi terbaca, pembuat dan tanggal penulisan UNKNOWN | Bukan MSG-003, bukan surat ayah, bukan S-01/S-02/S-03, bukan peta/fragmen. Tidak mengautentikasi penulis atau identitas saksi. |
+| EV-09 | Satu lembar salinan kerja/petikan daftar kesaksian S-02, enam entri alias dan satu koreksi margin; ditemukan B17, dicuri B19. | CL-15, CL-16; CU-013 | PLANTED; original working extract; provenance sebelum ditemukan masih terbatas pada temuan B17 | Bukan keseluruhan S-02 dan bukan naskah induk asli. Setelah B19 statusnya MISSING; custody pascapencurian UNKNOWN. |
+| EV-10 | Satu lembar tiruan yang ditinggalkan di tempat EV-09 disimpan pada B19. | CL-16; CU-014 | PLANTED / SUSPECTED-FABRICATION; autentikasi final pending | Tidak memiliki takik sudut kanan bawah, tidak memuat koreksi margin, dan menukar urutan alias keempat/kelima. Perbedaan mendukung dugaan tiruan, tetapi pembuat/waktu pembuatan tidak diketahui. |
+
+EV-06, EV-09, dan EV-10 adalah unit fiktif terpisah. EV-09/EV-10 tidak boleh dilebur; EV-06 tidak boleh disamakan dengan peta atau fragmen lain. Luka Jatmika pada B11 adalah kondisi tubuh, bukan Evidence ID baru. Tidak ada benda yang ditinggalkan penyerang B11.
+

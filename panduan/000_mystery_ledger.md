@@ -524,3 +524,13 @@ M-01 mengikuti dua kanal berbeda: surat fisik `MSG-002`/`EV-01`/`CU-001` (Ayah �
 ## TEMPORAL-PATCH-001 — urutan pengungkapan misteri Ayah
 
 Urutan pengungkapan yang wajib dipertahankan: B01 (surat 08.30; rumor 10.15, 2 Mei) → B04 (3 Mei) → B42 (14 Mei) → B47 (observasi EV-05, 16 Mei pagi) → B48 (inferensi 16 Mei sore) → B49–B51 (17–19 Mei) → B52 (relay lokasi, 20 Mei) → B53 (konfirmasi langsung, 21 Mei) → B54 (penjelasan Ayah, 21 Mei). Ki memperoleh pengetahuan Ayah hidup pada 12 Mei, tetapi Jatmika tidak menerimanya hingga relay B52. B48 bukan konfirmasi; B52 bukan identifikasi orang yang menunggu; B53 konfirmasi langsung; B54 adalah kesaksian yang masih dapat diuji. Semua slot FIC-R.
+
+## P0-RESOLUTION-PATCH-003 — update clue B11/B19/B23
+
+- **CL-11 (B11):** EV-06 adalah catatan kedua yang ditemukan Jatmika di celah batu tetap di tepi sungai. Serangan oleh satu penyerang tak dikenal bertujuan merebut catatan; Jatmika terluka dangkal, Bagus menjadi saksi, penyerang gagal. Catatan tetap pada Jatmika. Penyerang sengaja tidak teridentifikasi; jangan menyimpulkan ia mengetahui seluruh manuskrip atau merupakan dalang.
+- **CL-15 (B17):** daftar saksi adalah EV-09, satu lembar petikan/salinan kerja S-02 berisi enam alias dan koreksi margin. EV-09 bukan keseluruhan S-02. Jatmika menguasai unit; Sekar melihat isi yang dibuka bersama.
+- **CL-16 (B19):** EV-09 dicuri dan EV-10 ditinggalkan sebagai tiruan terpisah. Ciri pembanding: takik sudut kanan bawah, koreksi margin, dan urutan alias keempat/kelima. Dugaan tiruan dapat dibuat pada B19; pembuat dan pencuri tetap anonim.
+- **CL-19 (B23):** Bagus membocorkan secara lisan rencana keberangkatan pagi berikutnya ke arah selatan dan kembali ke kawasan Banjarwatulembu setelah diancam laki-laki tak dikenal. Penerima langsung adalah penghubung anonim yang meneruskan informasi kepada pengamat di persimpangan. Jatmika hanya mengetahui kebocoran, bukan pelaku, sampai B46.
+
+Status misteri: tindakan dan mekanisme minimum B11/B19/B23 terkunci; identitas penyerang, pencuri/pembuat tiruan, dan penghubung/pengamat ditahan sebagai misteri sengaja.
+

@@ -1999,3 +1999,23 @@ Tidak mengubah urutan B11, tidak mengungkap Bagus sebelum Bab 46, tidak menetapk
 | B19, B23, B11 siap sertifikasi final | NOT PASSED |
 
 **Kesimpulan:** patch diterapkan sebagai keputusan batas dan pencegahan kontradiksi, bukan sebagai penutupan substantif seluruh P0. Tidak ada bab yang dinaikkan ke `CERTIFIED`.
+
+## P0-RESOLUTION-PATCH-003 — Scene Card B11/B19/B23 (override kanonis)
+
+### B11 — Malam Berdarah
+- **B11-S01:** setelah penemuan EV-06 pada akhir B10-S03, Jatmika meninjau satu lembar kecil terlipat yang sama (CU-012) di celah batu tetap di tepi sungai. Bagus telah melihatnya setelah catatan diangkat; ia tidak memegangnya. Teks terbaca: “Jangan ukur dari air yang berjalan. Batu yang tetap menyimpan hitungan. Nama berada di sisi yang tidak disalin.”
+- **B11-S02:** pada malam yang sama di lokasi tersebut, satu penyerang tak dikenal berusaha merebut EV-06. Jatmika mengalami luka sayat dangkal pada lengan bawah kiri. Bagus membantu dan menjadi satu-satunya saksi langsung selain Jatmika. Penyerang gagal dan melarikan diri. Ki Wirasentika tidak hadir.
+- **B11-S03:** Jatmika tetap memegang EV-06; ia dan Bagus hanya dapat menyatakan apa yang mereka lihat/alami. Tidak ada barang bukti yang ditinggalkan penyerang. Identitas penyerang sengaja ditahan. **Status: RESOLVED FOR DRAFTING.**
+
+### B19 — Malam di Penginapan
+- **B19-S01:** EV-09, satu lembar salinan kerja/petikan daftar kesaksian S-02, ditemukan B17; Jatmika menyimpannya dalam kantong dokumen pada tas. Sekar mengetahui keberadaan dan membaca entri yang dibuka bersama; Bagus mengetahui ada daftar tetapi tidak membaca isinya.
+- **B19-S02:** Jatmika dan Sekar meninggalkan kamar untuk memeriksa kegaduhan di halaman. Pintu samping tidak terkancing sempurna; pencuri tak dikenal masuk, mengambil EV-09, dan meletakkan EV-10 di tempat yang sama.
+- **B19-S03:** Jatmika menemukan EV-10. Ia membandingkannya dengan catatan pribadi B17: EV-10 tidak memiliki takik sudut kanan bawah, tidak memuat koreksi margin, dan menukar urutan alias keempat/kelima. EV-09 tetap hilang. Pembuat/pencuri tidak diketahui. **Status: RESOLVED FOR DRAFTING.**
+
+### B23 — Pengkhianatan Pertama
+- **B23-S01:** setelah B22, Bagus yang hadir dalam pembicaraan rencana perjalanan mengetahui kelompok akan berangkat pagi berikutnya ke arah selatan dan kembali ke kawasan Banjarwatulembu.
+- **B23-S02:** Bagus telah diancam secara fisik oleh laki-laki tak dikenal dan menyampaikan informasi tersebut secara lisan kepada penghubung anonim; penghubung meneruskannya kepada pengamat di persimpangan jalur selatan.
+- **B23-S03:** Jatmika/Sekar melihat tanda bahwa rute diketahui pihak lain dan menyempitkan akses; mereka tidak mengetahui Bagus sebagai pembocor. Pengakuan tetap B46. **Status: RESOLVED FOR DRAFTING.**
+
+**Regression boundary:** tidak menamai penyerang/pencuri/penghubung; tidak mengungkap Bagus sebelum B46; tidak menambah rute/ETA; tidak melebur EV-06, EV-09, EV-10, S-02, peta, atau MSG-003.
+

@@ -770,3 +770,27 @@ Rantai fisik CU-001 dikunci pada tingkat peran: Ayah → kurir titipan → Jatmi
 5. **Gate B11:** tetap `HELD`. Custody saja tidak dapat menyelesaikan identitas korban, saksi, waktu, pelaku, atau alibi; seluruhnya memerlukan keputusan plot/adegan dan sinkronisasi Timeline, Character Matrix, Evidence, POV, serta Scene Card.
 
 **Regression boundary:** keputusan ini tidak mengubah identitas pelaku/penerima yang belum diketahui, tidak menambah ID, dan tidak mengubah rute atau tanggal yang telah dikunci di dokumen lain.
+
+## P0-RESOLUTION-PATCH-003 — custody EV-06, EV-09, EV-10
+
+### CU-012 — EV-06, catatan kedua B11
+- Unit: satu lembar catatan kecil terlipat; bukan surat tujuh baris, peta, fragmen, atau bagian Serat Watu Lembu.
+- Penemu/pemegang awal: Jatmika; ia mengambil catatan dari celah batu tetap di tepi sungai pada akhir B10-S03. B11-S01 hanya peninjauan atas unit yang sama.
+- Akses: Bagus melihat setelah Jatmika mengangkatnya; Bagus tidak memegang atau menyimpan.
+- B11: penyerang tak dikenal mencoba merebut catatan, gagal, dan melarikan diri. Jatmika mempertahankan unit.
+- Kustodian setelah B11: Jatmika. Pembuat, waktu pembuatan, dan custody pra-penemuan tetap UNKNOWN.
+
+### CU-013 — EV-09, salinan kerja daftar kesaksian S-02
+- Unit: satu lembar petikan/salinan kerja berisi enam alias dan satu koreksi margin; bukan keseluruhan S-02.
+- B17: ditemukan dalam kelompok catatan yang diperiksa Jatmika dan Sekar. Jatmika mengambil custody; Sekar membaca entri yang dibuka bersama. Bagus mengetahui keberadaan daftar, tetapi tidak diberi akses membaca isinya.
+- Sebelum B19: Jatmika menyimpan EV-09 dalam kantong dokumen pada tas perjalanannya.
+- B19: dicuri dari kantong saat kamar tidak dijaga; setelah pencurian status `MISSING`, kustodian dan lokasi berikutnya UNKNOWN.
+
+### CU-014 — EV-10, tiruan yang ditinggalkan B19
+- Unit terpisah dari EV-09; dibuat oleh pihak tak dikenal dan diletakkan di tempat EV-09 semula disimpan.
+- Penemu/pemegang: Jatmika menemukan EV-10 setelah kembali ke kamar dan mengambilnya untuk dibandingkan.
+- Ciri: tidak memiliki takik sudut kanan bawah, tidak memuat koreksi margin, dan menukar urutan dua alias pada entri keempat/kelima.
+- Pembuat, waktu pembuatan, dan custody sebelum ditinggalkan tetap UNKNOWN.
+
+`CU-010` tetap dokumen pembanding generik dan tidak dialihkan ke B19. Tidak ada custody untuk MSG-005 karena kebocoran disampaikan secara lisan.
+

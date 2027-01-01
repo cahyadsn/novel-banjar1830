@@ -804,3 +804,18 @@ MSG-002 tetap `NO ROUTE CLAIM`; MSG-001 tetap rantai informasi lisan tanpa rute 
 | REGRESSION-AUDIT | `000_regression_audit_scene_card_integration_002.md` | 8 register diperiksa; PASS WITH OPEN LIMITATIONS. | COMPLETED |
 
 **Keputusan:** integrasi selesai. Sertifikasi drafting final tetap ditahan sampai blocker P0 dan persyaratan P1 diselesaikan melalui patch pada dokumen pemilik.
+
+## P0-RESOLUTION-PATCH-003 — keputusan dan propagasi kanonis
+
+**Status:** APPLIED — 1 Januari 2027. Mode otorisasi OTONOM disetujui eksplisit pengguna. Patch ini menjadi keputusan kanonis eksplisit untuk B11/B19/B23.
+
+Dokumen pemilik yang diperbarui: Master Plot, Timeline, Character Profile, Character Matrix, Evidence Register, Custody Ledger, Message Ledger, POV Knowledge Ledger, Mystery Ledger, Route Ledger, dan Scene Card Matrix. File patch: `000_p0_resolution_patch_003.md`.
+
+ID baru yang diaktifkan: EV-06 (catatan kedua B11), EV-09 (petikan daftar saksi S-02 yang dicuri B19), EV-10 (tiruan yang ditinggalkan B19); CU-012, CU-013, CU-014. `CU-010` tetap generik. `MSG-005` dan `MSG-013` tetap satu-satunya ID pesan untuk kebocoran dan pengakuan; tidak ada objek fisik atau custody untuk kebocoran.
+
+Status B11/B19/B23: `RESOLVED FOR DRAFTING`. Identitas penyerang B11, pencuri/pembuat tiruan B19, dan penghubung/pengamat B23 tetap anonim secara sengaja. Route feasibility B23 belum disertifikasi karena titik, jarak, moda, dan ETA tidak ditetapkan.
+
+
+## REGRESSION AUDIT — P0-RESOLUTION-PATCH-003
+
+`000_regression_audit_p0_resolution_patch_003.md` disimpan sebagai audit silang pascapropagasi. Hasil `PASS WITH OPEN LIMITATIONS`: B11/B19/B23 `RESOLVED FOR DRAFTING`; identitas pelaku anonim tetap misteri sengaja; kelayakan rute B23 belum disertifikasi. Seluruh guardrail dan ID EV-06/09/10, CU-012/013/014, MSG-005/013 telah diperiksa.

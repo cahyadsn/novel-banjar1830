@@ -655,3 +655,14 @@ Jatmika tidak memperoleh lokasi Ayah langsung dari EV-05 atau dari surat. Setela
 ## TEMPORAL-PATCH-001 — sinkronisasi sebab-akibat akhir
 
 Urutan waktu yang mengikat untuk rangkaian misteri Ayah adalah: penerimaan surat dan rumor B01 (2 Mei) → akses ulang surat B04 (3 Mei) → pertemuan Ayah–Ki sebagai sumber MSG-016 (12 Mei) → akses ulang surat B42 (14 Mei) → EV-05 B47 dan inferensi B48 (16 Mei) → B49–B52 (17–20 Mei) → relay MSG-016 B52 → perjalanan/pertemuan B53 (21 Mei) → penjelasan Ayah B54 (21 Mei). Pertemuan 12 Mei tidak membocorkan pengetahuan kepada Jatmika sebelum relay 20 Mei. B48 tetap inferensi; B53 adalah konfirmasi langsung pertama Jatmika. Semua tanggal/jam merupakan FIC-R dan tidak menambah fakta sejarah atau menutup gap bab lain.
+
+## P0-RESOLUTION-PATCH-003 — keputusan kanonis B11/B19/B23
+
+B11: catatan kedua adalah EV-06, satu lembar catatan kecil terlipat dengan teks “Jangan ukur dari air yang berjalan. Batu yang tetap menyimpan hitungan. Nama berada di sisi yang tidak disalin.” Jatmika menemukannya di celah batu tetap di tepi sungai. Serangan pada malam yang sama ditujukan untuk merebut EV-06; Jatmika terluka dangkal pada lengan bawah kiri, Bagus menjadi satu-satunya saksi selain Jatmika, dan penyerang tak dikenal melarikan diri tanpa mengambil catatan. Ki Wirasentika tidak hadir. Identitas penyerang sengaja ditahan.
+
+B19: dokumen yang dicuri adalah EV-09, salinan kerja/petikan daftar kesaksian S-02; benda yang ditinggalkan adalah EV-10, tiruan terpisah. EV-09 hilang dari kantong dokumen dalam tas Jatmika ketika kamar penginapan tidak dijaga; pencuri tak dikenal masuk melalui pintu samping yang tidak terkancing sempurna dan meninggalkan EV-10. Perbedaan yang dapat diamati: takik sudut kanan bawah dan koreksi margin pada EV-09 tidak ada pada EV-10; dua alias tertukar pada EV-10. Bagus bukan pencuri yang ditetapkan.
+
+B23: Bagus membocorkan secara lisan rencana kelompok meninggalkan lokasi Mbah Kertawana pada pagi berikutnya, bergerak ke selatan dan kembali menuju kawasan Banjarwatulembu. Ia memperoleh informasi dari pembicaraan rencana perjalanan yang ia hadiri. Seorang laki-laki tak dikenal mengancam akan mencederainya; Bagus menyampaikan informasi kepada penghubung tak dikenal, yang meneruskannya kepada pengamat di persimpangan jalur selatan. Pengakuan Bagus tetap terjadi pada B46. Tidak ada bukti bahwa ia mengetahui seluruh rencana lawan atau terlibat dalam B11/B19.
+
+**Status:** B11/B19/B23 `RESOLVED FOR DRAFTING`; identitas penyerang, pencuri/pembuat tiruan, dan jaringan penerima tetap misteri yang disengaja.
+

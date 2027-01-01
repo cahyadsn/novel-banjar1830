@@ -539,3 +539,12 @@ Urutan sinkronisasi minimum:
 | Jatmika | Sampai B48 | Inferensi kuat, tidak tahu lokasi. | EV-01, EV-02, EV-05. | Belum mengetahui Ki telah bertemu Ayah. |
 | Jatmika | B52 | Mengetahui PT-008 dan bahwa seseorang akan menunggu. | MSG-016. | Hearsay; belum tahu siapa yang menunggu. |
 | Jatmika | B53 | Konfirmasi langsung Ayah hidup. | Pengalaman langsung. | Motif tetap belum terverifikasi penuh. |
+
+## P0-RESOLUTION-PATCH-003 — perubahan akses/aksi karakter
+
+- **Raden Jatmika:** korban serangan B11; luka sayat dangkal pada lengan bawah kiri, tidak menghambat perjalanan jangka panjang. Penemu dan kustodian EV-06; kustodian EV-09 sebelum dicuri; penemu EV-10.
+- **Bagus Wicaksana:** saksi langsung B11; membantu Jatmika, tidak memegang EV-06. Pada B17–B19 mengetahui keberadaan daftar tetapi tidak membaca isinya. Setelah B22 diancam secara fisik oleh laki-laki tak dikenal dan membocorkan rencana perjalanan secara lisan. Kebocoran tidak sama dengan pencurian EV-09 atau serangan B11.
+- **Sekar:** membaca bagian EV-09 yang dibuka bersama Jatmika; tidak menguasai dokumen. Ia dan Jatmika meninggalkan kamar B19 untuk memeriksa kegaduhan halaman, sehingga kamar tidak dijaga.
+- **Ki Wirasentika:** tidak hadir pada serangan B11; jangan beri pengetahuan dini tentang EV-06 atau identitas penyerang.
+- **Penyerang B11, pencuri/pembuat EV-10, penghubung dan pengamat B23:** peran fiktif anonim; tidak diberi nama, biografi, afiliasi spesifik, atau relasi baru sampai ada keputusan/payoff berikutnya.
+
