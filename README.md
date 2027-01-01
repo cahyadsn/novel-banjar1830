@@ -34,7 +34,7 @@ Pada 1833, **Raden Jatmika** kembali ke kawasan Banjarmangu setelah menerima kab
 Repositori terdiri dari dua direktori utama:
 
 - **`panduan/`** — Dokumen induk, riset sejarah, register/ledger kanonis, matriks karakter, matriks kartu adegan, dan dokumen audit utama (17 file).
-- **`docs/`** — Patch kanonis, resolusi temuan kritis (P0), uji kelayakan rute/waktu, ekspansi Scene Card, dan laporan *regression/certification audit* (26 file).
+- **`docs/`** — Patch kanonis, resolusi temuan kritis (P0), uji kelayakan rute/waktu, ekspansi Scene Card, dan laporan *regression/certification audit* (28 file).
 
 ### 1. Dokumen Induk & Kendali (`panduan/`)
 
@@ -77,6 +77,7 @@ Repositori terdiri dari dua direktori utama:
 - [000_p0_resolution_patch_001.md](docs/000_p0_resolution_patch_001.md)
 - [000_p0_resolution_patch_002.md](docs/000_p0_resolution_patch_002.md)
 - [000_p0_resolution_patch_003.md](docs/000_p0_resolution_patch_003.md)
+- [000_b20_p0_resolution_001.md](docs/000_b20_p0_resolution_001.md)
 
 **Laporan Regression Audit:**
 - [000_regression_audit_final_enam_bab_fic_patch_001.md](docs/000_regression_audit_final_enam_bab_fic_patch_001.md)
@@ -92,6 +93,7 @@ Repositori terdiri dari dua direktori utama:
 - [000_scene_certification_audit_001.md](docs/000_scene_certification_audit_001.md)
 - [000_scene_certification_audit_002.md](docs/000_scene_certification_audit_002.md)
 - [000_scene_certification_audit_003.md](docs/000_scene_certification_audit_003.md)
+- [000_scene_certification_audit_004.md](docs/000_scene_certification_audit_004.md)
 
 **Ekspansi Scene Card Individual:**
 - [000_scene_card_expansion_001.md](docs/000_scene_card_expansion_001.md)
@@ -184,7 +186,24 @@ flowchart TD
 
 Riwayat perubahan di bawah ini disusun berdasarkan catatan commit Git repositori (urut dari terbaru ke terawal).
 
-### 2027-01-01 — `36bd151` — SCENE-CERTIFICATION-AUDIT-003
+### 2027-01-02 — `8cc0882` — B20-P0-RESOLUTION-001
+**Perubahan:** `+384 / -8` baris pada 9 file.
+- **Ditambahkan (`docs/`):**
+  - `docs/000_b20_p0_resolution_001.md` (`+92` baris) — Resolusi temuan kritis P0 untuk Bab 20 (B20).
+  - `docs/000_scene_certification_audit_004.md` (`+120` baris) — Laporan audit sertifikasi adegan tahap 004.
+- **Diperbarui (`panduan/`):**
+  - `panduan/000_scene_card_matrix.md` (`+86` baris)
+  - `panduan/000_custody_ledger.md` (`+31` baris)
+  - `panduan/000_evidance_register.md` (`+15` baris)
+  - `panduan/000_project_document_control.md` (`+15` baris)
+  - `panduan/000_route_ledger.md` (`+12` baris)
+  - `panduan/000_mystery_ledger.md` (`+11` baris)
+  - `panduan/000_pov_knowledge_ledger.md` (`+10` baris)
+
+### 2027-01-01 — `5945bc9` — Update README.md
+- Memperbarui dokumentasi repositori dan Change Log (di-*rebase* di atas `8ef9190`).
+
+### 2027-01-01 — `54c6ab3` — SCENE-CERTIFICATION-AUDIT-003
 **Perubahan:** `+248 / -1` baris pada 6 file (termasuk pemindahan 3 file dari `panduan/` ke `docs/`).
 - **Ditambahkan (`docs/`):**
   - `docs/000_scene_certification_audit_003.md` (`+111` baris) — Sertifikasi drafting B11 (`CERTIFIED FOR DRAFTING`) dan B19 (`CERTIFIED FOR DRAFTING — HANDOFF LIMITATION`).
