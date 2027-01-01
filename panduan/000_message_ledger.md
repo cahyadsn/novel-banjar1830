@@ -692,3 +692,12 @@ Patch Bab 47–54 tidak menambah `MSG` baru. `MSG-001` tetap kabar lisan melalui
 - `MSG-001`: rantai informasi final `Ayah (pengatur rekayasa) → perantara yang ditugasi → Nyai Sembadra → Jatmika`. Nyai meneruskan kabar pada 2 Mei 1833, 10.15 (`FIC-R`); ia bukan saksi kematian. Identitas perantara, waktu/tempat upstream, kata-kata persis, dan dasar kepercayaan tetap `UNKNOWN / SOURCE GAP — BOUNDED`.
 - Dua jalur terpisah: kurir surat bukan perantara rumor. `MSG-001` tidak memiliki objek fisik; `EV-02` adalah representasi klaim dan `CU-002` `NOT-APPLICABLE`.
 - Tidak ada detail rute/metadata upstream yang boleh ditambahkan tanpa penanaman adegan dan audit Route/Timeline. `MSG-011` tetap retired/merged ke `MSG-002`.
+
+## TEMPORAL-PATCH-001 — waktu pesan, penerimaan, dan pengetahuan
+
+- `MSG-002`: waktu penerimaan Jatmika 2 Mei 1833, 08.30 (`FIC-R`). Waktu penulisan, penitipan, keberangkatan, upstream handoff, dan perjalanan kurir tetap `UNKNOWN / BOUNDED`; jangan dihitung mundur dari jam penerimaan.
+- `MSG-001`: relay Nyai→Jatmika 2 Mei 1833, 10.15 (`FIC-R`). Ini bukan waktu kematian atau waktu rumor pertama dibuat/beredar. Upstream timing/location tetap bounded unknown.
+- `MSG-016`: sumber Ayah→Ki 12 Mei 1833, 16.00–17.00; relay Ki→Jatmika B52, 20 Mei 1833, 16.00–17.00. Waktu sumber dan waktu penerima tahap kedua adalah dua peristiwa berbeda. Jatmika baru menerima isi terbatas pada B52.
+- `MSG-014`: penjelasan Ayah disampaikan B54, 21 Mei 1833, 11.15–13.00; waktu rekayasa/penyebaran rumor tetap tidak ditetapkan.
+- B04 (3 Mei 16.00–17.00) dan B42 (14 Mei 19.00–19.45) adalah akses ulang pada satu `MSG-002` fisik, bukan pesan baru.
+Lihat matriks temporal lengkap pada TEMPORAL-PATCH-001.

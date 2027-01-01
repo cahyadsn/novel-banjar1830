@@ -567,3 +567,11 @@ Patch ini tidak mengubah `MSG-001`, `MSG-002`, `MSG-003`, `MSG-014`, `EV-01`, `E
 - Tidak ada objek fisik yang menyertai `MSG-001`; `CU-002` tetap `NOT-APPLICABLE`.
 - Identitas kurir dan perantara, metadata upstream, kata-kata lengkap, dan dasar kepercayaan tidak ditambahkan. Seluruh unknown tersebut berstatus `UNKNOWN / SOURCE GAP — BOUNDED`.
 - Dua penerimaan B01 adalah jangkar fiktif yang berbeda: surat 08.30 dan kabar lisan 10.15 pada 2 Mei 1833. Keduanya `FIC-R`, bukan fakta sejarah.
+
+## TEMPORAL-PATCH-001 — waktu observasi dan status bukti
+
+`EV-01`/surat `MSG-002`: waktu penerimaan Jatmika 2 Mei 1833 08.30; akses ulang B04 3 Mei 16.00–17.00 dan B42 14 Mei 19.00–19.45 merujuk unit fisik yang sama. Waktu penulisan/penitipan/upstream tetap bounded unknown; pengenalan tulisan oleh Jatmika bukan autentikasi independen.
+
+`EV-02` merepresentasikan klaim rumor yang disampaikan Nyai pada 2 Mei 1833 10.15; waktu kematian dan waktu asal rumor tidak ditetapkan. Jangan memperlakukan waktu penerimaan rumor sebagai waktu peristiwa.
+
+`EV-05` diobservasi B47 pada 16 Mei 1833 09.00–10.30; waktu pembuatan, maker, custody pra-penemuan, dan akses sebelumnya tetap UNKNOWN. Inferensi B48 pada 16.00–17.00 tidak menaikkan autentikasi atau atribusi EV-05.

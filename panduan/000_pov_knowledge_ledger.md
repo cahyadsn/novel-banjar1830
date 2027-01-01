@@ -619,3 +619,13 @@ Jatmika pada Bab 1 hanya mengetahui bahwa Nyai Sembadra menyampaikan klaim kemat
 - Pada 2 Mei 1833, 10.15 (`FIC-R`), Jatmika mengetahui Nyai menyampaikan kabar kematian. Ia tidak mengetahui bahwa Ayah mengatur rekayasa, tidak mengetahui identitas perantara, dan tidak memiliki bukti kematian.
 - Nyai hanya ditetapkan menerima kabar turunan dan meneruskannya. Apakah ia mengetahui identitas perantara atau motif rekayasa tetap `UNKNOWN`; jangan menambahkan pengetahuan itu tanpa adegan.
 - Kurir surat dan perantara rumor tidak boleh dianggap satu orang. Tokoh lain tidak memperoleh pengetahuan MSG-001/MSG-002 tanpa jalur yang tercatat.
+
+## TEMPORAL-PATCH-001 — waktu akses dan batas pengetahuan
+
+Waktu pengetahuan yang mengikat:
+- Jatmika: menerima surat 2 Mei 1833 08.30; menerima kabar hearsay dari Nyai 10.15; membaca lebih teliti surat yang sama B04 3 Mei 16.00–17.00; memeriksa ulang B42 14 Mei 19.00–19.45.
+- Ki: mengetahui Ayah hidup dalam pertemuan langsung 12 Mei 16.00–17.00; pengetahuan ini tidak otomatis diketahui Jatmika.
+- Jatmika: mengobservasi EV-05 B47 16 Mei 09.00–10.30; menyusun inferensi B48 16.00–17.00; menerima relay lokasi PT-008 pada B52 20 Mei 16.00–17.00; mengonfirmasi Ayah hidup melalui pengalaman langsung B53 21 Mei 10.00–11.00; mendengar penjelasan Ayah B54 11.15–13.00.
+- B52 hanya memberi lokasi PT-008 dan kabar seseorang menunggu; identitas orang itu belum diketahui Jatmika.
+- Nyai bukan saksi kematian. Kurir surat dan perantara rumor adalah dua peran terpisah. Waktu upstream keduanya tetap bounded unknown.
+Detail akses, sumber, dan batas inferensi mengikuti matriks tokoh pada TEMPORAL-PATCH-001.

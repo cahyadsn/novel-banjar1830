@@ -520,3 +520,7 @@ M-01 mengikuti dua kanal berbeda: surat fisik `MSG-002`/`EV-01`/`CU-001` (Ayah �
 - `MSG-001`/`EV-02` adalah rumor lisan yang direkayasa Ayah: Ayah→perantara→Nyai→Jatmika. Nyai bukan saksi kematian; rumor membuktikan penerimaan klaim, bukan kematian.
 - Ketidakselarasan kedua kanal mendukung penyelidikan. Tidak boleh menjadikan rumor sebagai bukti objektif atau surat sebagai konfirmasi hidup sebelum B53.
 - Identitas kurir dan perantara tetap tidak diketahui; keduanya tidak boleh digabungkan. Detail upstream dan alasan rumor dipercaya tetap bounded unknown.
+
+## TEMPORAL-PATCH-001 — urutan pengungkapan misteri Ayah
+
+Urutan pengungkapan yang wajib dipertahankan: B01 (surat 08.30; rumor 10.15, 2 Mei) → B04 (3 Mei) → B42 (14 Mei) → B47 (observasi EV-05, 16 Mei pagi) → B48 (inferensi 16 Mei sore) → B49–B51 (17–19 Mei) → B52 (relay lokasi, 20 Mei) → B53 (konfirmasi langsung, 21 Mei) → B54 (penjelasan Ayah, 21 Mei). Ki memperoleh pengetahuan Ayah hidup pada 12 Mei, tetapi Jatmika tidak menerimanya hingga relay B52. B48 bukan konfirmasi; B52 bukan identifikasi orang yang menunggu; B53 konfirmasi langsung; B54 adalah kesaksian yang masih dapat diuji. Semua slot FIC-R.

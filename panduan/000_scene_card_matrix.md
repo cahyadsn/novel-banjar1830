@@ -927,3 +927,16 @@ Seluruh slot ini adalah rekonstruksi fiktif untuk kontinuitas, bukan tanggal sej
 - **B04:** pembacaan lebih teliti surat fisik `MSG-002` yang sama; tidak menambah dokumen atau pengetahuan tentang identitas kurir.
 - **B42:** pemeriksaan ulang surat fisik yang sama; `MSG-011` tetap alias retired, bukan pesan/surat baru.
 - Waktu upstream surat dan rumor tetap bounded unknown; lokasi adegan dan perjalanan tidak boleh dipalsukan presisinya. B01/B04/B42 tetap `PROVISIONAL`.
+
+## TEMPORAL-PATCH-001 — waktu adegan dan akses POV
+
+Metadata waktu wajib dipakai pada Scene Card terdampak:
+- B01: 2 Mei 1833; `MSG-002` diterima 08.30; `MSG-001` diteruskan Nyai 10.15.
+- B04: 3 Mei 16.00–17.00; pembacaan lebih teliti surat fisik yang sama.
+- B42: 14 Mei 19.00–19.45; pemeriksaan ulang surat yang sama.
+- B47: 16 Mei 09.00–10.30; observasi EV-05, bukan atribusi pembuat.
+- B48: 16 Mei 16.00–17.00; inferensi, bukan konfirmasi.
+- B49–B52: masing-masing 17 Mei 08.00–12.00; 18 Mei 09.00–15.00; 19 Mei 14.00–17.00; 20 Mei 16.00–17.00.
+- B53: 21 Mei, perjalanan 07.00–sekitar 09.30/10.00, pertemuan 10.00–11.00.
+- B54: 21 Mei 11.15–13.00.
+Pertemuan Ayah–Ki pada 12 Mei adalah peristiwa off-page yang memberi Ki pengetahuan; jangan tampilkan sebagai pengetahuan Jatmika sampai MSG-016 diteruskan pada B52. Seluruh slot FIC-R. Scene Card tetap PROVISIONAL.

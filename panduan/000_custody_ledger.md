@@ -663,3 +663,11 @@ Rantai fisik CU-001 dikunci pada tingkat peran: Ayah → kurir titipan → Jatmi
 - `CU-002`: tidak ada rantai custody fisik. `MSG-001` hanya transmisi lisan Ayah→perantara→Nyai→Jatmika; Nyai menyampaikan kepada Jatmika 2 Mei 1833, 10.15 (`FIC-R`). Jangan membuat CE atau kustodian fisik untuk perantara/Nyai.
 - Kurir `MSG-002` dan perantara `MSG-001` adalah dua peran berbeda dan tidak boleh digabungkan.
 - `CA` untuk pembacaan B04/B42 tetap akses terhadap satu surat yang sama; tidak ada custody event baru hanya karena pembacaan ulang.
+
+## TEMPORAL-PATCH-001 — waktu custody dan akses benda
+
+`CU-001` mengikuti satu surat fisik `MSG-002`/`EV-01`: Jatmika menerima 2 Mei 1833 08.30 (`FIC-R`); akses baca ulang B04 3 Mei 16.00–17.00 dan B42 14 Mei 19.00–19.45 tidak menciptakan unit baru atau perpindahan custody baru. Waktu sebelum penerimaan, identitas kurir, titik serah upstream, serta kondisi/segel tetap bounded unknown.
+
+`CU-002` tetap `NOT-APPLICABLE` untuk kabar lisan `MSG-001`; Nyai menyampaikan kepada Jatmika 2 Mei 1833 10.15. Jangan membuat custody fisik untuk rumor.
+
+`EV-05`/`CU-011`: waktu observasi B47 16 Mei 1833 09.00–10.30 bukan waktu pembuatan atau waktu awal custody. Pra-penemuan custodian, jalur masuk, dan akses tetap UNKNOWN. Jangan menyimpulkan Jatmika membawa/menguasai objek hanya dari observasi.

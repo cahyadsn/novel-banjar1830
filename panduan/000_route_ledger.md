@@ -899,3 +899,7 @@ Rute Ayah–Ki pada 12 Mei tidak dirinci sebagai perjalanan layar; lokasi pertem
 ### 18.3 Pemisahan dan status
 
 `MSG-002` dan `MSG-001` adalah dua kanal terpisah. Kurir surat bukan perantara rumor. Kedua penerimaan B01 hanya memberi jangkar waktu penerima, bukan data untuk menghitung perjalanan upstream. Status rute surat: `OPEN — NO ROUTE CLAIM`; status rumor: `ORAL INFORMATION CHAIN — NO PHYSICAL ROUTE CLAIM`.
+
+## TEMPORAL-PATCH-001 — jangkar perjalanan dan batas estimasi
+
+RT-007 tetap satu-satunya rute dalam rangkaian akhir yang memiliki slot perjalanan terjadwal: 21 Mei 1833 (`FIC-R`), B53, berangkat 07.00 dari kawasan Banjarmangu dan tiba di PT-008 sekitar 09.30–10.00; lintasan 4–6 km dan durasi 2–3 jam adalah rekonstruksi fiktif. Pertemuan berlangsung dalam slot 10.00–11.00; B54 mulai 11.15. Tidak ada rute/ETA upstream yang boleh dibuat untuk kurir MSG-002 atau perantara MSG-001. Titik asal, titik serah, moda, lintasan, dan waktu keberangkatan mereka tetap bounded unknown. Waktu penerimaan 08.30/10.15 bukan dasar untuk menghitung waktu tempuh.

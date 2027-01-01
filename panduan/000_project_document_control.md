@@ -714,3 +714,11 @@ Patch ini menjadi keputusan terbaru untuk jalur informasi Bab 48–53 dan metada
 | Patch | Dampak | Status |
 |---|---|---|
 | `PROVENANCE-PATCH-004` | Mengunci rantai peran surat dan rumor, jangkar penerimaan B01, serta membatasi metadata upstream sebagai bounded unknown. | APPLIED — PASS WITH OPEN LIMITATIONS; certification WITHHELD |
+
+## TEMPORAL-PATCH-001 — kontrol perubahan dan status
+
+**Status patch:** `APPLIED — CANONICAL FICTIONAL TIME ANCHORS CONSOLIDATED / GLOBAL CALENDAR PARTIAL / NOT CERTIFIED`.
+
+Dokumen pemilik yang dipropagasikan: Timeline, Message, POV Knowledge, Route, Master Plot, Scene Card Matrix, Evidence Register, Custody Ledger, Mystery Ledger, dan Audit Jam-per-Jam. Dokumen patch: `000_temporal_patch_001_finalisasi_metadata_waktu.md`; regression audit: `000_regression_audit_temporal_patch_001.md`.
+
+Jangkar FIC-R yang disinkronkan meliputi B01, B04, B42, B47–B54, serta pertemuan Ayah–Ki 12 Mei sebagai sumber MSG-016. Semua tanggal/jam bersifat fiksi naratif. Kalender B01–B60 belum lengkap; metadata upstream MSG-001/002 dan gap P0 lain tetap terbuka. B01/B04/B42/B47/B48/B49/B50/B51/B52/B53/B54 tetap PROVISIONAL. Tidak ada sertifikasi Scene Card, rute historis, atau audit jam-per-jam global.

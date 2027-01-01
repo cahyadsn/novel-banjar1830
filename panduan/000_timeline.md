@@ -436,3 +436,11 @@ Semua tanggal/jam berikut adalah rekonstruksi cerita (`FIC-R`), bukan fakta seja
 | Penyampaian perantara kepada Nyai | `UNKNOWN` | Harus terjadi sebelum Nyai menyampaikan kabar kepada Jatmika; tidak diberi presisi palsu. |
 
 Surat diterima 1 jam 45 menit sebelum kabar disampaikan kepada Jatmika. Urutan penerimaan ini tidak menentukan urutan atau waktu upstream kedua jalur. Kurir surat dan perantara rumor tetap dua peran berbeda. Semua waktu yang ditetapkan adalah rekonstruksi fiktif (`FIC-R`), bukan fakta sejarah.
+
+## TEMPORAL-PATCH-001 — konsolidasi jangkar kronologi dan waktu pengetahuan
+
+Jangkar kanonis fiktif (`FIC-R`) kini dikonsolidasikan dalam `000_temporal_patch_001_finalisasi_metadata_waktu.md`. Urutan yang berlaku: B01 2 Mei 1833 (surat 08.30; kabar lisan 10.15) → B04 3 Mei 16.00–17.00 → pertemuan Ayah–Ki 12 Mei 16.00–17.00 → B42 14 Mei 19.00–19.45 → B47 16 Mei 09.00–10.30 → B48 16 Mei 16.00–17.00 → B49 17 Mei 08.00–12.00 → B50 18 Mei 09.00–15.00 → B51 19 Mei 14.00–17.00 → B52 20 Mei 16.00–17.00 → B53 21 Mei 07.00–11.00 (RT-007; tiba 09.30–10.00) → B54 21 Mei 11.15–13.00.
+
+**Pemisahan waktu:** pertemuan Ayah–Ki pada 12 Mei adalah waktu sumber MSG-016; relay Ki–Jatmika pada 20 Mei adalah waktu penerimaan/pengetahuan Jatmika. B47 pagi mendahului inferensi B48 sore. B53 perjalanan mendahului konfirmasi langsung; B54 adalah percakapan/penjelasan setelah pertemuan.
+
+Tanggal bab lain tidak diisi. Semua jangkar di atas FIC-R, bukan fakta sejarah. Calendar gap B01–B60 tetap OPEN di luar jangkar yang tercantum.
