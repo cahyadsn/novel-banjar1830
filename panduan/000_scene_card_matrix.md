@@ -836,6 +836,7 @@ Jika sebuah gap tidak menghalangi logika adegan, adegan dapat tetap `PROVISIONAL
 | 0.1 | 31-12-2026 | Matriks awal 60 bab disusun dari struktur dramatik dalam panduan utama; rincian scene-level dan kronologi tetap provisional. | PROVISIONAL |
 | 0.2 | 01-01-2027 | Sinkronisasi provenance surat dan kabar kematian ayah pada B01/B04/B42/B48/B53/B54; penambahan batas dialog, pengetahuan, custody, dan regression checks. B04 ditahan karena konflik MSG-003. | PARTIAL-SYNC / B04 HELD |
 | 0.3 | 01-01-2027 | Menyelesaikan konflik MSG-003: B04 diubah menjadi “Frasa yang Telah Ditemukan”; CL-04 dipetakan ke isi MSG-002; MSG-003 tetap jalur terpisah tanpa tautan CL/EV/CU yang belum terbukti; regression audit enam bab dicatat. | CONFLICT CLOSED / SIX-CHAPTER AUDIT CONDITIONAL |
+| 0.4 | 01-01-2027 | SCENE-CARD-EXPANSION-001: 14 Scene Card individual dibuat untuk B01, B04, B42, dan B47–B54; semua tetap provisional dan gap ditandai eksplisit. | APPLIED / CERTIFICATION WITHHELD |
 
 **Prinsip penutup:** Scene Card adalah kontrak kerja antara plot, karakter, misteri, bukti, kronologi, dan prosa. Tidak ada adegan yang boleh memperoleh kepastian hanya karena terdengar dramatis. Semua detail harus dapat ditelusuri, diuji, atau secara terbuka diberi label sebagai rekonstruksi/fiksi.
 
@@ -960,3 +961,1041 @@ Pertemuan Ayah–Ki pada 12 Mei adalah peristiwa off-page yang memberi Ki penget
 - Temuan P0/P1 per bab, cross-audit B01/B04/B42 dan B47–B54, serta daftar tindakan korektif terdapat pada `000_scene_certification_audit_001.md`.
 - Tidak ada perubahan kanon, waktu, lokasi, provenance, custody, pengetahuan, atau status bukti dalam audit ini. Unknown tetap unknown; RT-007 tetap rekonstruksi fiktif yang hanya lolos uji konsistensi naratif.
 - **Keputusan:** `COMPLETED — CERTIFICATION WITHHELD / 0 OF 60 CERTIFIED`.
+
+
+## SCENE-CARD-EXPANSION-001 — pemecahan adegan terpilih menjadi Scene Card individual
+
+**Status:** `APPLIED — 14 SCENE CARDS CREATED / PROVISIONAL / CERTIFICATION NOT REQUESTED`  
+**Cakupan tahap ini:** B01, B04, B42, B47, B48, B49, B50, B51, B52, B53, B54.  
+**Prinsip:** pemecahan mengikuti beat dan jangkar yang sudah ada. Scene Card tidak mengisi lokasi, waktu sub-adegan, dialog, benda, saksi, rute, atau tindakan custody yang belum ditetapkan. `OPEN` dan `SOURCE GAP` dipertahankan secara eksplisit. Semua tanggal/jam yang telah dikunci adalah `FIC-R`, bukan fakta sejarah.
+
+### B01 — Surat dari Banjarmangu
+
+#### B01-S01 — Penyerahan surat
+- **Bab/urutan:** B01, beat penerimaan surat; urutan kronologis pertama pada bab.
+- **Tanggal dan waktu:** 2 Mei 1833, 08.30 (`FIC-R`), waktu penerimaan Jatmika.
+- **Lokasi:** `OPEN` — lokasi spesifik penerimaan belum ditetapkan.
+- **POV:** Jatmika.
+- **Tujuan POV:** menerima dan memahami surat yang dititipkan ayah tanpa menyimpulkan keadaan ayah saat ini.
+- **Hambatan/tekanan:** asal-usul upstream surat, identitas kurir, dan kondisi autentikasi belum diketahui Jatmika/pembaca.
+- **Aksi dan pilihan:** Jatmika menerima satu surat fisik dari kurir titipan tepercaya. Kurir hanya menjalankan penyerahan surat; tidak menyampaikan rumor kematian.
+- **Perubahan pada akhir adegan:** Jatmika memiliki satu surat yang diatribusikan sementara kepada ayah berdasarkan pengenalan tulisan; atribusi bukan autentikasi final.
+- **Pengetahuan awal POV:** belum menerima `MSG-002`; pengetahuan sebelumnya sesuai `PK-01` dan catatan penerimaan B01.
+- **Informasi baru:** keberadaan dan isi surat hanya sejauh yang benar-benar dibaca pada tahap ini; cakupan baca awal `OPEN`. Waktu diterima 08.30; jangan mengarang waktu penulisan/pemberangkatan.
+- **Bukti/benda:** `EV-01`, satu surat fisik `OBJ-LETTER-01`; autentikasi tulisan/material masih pending.
+- **Custody sebelum → sesudah:** `CU-001`; Ayah → kurir titipan → Jatmika. Titik serah Ayah→kurir dan identitas kurir `UNKNOWN / SOURCE GAP`; setelah penerimaan Jatmika menjadi kustodian. Lokasi simpan berikutnya `OPEN`.
+- **Pesan:** `MSG-002`; pengirim/penulis di tingkat atribusi plot: Ayah; pembawa: kurir titipan; penerima: Jatmika.
+- **Clue/secret:** `CL-02/CL-06` sesuai keterkaitan B01 pada matriks; surat tidak membuktikan Ayah masih hidup saat diterima.
+- **Rute/pergerakan:** tidak ada Route ID yang sah; `NO ROUTE CLAIM`. Jangan menghubungkan ke RT-004 atau rute lain.
+- **Sumber sejarah/fiksi:** `FIC-R`; adegan dan metadata waktu fiktif untuk kontinuitas.
+- **Dependensi:** `MSG-002`, `EV-01`, `CU-001`, `PK-01`, Timeline B01, Message/Evidence/Custody/Route Ledger.
+- **Exit beat:** surat menjadi benda yang perlu dipahami; Jatmika belum tahu kabar kematian yang akan diterimanya kemudian.
+- **Risiko kontinuitas:** menciptakan surat kedua; menampilkan identitas/rute kurir; menganggap tulisan autentik; mengaitkan kurir dengan perantara rumor; menyimpulkan Ayah hidup.
+- **Status:** `PROVISIONAL`.
+
+#### B01-S02 — Kabar yang diteruskan Nyai Sembadra
+- **Bab/urutan:** B01, beat penerimaan kabar lisan; terjadi setelah penerimaan surat pada jangkar waktu.
+- **Tanggal dan waktu:** 2 Mei 1833, 10.15 (`FIC-R`), waktu Nyai menyampaikan kabar kepada Jatmika.
+- **Lokasi:** `OPEN` — lokasi percakapan tidak ditetapkan.
+- **POV:** Jatmika.
+- **Tujuan POV:** memahami kabar yang disampaikan dan menilai statusnya sebagai informasi, bukan fakta yang disaksikan.
+- **Hambatan/tekanan:** Nyai bukan saksi kematian; identitas perantara, waktu/lokasi upstream, dan alasan kabar dipercaya tetap tidak diketahui.
+- **Aksi dan pilihan:** Nyai menyampaikan kabar kematian yang ia terima dari orang lain. Jatmika dapat bertanya tentang sumber, tetapi jawaban rinci yang belum diputuskan tetap `OPEN`.
+- **Perubahan pada akhir adegan:** Jatmika mengetahui bahwa ayahnya dikabarkan meninggal (`R`/hearsay), bukan bahwa kematian telah terbukti.
+- **Pengetahuan awal POV:** Jatmika telah menerima surat pada 08.30; belum menerima rumor ini.
+- **Informasi baru:** `MSG-001` diteruskan Nyai kepada Jatmika pada 10.15; reliabilitas terbatas karena hearsay. Nyai tidak mengaku melihat jenazah atau menyaksikan kematian.
+- **Bukti/benda:** `EV-02` sebagai representasi klaim rumor; tidak ada benda fisik yang diserahkan.
+- **Custody sebelum → sesudah:** `CU-002 = NOT-APPLICABLE`; tidak ada custody fisik.
+- **Pesan:** `MSG-001`; rantai peran Ayah → perantara → Nyai Sembadra → Jatmika. Perantara rumor bukan kurir `MSG-002`; identitas upstream tetap bounded unknown.
+- **Clue/secret:** `M-01`, `CL-02/CL-06` sesuai matriks; rumor tidak boleh diperlakukan sebagai bukti kematian.
+- **Rute/pergerakan:** rantai informasi lisan; tidak ada rute geografis/Route ID yang dapat diklaim.
+- **Sumber sejarah/fiksi:** `FIC-R`; transmisi kabar dan waktunya merupakan rekonstruksi fiktif.
+- **Dependensi:** `MSG-001`, `EV-02`, `CU-002`, `PK-01`, Timeline B01, Message/Evidence/Custody/POV Ledger.
+- **Exit beat:** ketidakselarasan antara surat dan rumor menjadi tekanan bagi Jatmika; belum menjadi kesimpulan bahwa rumor palsu.
+- **Risiko kontinuitas:** Nyai dibuat saksi mata; rumor diberi detail jenazah/sebab/tanggal kematian; perantara disamakan dengan kurir; waktu 10.15 dipakai menghitung rute upstream.
+- **Status:** `PROVISIONAL`.
+
+#### B01-S03 — Keputusan untuk pulang dan menyelidiki
+- **Bab/urutan:** B01, beat sintesis setelah kedua kanal informasi diterima.
+- **Tanggal dan waktu:** Setelah 2 Mei 1833, 10.15 (`FIC-R`); jam akhir `OPEN`.
+- **Lokasi:** `OPEN`.
+- **POV:** Jatmika.
+- **Tujuan POV:** menentukan respons terhadap dua informasi yang belum dapat dipadukan.
+- **Hambatan/tekanan:** surat tidak membuktikan Ayah hidup; rumor tidak membuktikan Ayah mati; asal kedua jalur belum lengkap.
+- **Aksi dan pilihan:** Jatmika menimbang surat dan kabar lisan lalu memutuskan pulang/menyelidiki. Tidak ada pengetahuan rahasia atau kesimpulan final yang boleh mendahului bukti.
+- **Perubahan pada akhir adegan:** tujuan Jatmika bergeser menjadi mencari kejelasan; motivasi bukan karena ia tahu rumor palsu.
+- **Pengetahuan awal POV:** `PK-01`; telah menerima `MSG-002` dan `MSG-001` pada dua waktu berbeda.
+- **Informasi baru:** tidak ada pesan baru; hanya penalaran Jatmika atas informasi yang sudah diterima.
+- **Bukti/benda:** `EV-01` tetap satu surat; `EV-02` tetap rumor. Tidak ada objek tambahan.
+- **Custody sebelum → sesudah:** surat tetap dalam custody Jatmika menurut `CU-001`; rumor tetap `CU-002 NOT-APPLICABLE`. Lokasi penyimpanan surat `OPEN`.
+- **Pesan:** tidak ada pesan baru; dependensi `MSG-001` dan `MSG-002`.
+- **Clue/secret:** `M-01`, `CL-02/CL-06`; tafsir tetap terbuka.
+- **Rute/pergerakan:** keputusan pulang belum cukup untuk menetapkan rute perjalanan; tidak ada Route ID/ETA.
+- **Sumber sejarah/fiksi:** `FIC-R`; keputusan karakter dalam rancangan fiksi.
+- **Dependensi:** B01-S01, B01-S02; `PK-01`; Message/Evidence/Custody/Timeline/Route Ledger.
+- **Exit beat:** keputusan menyelidiki menggerakkan cerita menuju B02; rincian perjalanan harus menunggu Route Ledger.
+- **Risiko kontinuitas:** Jatmika mengetahui Ayah hidup; Nyai dinyatakan saksi; satu pembawa mengantar kedua kanal; rute dibuat dari waktu penerimaan.
+- **Status:** `PROVISIONAL`.
+
+### B04 — Frasa yang Telah Ditemukan
+
+#### B04-S01 — Membaca ulang frasa “telah ditemukan”
+- **Bab/urutan:** B04, adegan pemeriksaan lebih teliti atas surat.
+- **Tanggal dan waktu:** 3 Mei 1833, 16.00–17.00 (`FIC-R`).
+- **Lokasi:** `OPEN`.
+- **POV:** Jatmika.
+- **Tujuan POV:** mengisolasi frasa yang dapat diuji dan membandingkan kemungkinan rujukannya.
+- **Hambatan/tekanan:** referen frasa, objek yang ditemukan, penemu, dan waktu penemuan belum diketahui.
+- **Aksi dan pilihan:** Jatmika membaca lebih teliti surat fisik yang sama dari B01; menimbang frasa minimum “telah ditemukan” tanpa mengubahnya menjadi penjelasan lengkap.
+- **Perubahan pada akhir adegan:** ia mengetahui frasa tersebut (`K`) tetapi tafsir rujukannya tetap `T`.
+- **Pengetahuan awal POV:** telah menerima surat dan rumor pada B01; belum memiliki jawaban tentang apa yang ditemukan.
+- **Informasi baru:** pembacaan lebih teliti atas teks `MSG-002`; cakupan bagian lain yang dibaca/didengar `OPEN`.
+- **Bukti/benda:** `EV-01`, `OBJ-LETTER-01`; surat yang sama, bukan salinan atau surat kedua.
+- **Custody sebelum → sesudah:** `CU-001`; akses/pembacaan ulang tidak menciptakan custody event baru. Detail siapa hadir/menyentuh surat `OPEN`.
+- **Pesan:** `MSG-002`. `MSG-003` tidak ditampilkan, dikutip, atau diketahui melalui adegan ini; `MSG-011` bukan objek terpisah.
+- **Clue/secret:** `CL-01`, `CL-02`, `CL-04`; `CL-04` adalah petunjuk frasa surat, bukan pesan tujuh baris.
+- **Rute/pergerakan:** tidak ada.
+- **Sumber sejarah/fiksi:** `FIC-R`; isi manuskrip/teks surat adalah elemen fiksi proyek.
+- **Dependensi:** B01-S01; `MSG-002`, `EV-01`, `CU-001`, `CL-01/02/04`, `PK-03`; Timeline B04.
+- **Exit beat:** frasa menjadi pertanyaan investigatif; Jatmika belum tahu Ayah hidup, lokasi Ayah, atau mekanisme pemalsuan.
+- **Risiko kontinuitas:** mengutip isi yang belum dikunci; menetapkan jumlah baris; memberi tokoh lain akses tanpa dicatat; menyamakan `MSG-003` dengan surat ayah.
+- **Status:** `PROVISIONAL`.
+
+### B42 — Surat untuk Jatmika
+
+#### B42-S01 — Pemeriksaan ulang surat yang sama
+- **Bab/urutan:** B42, akses lanjutan terhadap surat B01/B04.
+- **Tanggal dan waktu:** 14 Mei 1833, 19.00–19.45 (`FIC-R`).
+- **Lokasi:** `OPEN`.
+- **POV:** Jatmika.
+- **Tujuan POV:** menilai kembali frasa surat dalam terang petunjuk yang sudah tersedia, bukan menemukan surat baru.
+- **Hambatan/tekanan:** ketidakselarasan lama belum mengungkap lokasi Ayah atau mekanisme pemalsuan; akses Sekar belum diputuskan.
+- **Aksi dan pilihan:** Jatmika memeriksa kembali `MSG-002`/`EV-01`; membandingkan frasa “telah ditemukan” dengan petunjuk yang telah tersedia tanpa menambah tanda, kalimat, segel, lampiran, atau ciri material.
+- **Perubahan pada akhir adegan:** dugaan bahwa kabar kematian mungkin tidak benar menguat (`T`), tetapi belum menjadi konfirmasi Ayah hidup (`C`).
+- **Pengetahuan awal POV:** pengetahuan setelah B04 dan bab-bab sebelumnya sesuai `PK-19`; rincian petunjuk pembanding hanya yang sudah diperoleh Jatmika.
+- **Informasi baru:** tidak ada pesan baru; peningkatan adalah inferensi dari surat dan petunjuk yang sudah ada.
+- **Bukti/benda:** `EV-01`, satu surat fisik `OBJ-LETTER-01`.
+- **Custody sebelum → sesudah:** `CU-001`; pembacaan ulang bukan custody event baru. Akses langsung Sekar/pihak lain `OPEN`.
+- **Pesan:** `MSG-002`; `MSG-011` hanya alias historis `RETIRED / MERGED INTO MSG-002`.
+- **Clue/secret:** `CL-36`, `M-01`, `PK-19`; tidak membuktikan lokasi atau status hidup Ayah.
+- **Rute/pergerakan:** tidak ada.
+- **Sumber sejarah/fiksi:** `FIC-R`; surat dan inferensi berada dalam kanon fiksi.
+- **Dependensi:** B01-S01, B04-S01; `MSG-002`, `EV-01`, `CU-001`, `CL-36`, `M-01`, `PK-19`; Mystery/POV/Timeline Ledger.
+- **Exit beat:** tujuan Jatmika bergeser dari memahami surat menuju mencari cara menguji kemungkinan Ayah masih hidup.
+- **Risiko kontinuitas:** membuat surat kedua/MSG-011 aktif; mengklaim surat membuktikan Ayah hidup; memberi Sekar akses baca tanpa dasar; menambah detail material.
+- **Status:** `PROVISIONAL`.
+
+### B47 — Di Bawah Tanah
+
+#### B47-S01 — Observasi ikat serat pada bundel
+- **Bab/urutan:** B47, beat penemuan/observasi EV-05 dalam ruang penyimpanan.
+- **Tanggal dan waktu:** 16 Mei 1833, 09.00–10.30 (`FIC-R`).
+- **Lokasi:** ruang penyimpanan dalam rancangan fiksi; lokasi spesifik/denah akses `OPEN`.
+- **POV:** Jatmika.
+- **Tujuan POV:** mengamati ruang penyimpanan dan mengenali petunjuk yang relevan tanpa langsung menetapkan maknanya.
+- **Hambatan/tekanan:** asal, pembuat, waktu pembuatan, kustodian pra-penemuan, dan akses terdahulu EV-05 tidak diketahui.
+- **Aksi dan pilihan:** Jatmika mengobservasi ikat serat yang menahan satu bundel; pola simpul balik-ganda mengingatkannya pada pola yang dahulu diajarkan Ayah. Jangan menyatakan ia mengambil/memegang objek kecuali tindakan itu kelak ditetapkan eksplisit.
+- **Perubahan pada akhir adegan:** Jatmika memiliki observasi dan kemiripan memori personal; belum memiliki atribusi pembuat.
+- **Pengetahuan awal POV:** pengetahuan sebelum B47 sesuai `PK-22`; belum tahu siapa membuat atau mengikat EV-05.
+- **Informasi baru:** observasi langsung `EV-05`; kemiripan pola berasal dari memori personal, bukan autentikasi.
+- **Bukti/benda:** `EV-05`, ikat serat/simpul balik-ganda; provenance bounded, autentikasi/atribusi tidak tersedia.
+- **Custody sebelum → sesudah:** `CU-011`; pra-penemuan `UNKNOWN / SOURCE GAP`. Observasi tidak otomatis berarti penguasaan/perpindahan custody.
+- **Pesan:** tidak ada pesan baru.
+- **Clue/secret:** `CL-41/CL-46` dan `M-01` sesuai matriks; kemiripan bukan bukti identitas pembuat.
+- **Rute/pergerakan:** akses ke ruang penyimpanan belum memiliki Route ID; jalur masuk/keluar dan akses ruangan `OPEN`.
+- **Sumber sejarah/fiksi:** `FIC-R`; ruang, objek, dan simpul merupakan rekonstruksi fiktif, bukan artefak sejarah terverifikasi.
+- **Dependensi:** bab sebelumnya; `EV-05`, `CU-011`, `PK-22`, Mystery/Evidence/Custody/Route Ledger.
+- **Exit beat:** petunjuk fisik menjadi salah satu dasar inferensi B48, tetapi tidak memberi lokasi Ayah.
+- **Risiko kontinuitas:** mengatribusikan simpul kepada Ayah; menetapkan tanggal pembuatan; mengarang kustodian/akses; menyatakan Jatmika membawa objek.
+- **Status:** `PROVISIONAL`.
+
+### B48 — Orang yang Telah Mati
+
+#### B48-S01 — Inferensi bahwa Ayah mungkin masih hidup
+- **Bab/urutan:** B48, titik balik inferensial Bagian IV.
+- **Tanggal dan waktu:** 16 Mei 1833, 16.00–17.00 (`FIC-R`).
+- **Lokasi:** `OPEN`.
+- **POV:** Jatmika.
+- **Tujuan POV:** menguji apakah gabungan petunjuk cukup untuk mengubah prioritas penyelidikan.
+- **Hambatan/tekanan:** tiap kanal memiliki keterbatasan; surat lama tidak menjamin keadaan Ayah saat ini; simpul dapat ditiru dan tidak mengidentifikasi pembuat.
+- **Aksi dan pilihan:** Jatmika menimbang ketidakselarasan `MSG-002`/`EV-01` dan `MSG-001`/`EV-02` bersama observasi EV-05 dari B47; mempertimbangkan setidaknya satu alternatif yang masih masuk akal.
+- **Perubahan pada akhir adegan:** inferensi kuat (`T`) bahwa Ayah mungkin hidup; tujuan Jatmika berubah menjadi mencari Ayah. Tidak ada konfirmasi langsung dan lokasi Ayah belum diketahui.
+- **Pengetahuan awal POV:** setelah B47, `PK-22`; mengenal simpul hanya sebagai kemiripan pola.
+- **Informasi baru:** tidak ada pesan baru; sintesis/penalaran `SRC-INF` atas sumber yang telah diterima.
+- **Bukti/benda:** `EV-01`, `EV-02`, `EV-05`; tidak ada objek/pesan tambahan.
+- **Custody sebelum → sesudah:** `CU-001` dan `CU-011` tetap sesuai status masing-masing; `CU-002 NOT-APPLICABLE`. Tidak ada custody event baru yang diasumsikan.
+- **Pesan:** `MSG-001` dan `MSG-002`; keduanya tetap jalur berbeda.
+- **Clue/secret:** `M-01`, `CL-36/CL-41/CL-46`; inferensi bukan payoff identitas.
+- **Rute/pergerakan:** belum ada lokasi/arah pencarian yang ditetapkan; jangan membuat rute menuju PT-008 pada B48.
+- **Sumber sejarah/fiksi:** `FIC-R`; inferensi tokoh dalam plot fiksi.
+- **Dependensi:** B01-S01/S02, B42-S01, B47-S01; `MSG-001/002`, `EV-01/02/05`, `CU-001/002/011`, `PK-22`; Mystery/Timeline/Route Ledger.
+- **Exit beat:** Jatmika memutuskan mencari petunjuk lanjutan; lokasi Ayah tetap tidak diketahui.
+- **Risiko kontinuitas:** menyatakan Ayah hidup sebagai fakta; menyebut pembuat EV-05; mengulang rumor sebagai sumber independen; memberi Jatmika pengetahuan tentang pertemuan Ayah–Ki atau PT-008.
+- **Status:** `PROVISIONAL`.
+
+### B49 — Pintu Terakhir
+
+#### B49-S01 — Meninjau ulang rumah keluarga
+- **Bab/urutan:** B49, pencarian setelah inferensi B48.
+- **Tanggal dan waktu:** 17 Mei 1833, 08.00–12.00 (`FIC-R`).
+- **Lokasi:** rumah keluarga; rincian ruang/akses `OPEN`.
+- **POV:** Jatmika (provisional sesuai fokus bab).
+- **Tujuan POV:** menelusuri kembali petunjuk yang mengarah ke rumah keluarga.
+- **Hambatan/tekanan:** petunjuk spesifik yang diperiksa, kondisi benda, dan jalur deduksi rinci belum dipetakan dalam Scene Card.
+- **Aksi dan pilihan:** Jatmika kembali memeriksa rumah keluarga berdasarkan petunjuk yang sudah ditanam; jangan menambahkan benda, ruang rahasia, atau temuan baru tanpa register.
+- **Perubahan pada akhir adegan:** pencarian bergerak melalui peninjauan ulang sumber keluarga; belum memperoleh lokasi Ayah/PT-008.
+- **Pengetahuan awal POV:** inferensi kuat B48 (`T`); tidak mengetahui lokasi Ayah.
+- **Informasi baru:** hasil pemeriksaan yang benar-benar ditetapkan di sumber belum dirinci; tandai `OPEN` sampai clue/evidence ID spesifik dipetakan.
+- **Bukti/benda:** objek lama yang ditinjau belum diidentifikasi pada kartu ini; tidak ada EV baru yang dibuat.
+- **Custody sebelum → sesudah:** akses rumah dan custody benda yang mungkin diperiksa `OPEN`; tidak ada perpindahan custody yang diasumsikan.
+- **Pesan:** tidak ada pesan baru yang ditetapkan.
+- **Clue/secret:** petunjuk kembali ke rumah keluarga; ID clue spesifik perlu dipetakan sebelum drafting final.
+- **Rute/pergerakan:** rute menuju rumah dan perpindahan di dalam rumah belum memiliki jangkar cukup; tidak ada Route ID baru.
+- **Sumber sejarah/fiksi:** `FIC-R`; rumah keluarga dan peristiwa berada dalam rancangan fiksi; jangan menyatakan situs historis nyata.
+- **Dependensi:** B48-S01; Timeline B49; Master Plot B49; Mystery/Evidence/Custody/Route Ledger.
+- **Exit beat:** hasil peninjauan menjadi dasar tahap uji silang manuskrip pada B50; belum membuka lokasi Ayah.
+- **Risiko kontinuitas:** Jatmika memperoleh PT-008 dari rumah/EV-05; benda baru muncul tanpa provenance; akses rumah atau custody diasumsikan.
+- **Status:** `PROVISIONAL — P1: clue/object-level mapping OPEN`.
+
+### B50 — Serat Watu Lembu
+
+#### B50-S01 — Uji silang tiga bagian Serat
+- **Bab/urutan:** B50, sintesis manuskrip.
+- **Tanggal dan waktu:** 18 Mei 1833, 09.00–15.00 (`FIC-R`).
+- **Lokasi:** `OPEN`; ruang/tempat pembandingan belum ditetapkan.
+- **POV:** Jatmika (provisional sesuai fokus bab).
+- **Tujuan POV:** menguji hubungan tiga bagian Serat Watu Lembu dan batas kesimpulan yang dapat ditarik.
+- **Hambatan/tekanan:** provenance, versi, penyalin, bahan, bagian hilang, dan autentikasi internal manuskrip masih harus dibatasi oleh register.
+- **Aksi dan pilihan:** Jatmika melakukan uji silang atas tiga bagian yang sudah ada; tidak menciptakan bagian keempat atau menyatakan manuskrip artefak sejarah nyata.
+- **Perubahan pada akhir adegan:** hubungan antarbagian menjadi lebih dapat dibaca; hasilnya menjadi dasar pemecahan kunci saksi, bukan pengetahuan lokasi Ayah.
+- **Pengetahuan awal POV:** pemahaman bertahap atas manuskrip (`PK-02`); belum memperoleh identitas saksi pada awal adegan.
+- **Informasi baru:** hasil perbandingan tiga bagian; klaim hanya sejauh yang benar-benar didukung teks dan pembanding.
+- **Bukti/benda:** tiga bagian Serat Watu Lembu fiktif; ID evidence/versi/custody rinci harus diambil dari register sebelum prosa final.
+- **Custody sebelum → sesudah:** pemegang dan perpindahan tiap bagian tidak dispesifikkan di kartu ini; rujuk Custody Ledger, jangan mengasumsikan semua bagian di tangan Jatmika.
+- **Pesan:** tidak ada pesan baru.
+- **Clue/secret:** `PK-02`, kunci menuju identitas saksi tersamar; ID clue spesifik harus dicocokkan sebelum final.
+- **Rute/pergerakan:** tidak ada rute baru yang ditetapkan.
+- **Sumber sejarah/fiksi:** manuskrip dan tiga bagiannya adalah fiksi; bukan dokumen sejarah autentik.
+- **Dependensi:** B49-S01; `PK-02`; Master Plot B50; Evidence/Custody/Mystery/POV/Timeline Ledger.
+- **Exit beat:** pembandingan menyiapkan identifikasi saksi pada B51; tidak mengungkap lokasi Ayah.
+- **Risiko kontinuitas:** menyatakan autentikasi lebih kuat daripada bukti; menggabungkan bagian tanpa metode; mengklaim Jatmika menguasai seluruh bagian; membuka identitas tanpa rantai bukti.
+- **Status:** `PROVISIONAL — P1: evidence/version/custody mapping OPEN`.
+
+### B51 — Nama yang Sebenarnya
+
+#### B51-S01 — Mengungkap identitas saksi tersamar
+- **Bab/urutan:** B51, payoff identitas saksi.
+- **Tanggal dan waktu:** 19 Mei 1833, 14.00–17.00 (`FIC-R`).
+- **Lokasi:** `OPEN`.
+- **POV:** Jatmika (provisional sesuai fokus bab).
+- **Tujuan POV:** menguji kunci nama samaran terhadap bukti pendukung sebelum menerima identitas.
+- **Hambatan/tekanan:** identitas saksi tidak boleh terungkap melalui intuisi atau satu pengakuan saja; nama dan rantai pembuktiannya belum dispesifikkan pada kartu.
+- **Aksi dan pilihan:** Jatmika menerapkan kunci yang sudah ditanam dan membandingkannya dengan bukti pendukung; identitas hanya dapat dinyatakan jika lebih dari satu jalur mendukung.
+- **Perubahan pada akhir adegan:** identitas saksi tersamar terungkap dalam batas bukti yang tersedia; identitas saksi lain tidak otomatis terbuka.
+- **Pengetahuan awal POV:** hasil uji silang tiga bagian B50; pengetahuan sebelumnya sesuai `PK-06`.
+- **Informasi baru:** kesimpulan identitas saksi melalui `SRC-DOC`/`SRC-OBJ` dan bukti pendukung independen; nama dan ID pendukung harus dipetakan sebelum drafting.
+- **Bukti/benda:** kunci nama samaran dan pembanding yang telah ditanam; ID evidence spesifik `OPEN` pada kartu ini.
+- **Custody sebelum → sesudah:** siapa menguasai kunci dan pembanding serta akses tokoh lain harus diambil dari Custody Ledger; tidak ada perpindahan baru diasumsikan.
+- **Pesan:** tidak ada pesan baru yang ditetapkan.
+- **Clue/secret:** `PK-06`; clue/ID spesifik harus dicocokkan dengan Mystery Ledger.
+- **Rute/pergerakan:** tidak ada rute baru.
+- **Sumber sejarah/fiksi:** identitas saksi dan rantai kunci adalah konstruksi fiksi; tidak boleh ditempelkan ke orang sejarah nyata tanpa dasar.
+- **Dependensi:** B50-S01; `PK-06`; Master Plot B51; Mystery/Evidence/Custody/POV/Timeline Ledger.
+- **Exit beat:** syarat yang membuka relay bersyarat dari Ki pada B52 telah terpenuhi; Jatmika belum tahu lokasi Ayah.
+- **Risiko kontinuitas:** mengungkap nama tanpa dua jalur bukti; mengubah identitas saksi menjadi identitas semua pihak; mengungkap PT-008 terlalu dini.
+- **Status:** `PROVISIONAL — P1: identity proof chain must be mapped`.
+
+### B52 — Pengakuan Ki Wirasentika
+
+#### B52-S01 — Pengakuan Ki dan relay petunjuk bersyarat
+- **Bab/urutan:** B52, percakapan Ki–Jatmika setelah syarat B51 terpenuhi.
+- **Tanggal dan waktu:** 20 Mei 1833, 16.00–17.00 (`FIC-R`).
+- **Lokasi:** `OPEN` — lokasi percakapan tidak ditetapkan dalam jangkar yang tersedia.
+- **POV:** Jatmika.
+- **Tujuan POV:** memahami pengakuan Ki tentang peran penulis/penghapus nama serta menerima petunjuk berikutnya tanpa menganggap identitas orang yang menunggu telah diketahui.
+- **Hambatan/tekanan:** pengakuan Ki adalah klaim yang harus diuji silang; relay lokasi tidak mengautentikasi siapa yang menunggu.
+- **Aksi dan pilihan:** Ki menjelaskan perannya sesuai batas Master Plot/Message Ledger dan menyampaikan secara lisan instruksi bersyarat yang sebelumnya diberikan Ayah. Urutan internal pengakuan dan relay dalam slot satu jam ini `OPEN`; jangan menciptakan sub-jam.
+- **Perubahan pada akhir adegan:** Jatmika mengetahui lokasi fiktif PT-008 dan bahwa seseorang akan menunggu; ia belum mengetahui bahwa orang itu Ayah. Ia juga mengetahui Ki mengaku terlibat, tetapi kebenaran tiap klaim tetap perlu uji silang.
+- **Pengetahuan awal POV:** setelah B51; belum memiliki lokasi Ayah.
+- **Informasi baru:** `MSG-016` relay lisan Ki→Jatmika pada 20 Mei 16.00–17.00; isi terbatas pada PT-008 dan kabar seseorang menunggu. Pengakuan Ki tentang peran penulis/penghapus nama merupakan `SRC-CON`, bukan bukti independen.
+- **Bukti/benda:** tidak ada objek fisik baru; tidak ada surat, token, atau catatan pembawa MSG-016.
+- **Custody sebelum → sesudah:** `NOT-APPLICABLE` untuk `MSG-016`; tidak dibuat CU/CE/EV baru.
+- **Pesan:** `MSG-016`; Ayah→Ki pada 12 Mei 1833, 16.00–17.00 (`FIC-R`), lalu Ki→Jatmika pada B52 20 Mei 1833, 16.00–17.00 (`FIC-R`).
+- **Clue/secret:** `PK-03`, `PK-06`; pengakuan mentor dan relay lokasi adalah dua fungsi informasi dalam adegan, jangan menjadikan relay bukti identitas orang yang menunggu.
+- **Rute/pergerakan:** tidak ada rute fisik dalam relay; RT-007 belum dijalani sampai B53.
+- **Sumber sejarah/fiksi:** `FIC-R`; pertemuan/relay dan PT-008 adalah konstruksi fiksi.
+- **Dependensi:** B51-S01; pertemuan Ayah–Ki 12 Mei sebagai sumber upstream MSG-016; `MSG-016`, `PK-03/06`, Master Plot B52, Message/POV/Mystery/Timeline/Custody Ledger.
+- **Exit beat:** Jatmika memutuskan mengikuti petunjuk ke PT-008, tetapi tidak tahu siapa yang akan ditemui.
+- **Risiko kontinuitas:** Jatmika menyebut Ayah sebagai orang yang menunggu; MSG-016 diwujudkan sebagai surat/benda; pengakuan Ki dianggap seluruhnya terbukti; menambah rute Ayah–Ki.
+- **Status:** `PROVISIONAL`.
+
+### B53 — Ayah yang Hilang
+
+#### B53-S01 — Perjalanan menuju PT-008
+- **Bab/urutan:** B53, perjalanan sebelum pertemuan.
+- **Tanggal dan waktu:** 21 Mei 1833 (`FIC-R`); berangkat 07.00; tiba sekitar 09.30–10.00.
+- **Lokasi:** tempat singgah sementara Jatmika di kawasan Banjarmangu → PT-008, pondok singgah fiktif tanpa nama di kawasan Banjarwatulembu. Tidak ada alamat/koordinat atau padanan situs nyata.
+- **POV:** Jatmika.
+- **Tujuan POV:** mencapai titik pertemuan berdasarkan petunjuk MSG-016.
+- **Hambatan/tekanan:** lintasan dan kondisi medan rinci tidak diketahui; rute adalah rekonstruksi fiktif, bukan rute historis terverifikasi.
+- **Aksi dan pilihan:** Jatmika berjalan kaki melalui `RT-007`; jangan menambahkan titik antara, dusun, jalan, jembatan, penyeberangan, atau peristiwa selama jeda tunggu.
+- **Perubahan pada akhir adegan:** Jatmika tiba di PT-008 sekitar 09.30–10.00; kedatangan tidak mengungkap identitas orang yang menunggu.
+- **Pengetahuan awal POV:** menerima `MSG-016` pada B52; mengetahui lokasi dan bahwa seseorang akan menunggu, bukan bahwa orang itu Ayah.
+- **Informasi baru:** tidak ada pesan baru; hanya progres perjalanan dan kedatangan.
+- **Bukti/benda:** tidak ada benda identifikasi baru yang ditetapkan.
+- **Custody sebelum → sesudah:** tidak ada perubahan custody yang ditetapkan; jangan menyatakan Jatmika membawa EV-05 atau surat sebagai alat identifikasi.
+- **Pesan:** `MSG-016` adalah sumber petunjuk lokasi, bukan benda yang dibawa.
+- **Clue/secret:** PT-008 sebagai lokasi yang disebut dalam relay; identitas penunggu tetap unknown.
+- **Rute/pergerakan:** `RT-007`, `MD-01` berjalan kaki; 4–6 km dan 2–3 jam adalah asumsi dramaturgis `R`, bukan hasil ukur.
+- **Sumber sejarah/fiksi:** `R / FIC-R`; titik awal/akhir dan parameter lintasan merupakan rekonstruksi fiktif.
+- **Dependensi:** B52-S01; `MSG-016`, `RT-007`, PT-008, Timeline B53, Route Ledger.
+- **Exit beat:** Jatmika tiba dan bersiap menghadapi orang yang menunggu; identitas belum diketahui sebelum interaksi.
+- **Risiko kontinuitas:** mengklaim RT-007 historis; menambah detail geografis; mengungkap Ayah sebelum identifikasi; menggunakan EV-05/surat sebagai autentikator.
+- **Status:** `PROVISIONAL — narrative-feasible only`.
+
+#### B53-S02 — Pengenalan timbal balik
+- **Bab/urutan:** B53, pertemuan setelah perjalanan.
+- **Tanggal dan waktu:** 21 Mei 1833, 10.00–11.00 (`FIC-R`).
+- **Lokasi:** PT-008, pondok singgah fiktif tanpa nama di kawasan Banjarwatulembu.
+- **POV:** Jatmika.
+- **Tujuan POV:** mengidentifikasi orang yang menunggu dan memastikan pengenalan timbal balik melalui pengalaman personal.
+- **Hambatan/tekanan:** Jatmika belum tahu identitas orang itu; pengenalan tidak boleh menjadi autentikasi ilmiah atau pengampunan instan.
+- **Aksi dan pilihan:** urutan: Jatmika melihat/mengenali secara tentatif melalui wajah dan suara familier serta kebiasaan Ayah mengetuk dua kali dengan buku jari sebelum membetulkan satu baris; pertukaran latihan membaca masa kecil memberi pengenalan timbal balik; Jatmika memperoleh konfirmasi langsung bahwa Ayah hidup.
+- **Perubahan pada akhir adegan:** Jatmika mengetahui Ayah hidup melalui pengalaman langsung (`SRC-EXP`); luka relasi tetap terbuka.
+- **Pengetahuan awal POV:** laporan Ki bahwa seseorang akan menunggu; belum mengetahui identitasnya.
+- **Informasi baru:** konfirmasi langsung Ayah hidup; ciri ketukan dan latihan membaca adalah memori personal fiktif, bukan tanda material yang dapat dipindahkan.
+- **Bukti/benda:** tidak ada bukti fisik baru; tidak ada surat baru.
+- **Custody sebelum → sesudah:** tidak ada custody event baru yang ditetapkan.
+- **Pesan:** tidak ada pesan baru; `MSG-016` hanya petunjuk lokasi dari B52.
+- **Clue/secret:** `M-01`, `CL-46`, `PK-22/24`; payoff identitas Ayah melalui pengalaman langsung.
+- **Rute/pergerakan:** RT-007 telah selesai; tidak ada perpindahan tambahan yang diasumsikan.
+- **Sumber sejarah/fiksi:** `FIC-R`; wajah/suara/ciri kebiasaan dan latihan membaca adalah rekonstruksi fiktif.
+- **Dependensi:** B53-S01; B52-S01; `MSG-016`, PT-008, RT-007, Character/POV/Mystery/Timeline Ledger.
+- **Exit beat:** kepastian Ayah hidup membuka pertanyaan mengapa Jatmika dibiarkan percaya bahwa Ayah telah mati.
+- **Risiko kontinuitas:** mendahulukan eksposisi motif; menganggap pengenalan sebagai autentikasi ilmiah; memberi orang absen pengetahuan tentang pertemuan; mengubah pertemuan menjadi rekonsiliasi.
+- **Status:** `PROVISIONAL`.
+
+### B54 — Kebohongan yang Menyelamatkan
+
+#### B54-S01 — Penjelasan Ayah dan pertanyaan Jatmika
+- **Bab/urutan:** B54, percakapan setelah konfirmasi langsung B53.
+- **Tanggal dan waktu:** 21 Mei 1833, 11.15–13.00 (`FIC-R`).
+- **Lokasi:** harus kompatibel dengan lokasi B53/PT-008 atau perpindahan harus diputuskan terpisah; untuk sementara `PT-008 / lokasi percakapan belum dipastikan`. Tidak ada rute perpindahan tambahan.
+- **POV:** Jatmika.
+- **Tujuan POV:** mendengar penjelasan Ayah sambil menguji alasan perlindungan dan dampak kebohongan.
+- **Hambatan/tekanan:** Ayah adalah sumber langsung untuk motif yang ia klaim; rincian ancaman, waktu, lokasi, orang yang membantu, dan mekanisme teknis belum seluruhnya ditetapkan atau diverifikasi.
+- **Aksi dan pilihan:** Ayah menjelaskan melalui `MSG-014` bahwa ia mengatur kabar kematian untuk menjauhkan Jatmika dari ancaman. Jatmika menyoal hilangnya pilihan, beban yang ditanggung Nyai, dan akibat kebohongan. Ayah tidak memperoleh pengampunan otomatis.
+- **Perubahan pada akhir adegan:** Jatmika mengetahui alasan yang dikemukakan Ayah (`SRC-CON`/kesaksian); ia belum wajib menerima atau menganggap semua rincian terbukti.
+- **Pengetahuan awal POV:** fakta Ayah hidup telah dikonfirmasi langsung pada B53 (`C`); motif dan rincian rekayasa belum diketahui.
+- **Informasi baru:** penjelasan lisan Ayah `MSG-014`; klaim perlindungan dan rantai rumor sesuai kanon.
+- **Bukti/benda:** tidak ada bukti independen baru yang ditetapkan. Jangan menambah akta kematian, surat, jenazah, atau benda pendukung yang tidak tercatat.
+- **Custody sebelum → sesudah:** tidak ada custody event baru yang ditetapkan.
+- **Pesan:** `MSG-014`, kesaksian lisan Ayah. Rantai rumor yang dijelaskan: Ayah mengatur rekayasa → perantara → Nyai Sembadra → Jatmika. Surat `MSG-002` ditulis sebelum pemalsuan dan dibawa kurir berbeda.
+- **Clue/secret:** `M-01`, `PK-01/02/03/24`; motif perlindungan adalah klaim Ayah dan tidak otomatis membenarkan akibat.
+- **Rute/pergerakan:** tidak ada rute tambahan; jangan mengasumsikan perpindahan lokasi dalam selang 15 menit antara slot B53 dan awal B54.
+- **Sumber sejarah/fiksi:** `FIC-R`; percakapan dan motif adalah fiksi; tidak boleh dipakai sebagai klaim tentang orang/peristiwa sejarah nyata.
+- **Dependensi:** B53-S02; `MSG-001`, `MSG-002`, `MSG-014`, `EV-01/02`, `CU-001/002`, `PK-01/02/03/24`; Master Plot, Message/Evidence/Custody/POV/Mystery/Timeline/Route/Character Matrix.
+- **Exit beat:** Jatmika memahami alasan yang dikemukakan Ayah tetapi harus menilai apakah perlindungan dapat membenarkan kebohongan dan apa yang masih perlu diverifikasi.
+- **Risiko kontinuitas:** pengakuan dianggap bukti independen; detail ancaman diimprovisasi; kurir disamakan dengan perantara; Nyai dijadikan saksi; pengampunan instan; perpindahan lokasi tanpa rute.
+- **Status:** `PROVISIONAL`.
+
+### Rekap hasil ekspansi tahap 001
+
+| Bab | Scene Card | Jumlah | Status |
+|---|---|---:|---|
+| B01 | B01-S01–S03 | 3 | PROVISIONAL |
+| B04 | B04-S01 | 1 | PROVISIONAL |
+| B42 | B42-S01 | 1 | PROVISIONAL |
+| B47 | B47-S01 | 1 | PROVISIONAL |
+| B48 | B48-S01 | 1 | PROVISIONAL |
+| B49 | B49-S01 | 1 | PROVISIONAL |
+| B50 | B50-S01 | 1 | PROVISIONAL |
+| B51 | B51-S01 | 1 | PROVISIONAL |
+| B52 | B52-S01 | 1 | PROVISIONAL |
+| B53 | B53-S01–S02 | 2 | PROVISIONAL |
+| B54 | B54-S01 | 1 | PROVISIONAL |
+| **Total** |  | **14** | **0 CERTIFIED** |
+
+**Batas tahap:** ekspansi ini mengubah bentuk pencatatan Scene Card, bukan kanon register. Bab B49–B52 memiliki satu kartu masing-masing karena sumber saat ini hanya memberi satu fungsi/slot adegan yang dapat dipastikan; jangan memecahnya lagi menjadi subadegan dengan jam, lokasi, atau tindakan baru sebelum detail tersebut ditetapkan. B01 dipisah menurut dua penerimaan pesan dan keputusan setelahnya; B53 dipisah menurut perjalanan dan pertemuan. Semua kartu tetap `PROVISIONAL`; audit sertifikasi lanjutan baru layak setelah P1 mapping dan gap yang ditandai diselesaikan.
+
+---
+
+# SCENE-CARD-INTEGRATION-002 — integrasi ekspansi individual
+
+**Tanggal:** 1 Januari 2027  
+**Sumber ekspansi:** `000_scene_card_expansion_002.md`  
+**Sumber kartu sebelumnya:** `SCENE-CARD-EXPANSION-001` (14 kartu, dipertahankan)  
+**Status integrasi:** `APPLIED — 147 ADDITIONAL INDIVIDUAL SCENE CARDS / 161 TOTAL / ALL PROVISIONAL`
+
+## A. Aturan integrasi
+
+1. Kartu B01, B04, B42, dan B47–B54 dari EXPANSION-001 tetap menjadi kartu pemilik; tidak diduplikasi.
+2. Bagian kartu individual baru dari EXPANSION-002 dimasukkan di bawah ini untuk B02–B03, B05–B41, B43–B46, dan B55–B60.
+3. Identitas `Bxx-Sxx` pada ekspansi adalah ID kerja; bila ditemukan benturan dengan ID kanonis terdahulu, wajib dicatat melalui crosswalk, bukan diam-diam diganti.
+4. Kartu ringkas tidak menambah waktu, tempat, objek, tindakan custody, saksi, rute, atau fakta sejarah. Status `OPEN`, `UNKNOWN`, `SOURCE GAP`, `FIC-R`, `HELD`, dan `PROVISIONAL` dipertahankan.
+5. Integrasi ini tidak mengubah Master Plot, Timeline, Message, Evidence, Custody, POV Knowledge, Mystery, atau Route Ledger. Temuan regresi dicatat terpisah.
+
+## B. Kartu individual hasil integrasi — B02–B41, B43–B46, B55–B60
+
+## 2. Gelombang I — B02–B03 dan B05–B12
+
+### B02 — Jalan Menuju Banjar Lama
+
+**Fungsi bab:** Memindahkan Jatmika dari pemicu personal Bab 1 ke ruang sosial-geografis Banjar lama; memperkenalkan perubahan lanskap dan suasana tanpa mengubah perjalanan menjadi kuliah sejarah.
+
+#### B02-S01 — Keputusan untuk Berangkat
+- **Urutan:** Sesudah B01; `REL`.
+- **POV:** Jatmika (kerja; tunduk pada POV Knowledge Ledger).
+- **Tujuan:** Menentukan langkah pulang/menyelidiki meskipun belum tahu apakah kabar kematian benar.
+- **Hambatan:** Informasi tidak lengkap; ketidakpastian tentang keadaan rumah dan ayah.
+- **Aksi:** Jatmika menyiapkan perjalanan dan memilih membawa surat `MSG-002` sebagai benda yang perlu dijaga. Persiapan tidak boleh menambahkan barang penting yang belum ada dalam Character/Custody Ledger.
+- **Perubahan:** Keputusan investigasi menjadi tindakan konkret.
+- **Bukti/pesan/custody:** `EV-01`/`CU-001` tetap satu surat fisik; jangan membuat salinan atau perpindahan kustodian tambahan.
+- **Pengetahuan:** Jatmika tetap hanya mengetahui kabar `MSG-001` sebagai rumor dan tulisan surat sebagai atribusi awal.
+- **Risiko:** Jangan menyiratkan ia telah menyimpulkan ayah hidup.
+- **Exit:** Perjalanan dimulai; tujuan langsung adalah pulang dan memeriksa keadaan, bukan mengejar lokasi ayah.
+- **Status:** PROVISIONAL.
+
+#### B02-S02 — Medan dan Perjalanan
+- **Urutan:** Sesudah B02-S01; lama perjalanan OPEN.
+- **POV:** Jatmika.
+- **Tujuan:** Menempuh perjalanan pulang sambil mengamati perubahan lingkungan.
+- **Hambatan:** Kondisi jalan, medan, sungai, cuaca, dan moda belum memiliki parameter kanonis lengkap.
+- **Aksi:** Tampilkan perjalanan hanya pada titik-titik yang didukung Route Ledger. Detail lanskap boleh bersifat inderawi, tetapi jangan menamai jalan/jembatan modern sebagai fitur 1830-an.
+- **Informasi baru:** Jatmika menangkap kesan perubahan sosial dan geografis; kesan bukan bukti administratif.
+- **Rute:** `OPEN` sampai Route Ledger memberi titik, moda, rentang jarak/durasi dan risiko. Jangan memberi angka tempuh.
+- **Risiko:** Perjalanan tidak boleh selesai sebelum durasi yang masuk akal; jangan membuat tokoh berada di dua tempat.
+- **Exit:** Jatmika mendekati kawasan asal; ketegangan bergeser dari kabar abstrak ke kemungkinan menemukan rumah yang berubah.
+- **Status:** PROVISIONAL; metadata rute OPEN.
+
+#### B02-S03 — Ambang Banjar Lama
+- **Urutan:** Menjelang akhir B02; lokasi spesifik OPEN.
+- **POV:** Jatmika.
+- **Tujuan:** Mengorientasikan diri terhadap kawasan yang dikenalnya.
+- **Hambatan:** Ingatan pribadi tidak selalu cocok dengan keadaan sekarang; lanskap historis tidak boleh diproyeksikan dari peta modern.
+- **Aksi:** Jatmika mengenali hanya fitur yang secara wajar pernah ia ketahui; narasi membedakan ingatan, pengamatan, dan cerita orang.
+- **Perubahan:** Rumah/ruang keluarga menjadi sasaran pemeriksaan segera.
+- **Exit:** Ia tiba di sekitar rumah ayah; Bab 3 dapat dimulai setelah perjalanan selesai.
+- **Status:** PROVISIONAL.
+
+### B03 — Rumah yang Tidak Berpenghuni
+
+**Fungsi bab:** Menetapkan rumah sebagai ruang investigasi dan menunjukkan kemungkinan akses pihak lain tanpa menuduh pelaku.
+
+#### B03-S01 — Kedatangan di Rumah
+- **Urutan:** Setelah perjalanan B02; tanggal/jam OPEN.
+- **POV:** Jatmika.
+- **Tujuan:** Memastikan keadaan rumah dan mencari tanda keberadaan ayah.
+- **Hambatan:** Rumah kosong; tidak ada saksi yang langsung menjelaskan keadaan.
+- **Aksi:** Jatmika mengamati bagian luar sebelum masuk. Catat pintu, jendela, jalur masuk dan keadaan sekitar hanya sebagai observasi, bukan kesimpulan.
+- **Informasi baru:** Rumah tidak berpenghuni pada saat kedatangan.
+- **Bukti:** Belum tetapkan benda tertentu sebagai EV baru. Observasi keadaan ruang tidak otomatis menjadi artefak terpisah.
+- **Custody:** Tidak ada perpindahan benda yang diasumsikan.
+- **Exit:** Jatmika memilih memeriksa bagian dalam.
+- **Status:** PROVISIONAL.
+
+#### B03-S02 — Pemeriksaan Ruang
+- **POV:** Jatmika.
+- **Tujuan:** Menentukan apakah rumah ditinggalkan biasa atau pernah diperiksa orang lain.
+- **Hambatan:** Jejak lama dan baru sulit dibedakan; waktu kejadian tidak diketahui.
+- **Aksi:** Jatmika membandingkan keadaan yang terlihat dengan ingatan pribadi. Ia mencatat ketidakcocokan tanpa mengklaim siapa penyebabnya.
+- **Perubahan:** Hipotesis “rumah kosong” berkembang menjadi “mungkin pernah dimasuki/diperiksa”.
+- **Pengetahuan:** Hanya `T`; bukan pengetahuan tentang pelaku, motif, atau waktu.
+- **Custody:** Setiap benda yang disentuh/dipindah harus dicocokkan dengan Custody Ledger; bila tidak ada catatan, jangan menulis pengambilan.
+- **Exit:** Ada alasan untuk memeriksa jejak dan benda secara lebih teliti.
+- **Status:** PROVISIONAL.
+
+#### B03-S03 — Ruang yang Menyimpan Pertanyaan
+- **POV:** Jatmika.
+- **Tujuan:** Menentukan apa yang dapat diperiksa berikutnya.
+- **Hambatan:** Ketiadaan saksi dan tidak adanya kepastian mengenai benda yang hilang.
+- **Aksi:** Jatmika mengidentifikasi satu atau beberapa anomali yang memang sudah didukung kerangka cerita; detail benda spesifik harus diambil dari Evidence/Custody Ledger, bukan diciptakan di kartu ini.
+- **Perubahan:** Rumah menjadi lokasi investigasi, bukan bukti langsung kejahatan.
+- **Exit:** Ia beralih pada petunjuk keluarga/objek yang telah dikenal, membuka jalur B05.
+- **Risiko:** Jangan menyatakan “rumah digeledah oleh antagonis” sebagai fakta.
+- **Status:** PROVISIONAL; objek dan akses spesifik OPEN.
+
+### B05 — Keris Watu Lembu
+
+**Fungsi bab:** Memperkenalkan keris sebagai objek petunjuk; menanam tafsir awal yang masuk akal tetapi belum final.
+
+#### B05-S01 — Objek dan Riwayat Keluarga
+- **Urutan:** Sesudah B03; `REL`.
+- **POV:** Jatmika.
+- **Tujuan:** Memahami hubungan keris dengan cerita keluarga.
+- **Hambatan:** Riwayat keris berasal dari ingatan/cerita yang reliabilitasnya belum ditetapkan.
+- **Aksi:** Jatmika mengamati keris dan membandingkan ciri yang tampak dengan cerita yang pernah didengar.
+- **Bukti/custody:** Identitas, pemilik, lokasi simpan, kondisi dan kustodian wajib disalin dari Evidence/Custody Ledger. Jangan menetapkan siapa menyerahkan keris jika ledger belum menyebutnya.
+- **Informasi baru:** Ada ketidakcocokan antara tanda yang terlihat dan cerita keluarga.
+- **Exit:** Jatmika memutuskan menguji tanda, bukan menerima makna turun-temurun.
+- **Status:** PROVISIONAL; provenance keris harus diverifikasi.
+
+#### B05-S02 — Pemeriksaan Tanda
+- **POV:** Jatmika.
+- **Tujuan:** Mengamati tanda secara lebih teliti.
+- **Hambatan:** Pengetahuan simbolik terbatas; tanda dapat memiliki lebih dari satu fungsi.
+- **Aksi:** Pemeriksaan visual dan perbandingan terbatas. Tidak menggunakan metode forensik modern.
+- **Clue:** Tanda sebagai petunjuk kategori/jejak masih berupa tafsir; jangan menyatakan makna final.
+- **Perubahan:** Keris tidak lagi semata-mata benda warisan; ia menjadi pertanyaan.
+- **Exit:** Jatmika membutuhkan pembanding atau pengetahuan orang lain.
+- **Status:** PROVISIONAL.
+
+#### B05-S03 — Tafsir Awal yang Keliru
+- **POV:** Jatmika.
+- **Tujuan:** Membentuk hipotesis pertama.
+- **Hambatan:** Data tidak cukup untuk membedakan lambang keluarga, penanda pemilik, atau penanda lain.
+- **Aksi:** Jatmika mengajukan tafsir sementara dan menemukan satu ketidakcocokan.
+- **Pengetahuan:** `T`, bukan `K`.
+- **Risiko:** Red herring harus fair; jangan membuat simbol sengaja menipu tanpa dasar yang dapat ditinjau ulang.
+- **Exit:** Pertanyaan tentang siapa yang memperhatikan Jatmika/objek mulai terasa, mengantar B06.
+- **Status:** PROVISIONAL.
+
+### B06 — Lelaki di Balik Kabut
+
+**Fungsi bab:** Meningkatkan ancaman personal tanpa mengungkap identitas penguntit.
+
+#### B06-S01 — Gangguan dalam Pengamatan
+- **POV:** Jatmika.
+- **Tujuan:** Menentukan apakah ia benar-benar sedang diikuti.
+- **Hambatan:** Jarak, kabut/cuaca dan keterbatasan pandangan.
+- **Aksi:** Jatmika melihat atau mendengar indikasi kehadiran orang lain; narasi hanya menyebut hal yang dapat ditangkap inderanya.
+- **Informasi baru:** Ada kemungkinan seseorang mengamati atau mengikuti.
+- **Exit:** Jatmika mengubah perilaku untuk menguji pengamatan.
+- **Status:** PROVISIONAL.
+
+#### B06-S02 — Uji Kesadaran
+- **POV:** Jatmika.
+- **Tujuan:** Membedakan kebetulan dari penguntitan.
+- **Hambatan:** Tidak ada identifikasi wajah atau bukti motif.
+- **Aksi:** Ia mengubah arah/berhenti/mengamati hanya jika pergerakan itu tidak menciptakan rute mustahil. Detail rute harus diuji.
+- **Rute:** OPEN; tidak menambahkan RT baru.
+- **Perubahan:** Kewaspadaan meningkat, tetapi identitas orang tetap UNKNOWN.
+- **Exit:** Jatmika menyadari penyelidikan mungkin telah menarik perhatian.
+- **Status:** PROVISIONAL.
+
+#### B06-S03 — Ancaman Tanpa Nama
+- **POV:** Jatmika.
+- **Tujuan:** Memutuskan apakah akan melanjutkan penyelidikan.
+- **Hambatan:** Ketidakpastian dan risiko yang belum terukur.
+- **Aksi:** Jatmika memilih meneruskan pencarian dengan lebih hati-hati.
+- **Larangan:** Jangan menamai penguntit, motif, atau afiliasinya.
+- **Exit:** Ia tetap mengejar janji/pertemuan dengan saksi, mengantar B07.
+- **Status:** PROVISIONAL.
+
+### B07 — Saksi yang Menghilang
+
+**Fungsi bab:** Menjadikan ketidakhadiran saksi sebagai petunjuk dan memperlihatkan rapuhnya jaringan informasi.
+
+#### B07-S01 — Persiapan Pertemuan
+- **POV:** Jatmika.
+- **Tujuan:** Mendapat keterangan dari saksi yang dijanjikan.
+- **Hambatan:** Metadata janji—siapa mengatur, kapan, dan melalui pesan apa—belum lengkap.
+- **Aksi:** Tampilkan hanya mekanisme janji yang tercatat dalam Message Ledger. Bila belum tercatat, adegan harus menghindari detail pembuat/pembawa/jam.
+- **Pesan:** ID dan jalur OPEN bila belum diputuskan.
+- **Exit:** Jatmika menunggu atau mendatangi titik yang telah didukung.
+- **Status:** PROVISIONAL; pesan dan lokasi OPEN.
+
+#### B07-S02 — Kursi Kosong
+- **POV:** Jatmika.
+- **Tujuan:** Memastikan apakah saksi terlambat, batal, atau tidak pernah berniat datang.
+- **Hambatan:** Tidak ada konfirmasi langsung.
+- **Aksi:** Jatmika memeriksa keadaan sekitar dan bertanya secara terbatas kepada orang yang hadir, bila saksi tersebut memang ada.
+- **Informasi baru:** Saksi tidak hadir pada waktu yang diharapkan; alasan UNKNOWN.
+- **Perubahan:** Ketidakhadiran menambah beberapa hipotesis, bukan membuktikan penculikan.
+- **Exit:** Jatmika menelusuri siapa yang terakhir berhubungan dengan saksi.
+- **Status:** PROVISIONAL.
+
+#### B07-S03 — Jejak yang Tidak Menjawab
+- **POV:** Jatmika.
+- **Tujuan:** Menentukan langkah penyelidikan selanjutnya.
+- **Hambatan:** Kesaksian pihak lain mungkin hearsay atau berkepentingan.
+- **Aksi:** Jatmika membedakan apa yang dilihat sendiri dari kabar orang.
+- **Exit:** Ia membutuhkan pembaca catatan yang lebih berpengalaman; membuka B08.
+- **Status:** PROVISIONAL.
+
+### B08 — Ki Wirasentika
+
+**Fungsi bab:** Memperkenalkan mentor sebagai sumber bantuan sekaligus ketergantungan; menanam ketegangan tanpa membocorkan pengakuan akhir.
+
+#### B08-S01 — Pertemuan dengan Ki
+- **POV:** Jatmika.
+- **Tujuan:** Mendapat bantuan membaca atau memahami catatan.
+- **Hambatan:** Jatmika belum tahu batas pengetahuan dan kepentingan Ki.
+- **Aksi:** Ki menawarkan bantuan yang spesifik pada bahan yang benar-benar ditunjukkan kepadanya.
+- **Pengetahuan Ki:** Tidak otomatis mengetahui seluruh isi surat, peta, atau manuskrip.
+- **Exit:** Jatmika menerima bantuan secara bersyarat atau mengizinkan pemeriksaan terbatas.
+- **Status:** PROVISIONAL.
+
+#### B08-S02 — Pembacaan Terbatas
+- **POV:** Jatmika.
+- **Tujuan:** Menguji kemampuan Ki dan memperoleh petunjuk.
+- **Hambatan:** Bahan yang tersedia mungkin tidak lengkap; interpretasi Ki dapat selektif.
+- **Aksi:** Ki memberi satu pembacaan terbatas, bukan eksposisi menyeluruh. Bagian yang dibaca/diperlihatkan harus dicatat dalam Evidence/Custody/POV Ledger.
+- **Perubahan:** Jatmika memperoleh arah baru, tetapi tidak memiliki alasan untuk mempercayai Ki sepenuhnya.
+- **Exit:** Ki menjadi mitra yang berguna sekaligus sumber pertanyaan.
+- **Status:** PROVISIONAL.
+
+#### B08-S03 — Harga Bantuan
+- **POV:** Jatmika.
+- **Tujuan:** Menetapkan batas hubungan kerja.
+- **Hambatan:** Ketergantungan pada keahlian Ki berhadapan dengan kecurigaan.
+- **Aksi:** Jatmika memutuskan apa yang boleh diperlihatkan atau disimpan.
+- **Risiko:** Jangan membuat Ki mengakses benda yang tidak diserahkan/diperlihatkan.
+- **Exit:** Perbandingan dokumen mengarah pada nama yang hilang, B09.
+- **Status:** PROVISIONAL.
+
+### B09 — Nama yang Dihapus
+
+**Fungsi bab:** Menanam misteri identitas melalui perbedaan versi daftar.
+
+#### B09-S01 — Membaca Salinan
+- **POV:** Jatmika.
+- **Tujuan:** Memahami daftar yang sedang diperiksa.
+- **Hambatan:** Status daftar, pembuat, tanggal dan hubungan dengan dokumen lain belum tentu diketahui.
+- **Aksi:** Jatmika mengidentifikasi bagian yang tampak tidak lengkap; narasi menyebutnya salinan/versi hanya jika Evidence Register mendukung.
+- **Bukti:** ID dan versi dokumen harus mengikuti Evidence Register; jangan membuat naskah asli baru.
+- **Exit:** Ia memutuskan membandingkan bentuk dan susunan nama.
+- **Status:** PROVISIONAL.
+
+#### B09-S02 — Ruang Kosong pada Nama
+- **POV:** Jatmika.
+- **Tujuan:** Menentukan apakah nama hilang karena penghapusan, kesalahan salin, atau bentuk daftar yang berbeda.
+- **Hambatan:** Satu versi tidak cukup untuk menentukan sebab.
+- **Aksi:** Bandingkan ciri fisik dan susunan yang benar-benar tersedia.
+- **Informasi baru:** Ada ketidakcocokan nama; waktu dan pelaku penghapusan UNKNOWN.
+- **Perubahan:** Misteri bergeser dari “siapa” menjadi “bagaimana nama itu dihilangkan”.
+- **Exit:** Jatmika membutuhkan konteks lokasi atau peta.
+- **Status:** PROVISIONAL.
+
+#### B09-S03 — Hipotesis Nama
+- **POV:** Jatmika.
+- **Tujuan:** Menyusun hipotesis kerja.
+- **Hambatan:** Variasi ejaan dan kemungkinan nama samaran.
+- **Aksi:** Jatmika menahan kesimpulan; catat varian grafis tanpa menyamakan identitas.
+- **Exit:** Ia menguji petunjuk melalui geografi, B10.
+- **Status:** PROVISIONAL.
+
+### B10 — Jejak di Tepi Sungai
+
+**Fungsi bab:** Menghubungkan petunjuk dokumen dengan geografi; menjadikan medan sebagai objek investigasi, bukan peta modern yang dianggap identik dengan 1830-an.
+
+#### B10-S01 — Membaca Penanda
+- **POV:** Jatmika.
+- **Tujuan:** Memahami penanda pada peta/catatan.
+- **Hambatan:** Peta dapat berupa artefak fiksi atau salinan; orientasi dan skala belum tentu pasti.
+- **Aksi:** Jatmika membandingkan fitur yang disebut dalam bahan dengan pengetahuan medan yang ia miliki.
+- **Bukti:** Provenance, versi dan custody peta wajib mengikuti Evidence/Custody Ledger.
+- **Exit:** Ia memilih memeriksa kawasan tepi sungai yang disebut oleh petunjuk.
+- **Status:** PROVISIONAL.
+
+#### B10-S02 — Pemeriksaan Medan
+- **POV:** Jatmika.
+- **Tujuan:** Menguji apakah penanda dapat merujuk lokasi nyata.
+- **Hambatan:** Aliran sungai dan bentang alam dapat berubah; lokasi spesifik belum diverifikasi.
+- **Aksi:** Pengamatan lapangan terbatas; jangan menetapkan koordinat, jembatan, jalan, atau tebing tanpa dasar.
+- **Rute:** OPEN; perjalanan tidak boleh diberi durasi/jarak tanpa Route Ledger.
+- **Informasi baru:** Petunjuk mungkin merujuk fitur alam yang berubah; bukan identifikasi lokasi final.
+- **Exit:** Temuan catatan kedua menjadi penghubung ke eskalasi B11.
+- **Status:** PROVISIONAL.
+
+#### B10-S03 — Batas Pembacaan
+- **POV:** Jatmika.
+- **Tujuan:** Memutuskan apakah petunjuk cukup untuk pencarian lanjutan.
+- **Hambatan:** Ketidakcocokan antara peta dan medan.
+- **Aksi:** Jatmika mencatat dua kemungkinan, menahan klaim tunggal.
+- **Exit:** Investigasi menghasilkan penemuan catatan kedua sesuai urutan kanonis sebelum serangan B11.
+- **Status:** PROVISIONAL.
+
+### B11 — Malam Berdarah
+
+**Fungsi bab:** Mengubah ancaman investigasi menjadi ancaman fisik dan memberi konsekuensi nyata. Kartu ini sengaja tidak mengunci korban, pelaku, mekanisme, atau waktu kalender karena gap P0 masih harus diselesaikan pada pemiliknya.
+
+#### B11-S01 — Setelah Catatan Kedua
+- **Urutan wajib:** Penemuan catatan kedua mendahului serangan; jangan dibalik.
+- **POV:** Jatmika (kerja; validasi POV Ledger).
+- **Tujuan:** Memahami catatan kedua dan menentukan tindakan berikutnya.
+- **Hambatan:** Informasi belum lengkap; kemungkinan ada pihak lain yang menginginkan catatan.
+- **Aksi:** Jatmika dan pihak yang hadir meninjau temuan sebatas akses mereka.
+- **Bukti/custody:** Identitas catatan, siapa menemukan, siapa menyentuh, dan siapa menyimpan harus berasal dari Evidence/Custody Ledger.
+- **Exit:** Perubahan situasi memaksa tokoh berpindah/bertindak; detail waktu dan rute OPEN.
+- **Status:** PROVISIONAL; temporal/identity gap OPEN.
+
+#### B11-S02 — Serangan
+- **Urutan:** Setelah B11-S01.
+- **POV:** Jatmika; tidak berpindah ke pikiran pelaku.
+- **Tujuan POV:** Bertahan dan memahami ancaman langsung.
+- **Hambatan:** Serangan mendadak; visibilitas dan posisi tokoh harus sesuai staging yang kelak disahkan.
+- **Aksi:** Tulis hanya tindakan yang dapat dilihat/didengar/dirasakan Jatmika. Hindari urutan taktis terperinci yang belum disahkan.
+- **Korban/pelaku:** OPEN; jangan menamai atau mengunci.
+- **Bukti:** Luka, benda jatuh, jejak, atau saksi hanya boleh masuk bila Evidence Register menetapkan statusnya.
+- **Exit:** Serangan berhenti/terputus; Jatmika menghadapi akibat yang dapat ia amati.
+- **Status:** HELD untuk drafting final sampai gap P0 diselesaikan.
+
+#### B11-S03 — Akibat dan Alibi
+- **POV:** Jatmika.
+- **Tujuan:** Menilai keadaan setelah serangan.
+- **Hambatan:** Kepanikan, luka, saksi terbatas dan informasi yang belum lengkap.
+- **Aksi:** Bedakan observasi langsung, kabar saksi, dan dugaan. Catat posisi tokoh, kondisi fisik, barang yang masih ada, dan custody.
+- **Perubahan:** Penyelidikan kini memiliki biaya fisik; kepercayaan dan akses berubah.
+- **Exit:** Bukti/fragmen yang tersisa mengarahkan ke peta terbelah B12.
+- **Status:** HELD sampai korban, saksi, waktu, dan bukti diselesaikan.
+
+### B12 — Peta yang Terbelah
+
+**Fungsi bab:** Titik balik Bagian I; temuan peta menghubungkan rangkaian petunjuk tetapi tidak membuktikan ayah masih hidup.
+
+#### B12-S01 — Menilai Temuan
+- **POV:** Jatmika.
+- **Tujuan:** Menentukan apa yang sebenarnya ditemukan setelah rangkaian B11.
+- **Hambatan:** Keadaan fisik temuan dan custody pascaserangan harus konsisten.
+- **Aksi:** Jatmika memeriksa bagian peta yang memang berada dalam aksesnya.
+- **Bukti/custody:** ID, kondisi, asal dan perpindahan peta mengikuti Evidence/Custody Ledger; jangan membuat bagian tambahan.
+- **Exit:** Ia menyadari peta tidak lengkap.
+- **Status:** PROVISIONAL.
+
+#### B12-S02 — Membaca Bagian yang Ada
+- **POV:** Jatmika.
+- **Tujuan:** Menghubungkan penanda peta dengan petunjuk sebelumnya.
+- **Hambatan:** Bagian yang hilang membuat orientasi dan tafsir belum pasti.
+- **Aksi:** Membandingkan peta dengan tanda keris, daftar nama, dan catatan yang telah tersedia; setiap hubungan harus ditulis sebagai hipotesis bila belum dibuktikan.
+- **Clue:** Gunakan hanya CL ID yang telah terdaftar; jangan membuat ID baru.
+- **Perubahan:** Potongan-potongan misteri tampak berhubungan, tetapi belum menjadi jawaban.
+- **Exit:** Jatmika menyusun pencarian lanjutan.
+- **Status:** PROVISIONAL.
+
+#### B12-S03 — Plot Point I
+- **POV:** Jatmika.
+- **Tujuan:** Memilih melanjutkan penyelidikan dengan pemahaman bahwa persoalan melampaui kabar kematian.
+- **Hambatan:** Ia belum tahu siapa yang menghapus nama, apa yang disimpan, atau apakah ayah hidup.
+- **Aksi:** Jatmika memutuskan bekerja lebih sistematis dan mencari bantuan/akses yang diperlukan.
+- **Perubahan:** Skala konflik melebar dari rumah tangga menjadi jaringan dokumen dan orang.
+- **Exit:** Kebutuhan akan informasi lokal membuka B13 dan keterlibatan Sekar.
+- **Larangan:** Jangan menjadikan B12 konfirmasi ayah hidup; konfirmasi langsung tetap B53.
+- **Status:** PROVISIONAL.
+
+## 3. Gelombang II — B13–B24 (urutan ekspansi berikutnya)
+
+Kartu di bawah merupakan pemecahan individual tingkat kerja. Detail yang belum dimiliki register sengaja tidak diisi dengan fakta rekaan.
+
+### B13 — Perempuan dari Desa Seberang
+- **B13-S01 — Tawaran Sekar:** Sekar memperkenalkan informasi yang tidak dimiliki Jatmika. POV kerja Jatmika; sumber informasi Sekar wajib dijelaskan. Tujuan: menentukan apakah kerja sama berguna. Hambatan: syarat dan ketidakpercayaan. Exit: Jatmika meminta dasar informasi, bukan langsung menerima.
+- **B13-S02 — Syarat Keterlibatan:** Sekar menetapkan batas/tujuan sendiri. Aksi harus memperlihatkan agensi, bukan menjadikannya alat eksposisi. Informasi baru hanya sebatas yang ia ketahui. Exit: kesepakatan kerja terbatas.
+- **B13-S03 — Dua Jalur Pengetahuan:** Jatmika dan Sekar membedakan apa yang masing-masing ketahui. Catat sumber/waktu di POV Ledger. Exit: mereka memilih menguji dokumen bersama. Status PROVISIONAL.
+
+### B14 — Catatan Sang Juru Tulis
+- **B14-S01 — Menetapkan Dua Versi:** Identifikasi dokumen yang dibandingkan dari Evidence Register; jangan menyebutnya asli/salinan sebelum dasar ada.
+- **B14-S02 — Membandingkan Perbedaan:** Periksa urutan, ejaan, bagian hilang, dan ciri material yang dapat diamati. Hasil tidak otomatis mengautentikasi.
+- **B14-S03 — Batas Kesimpulan:** Jatmika dan Sekar mencatat perbedaan yang bermakna dan pertanyaan baru. Custody akses harus dicatat. Exit: pencarian menuju tempat persembunyian. Status PROVISIONAL.
+
+### B15 — Rumah di Tengah Hutan
+- **B15-S01 — Menentukan Tujuan:** Dasar lokasi dan jalur harus berasal dari clue/peta yang telah tersedia.
+- **B15-S02 — Tiba di Tempat Kosong:** Tempat telah ditinggalkan; jangan menentukan kapan atau oleh siapa tanpa bukti.
+- **B15-S03 — Membaca Sisa Kehadiran:** Amati jejak yang mungkin bertahan; bedakan observasi dari tafsir. Exit: kelompok menyadari pihak lain mungkin bergerak lebih dahulu. Status PROVISIONAL; route/custody OPEN.
+
+### B16 — Tanda pada Pohon Tua
+- **B16-S01 — Meninjau Simbol:** Tanda yang sudah ditanam diperiksa kembali.
+- **B16-S02 — Membandingkan Konteks:** Jatmika menguji tafsir lambang keluarga terhadap kemungkinan penanda lokasi/kategori.
+- **B16-S03 — Koreksi Tafsir:** Kesimpulan baru tetap provisional sampai ada pembanding independen. Exit: pencarian diarahkan ke daftar saksi. Status PROVISIONAL.
+
+### B17 — Orang-Orang Tanpa Nama
+- **B17-S01 — Daftar Saksi:** Tetapkan artefak sebagai bagian fiksi; identitas dokumen dan custody mengikuti Evidence/Custody Ledger.
+- **B17-S02 — Pola Penghilangan:** Jatmika mengamati nama samaran/identitas yang disamarkan tanpa menganggap semua orang bersekongkol.
+- **B17-S03 — Taruhan Perlindungan:** Muncul hipotesis bahwa anonimitas dapat melindungi saksi atau menutupi manipulasi. Exit: pesan ancaman B18. Status PROVISIONAL.
+
+### B18 — Utusan dari Selatan
+- **B18-S01 — Pesan Tiba:** Gunakan Message ID yang telah ada; jika identitas pesan/jalur belum diputuskan, tahan detail pembawa dan waktu.
+- **B18-S02 — Membaca Ancaman:** Penerima hanya mengetahui isi yang benar-benar disampaikan; jangan mengungkap pembuat sebagai fakta.
+- **B18-S03 — Menelusuri Asal:** Jatmika menguji kemungkinan pesan palsu, relay, atau pengamatan jaringan. Exit: kelompok mengubah pengamanan dokumen. Status PROVISIONAL; message metadata OPEN.
+
+### B19 — Malam di Penginapan
+- **B19-S01 — Penempatan Dokumen:** Catat kustodian dan akses sebelum pencurian.
+- **B19-S02 — Pencurian:** Aksi hanya boleh mengikuti staging yang disahkan; jangan membuat pelaku diketahui POV tanpa jalur.
+- **B19-S03 — Salinan Palsu:** Sisa dokumen diuji sebagai kemungkinan umpan, bukan langsung dipastikan palsu. Custody sebelum/saat/sesudah pencurian wajib lengkap. Status PROVISIONAL; P0 bila rantai custody belum jelas.
+
+### B20 — Rahasia dalam Sumur
+- **B20-S01 — Petunjuk ke Sumur:** Dasar penelusuran harus telah ditanam.
+- **B20-S02 — Penemuan Wadah:** Wadah tahan air dan potongan kertas dicatat sebagai objek hanya sesuai Evidence Register; waktu penempatan UNKNOWN.
+- **B20-S03 — Pembacaan Awal:** Isi potongan tidak boleh melampaui apa yang terbaca. Exit: kebutuhan menelusuri jejak menuju pegunungan. Status PROVISIONAL.
+
+### B21 — Jejak Menuju Pegunungan
+- **B21-S01 — Menyusun Perjalanan:** Tujuan dan titik rute harus diambil dari Route Ledger.
+- **B21-S02 — Perjalanan dan Kerja Sama:** Perlihatkan keputusan bersama, risiko dan perbedaan cara pandang; jangan menetapkan ETA tanpa audit.
+- **B21-S03 — Konsekuensi Perjalanan:** Kondisi fisik, jeda, dan custody barang setelah tiba harus konsisten. Status PROVISIONAL; route audit P0 jika perjalanan belum layak.
+
+### B22 — Kesaksian Mbah Kertawana
+- **B22-S01 — Pertemuan Saksi:** Usia, lokasi, dan akses saksi mengikuti Character Matrix; jangan mengarang riwayat melihat.
+- **B22-S02 — Kesaksian Bertentangan:** Pisahkan ingatan langsung, cerita keluarga, dan kabar yang didengar.
+- **B22-S03 — Uji Reliabilitas:** Jatmika tidak menjadikan satu kesaksian sebagai putusan; catat kontradiksi. Exit: kebutuhan menguji kebocoran informasi. Status PROVISIONAL.
+
+### B23 — Pengkhianatan Pertama
+- **B23-S01 — Rute Terbaca:** Pihak lawan mengetahui rute; jangan menyebut Bagus sebagai pembocor sebelum pengetahuan tokoh dan bukti mengizinkan.
+- **B23-S02 — Akibat Kebocoran:** Kelompok menghadapi perubahan posisi/risiko; urutan waktu dan akses informasi harus jelas.
+- **B23-S03 — Penyempitan Kepercayaan:** Jatmika menyusun daftar siapa yang mungkin tahu. Exit: tiga nama/motif B24. Status PROVISIONAL; jangan retroaktif mengungkap Bagus.
+
+### B24 — Tiga Nama
+- **B24-S01 — Pemetaan Motif:** Tiga nama/motif hanya mengikuti Mystery Ledger.
+- **B24-S02 — Uji Akses:** Pisahkan motif dari kesempatan dan akses; akses dokumen bukan bukti bersalah.
+- **B24-S03 — Plot Point II:** Jatmika memiliki teori tersangka tetapi bukti belum cukup. Exit: penyelidikan beralih pada arsip yang terbakar. Status PROVISIONAL.
+
+## 4. Gelombang III — B25–B36
+
+### B25 — Arsip yang Dibakar
+- **B25-S01 — Tiba di Sisa Arsip:** Lokasi dan akses harus jelas.
+- **B25-S02 — Pemeriksaan Kerusakan:** Amati pola kerusakan tanpa menyimpulkan pelaku/waktu pembakaran.
+- **B25-S03 — Selektivitas sebagai Hipotesis:** Jatmika menilai apakah ada bagian yang sengaja disisakan; exit menuju surat tahun 1830. Status PROVISIONAL; pelaku/waktu OPEN.
+
+### B26 — Surat dari Tahun 1830
+- **B26-S01 — Menemukan Dokumen:** Tahun 1830 adalah waktu dokumen, bukan waktu adegan; tanggal tepat OPEN.
+- **B26-S02 — Membaca Isi Fiktif:** Surat keluarga/plot adalah artefak fiksi; jangan mengarang isi besluit/resolusi sejarah.
+- **B26-S03 — Menghubungkan Konteks:** Pisahkan fakta administratif yang bersumber dari riset dari kepentingan keluarga fiktif. Exit: variasi nama B27. Status PROVISIONAL.
+
+### B27 — Nama dalam Aksara Jawa
+- **B27-S01 — Menginventarisasi Varian:** Catat bentuk grafis yang benar-benar tampak.
+- **B27-S02 — Membandingkan Ejaan:** Kesalahan salin mungkin, bukan otomatis dua orang yang sama/berbeda.
+- **B27-S03 — Menahan Identifikasi:** Kesimpulan identitas ditunda sampai ada jalur bukti lain. Exit: penjaga arsip B28. Status PROVISIONAL.
+
+### B28 — Penjaga Rahasia
+- **B28-S01 — Konfrontasi Terbatas:** Jatmika meminta penjelasan perpindahan bundel.
+- **B28-S02 — Pengakuan Perpindahan:** Penjaga mengakui pernah memindahkan bundel; rincian tanggal/tempat/alasan hanya jika ledger menetapkan.
+- **B28-S03 — Jejak Custody:** Pengakuan dibandingkan dengan catatan lain; tidak otomatis mengautentikasi bundel. Exit: percakapan yang terdengar di B29. Status PROVISIONAL.
+
+### B29 — Di Balik Pendopo
+- **B29-S01 — Posisi Mendengar:** Tetapkan jarak, akses, dan siapa hadir.
+- **B29-S02 — Percakapan Sepotong:** Jatmika mendengar fragmen, bukan keseluruhan konteks.
+- **B29-S03 — Tafsir Keliru:** Ia menyusun kesimpulan yang masuk akal namun salah; pembaca harus memiliki petunjuk untuk meninjau ulang. Exit: menelusuri nama yang tak pernah ada. Status PROVISIONAL.
+
+### B30 — Orang yang Tidak Pernah Ada
+- **B30-S01 — Penelusuran Nama:** Jatmika mencari jejak identitas.
+- **B30-S02 — Nama Samaran:** Bukti menunjukkan nama dalam daftar mungkin samaran; metode pembuktian mengikuti Mystery/Evidence Ledger.
+- **B30-S03 — Identitas Belum Terbuka:** Jatmika tahu daftar tidak literal, belum tahu identitas lengkap. Exit: peta sungai. Status PROVISIONAL.
+
+### B31 — Peta Sungai
+- **B31-S01 — Membuka Peta:** Pastikan versi dan custody.
+- **B31-S02 — Membandingkan Penanda Lahan:** Peta historis, peta modern dan rekonstruksi dipisahkan.
+- **B31-S03 — Koreksi Geografi:** Lokasi/arah diperbaiki tanpa klaim presisi palsu. Exit: pengakuan Sekar B32. Status PROVISIONAL.
+
+### B32 — Pengakuan Sekar
+- **B32-S01 — Tekanan pada Relasi:** Jatmika menguji ketidaksesuaian yang telah ditanam.
+- **B32-S02 — Pengakuan Keluarga:** Sekar menyatakan keluarganya menyimpan satu kesaksian untuk melindungi saksi; detail siapa/objek/waktu mengikuti ledger.
+- **B32-S03 — Revisi Kecurigaan:** Motif perlindungan muncul tetapi tidak menghapus konsekuensi penahanan informasi. Exit: tamu tengah malam. Status PROVISIONAL.
+
+### B33 — Tamu Tengah Malam
+- **B33-S01 — Gangguan:** Seseorang masuk; identitas UNKNOWN.
+- **B33-S02 — Tujuan yang Tidak Jelas:** Tidak ada barang berharga diambil; jangan simpulkan tujuan.
+- **B33-S03 — Akses dan Jejak:** Catat apa yang benar-benar berubah dan siapa mengetahuinya. Exit: bagian kedua manuskrip. Status PROVISIONAL; akses/custody OPEN.
+
+### B34 — Bagian Kedua
+- **B34-S01 — Penemuan Bagian:** ID/versi mengikuti Evidence Register.
+- **B34-S02 — Membaca Ketidaklengkapan:** Bagian itu memperkuat sekaligus membatasi teori.
+- **B34-S03 — Kebutuhan Bagian Ketiga:** Kelompok menentukan pertanyaan yang belum terjawab. Exit: akses lama Ki menjadi relevan. Status PROVISIONAL.
+
+### B35 — Pengkhianatan Kedua
+- **B35-S01 — Meninjau Akses Ki:** Hanya akses yang tercatat, bukan dugaan.
+- **B35-S02 — Ketidakcocokan:** Jatmika membandingkan penjelasan Ki dengan jejak.
+- **B35-S03 — Retaknya Kepercayaan:** Kecurigaan meningkat, tetapi bukti belum lengkap. Exit: B36 false resolution. Status PROVISIONAL.
+
+### B36 — Nama Sang Pengkhianat
+- **B36-S01 — Menyatukan Petunjuk:** Teori tampak mengarah pada satu tokoh.
+- **B36-S02 — False Resolution:** Narasi memberi rasa jawaban, tetapi satu detail tetap tidak cocok.
+- **B36-S03 — Retakan Teori:** Pertanyaan yang tersisa mencegah kesimpulan final. Ki bukan dalang tunggal yang telah terbukti. Exit: konflik bergeser ke ruang kuasa B37. Status PROVISIONAL.
+
+## 5. Gelombang IV — B37–B46
+
+### B37 — Kota yang Berubah
+- **B37-S01 — Mengalami Perubahan:** Perubahan pemerintahan hadir melalui pengalaman tokoh, bukan kuliah sejarah.
+- **B37-S02 — Kepentingan yang Bertabrakan:** Kepentingan sosial-politik fiktif ditampilkan dengan batas sumber; jangan mengklaim tata kota modern telah ada pada 1833.
+- **B37-S03 — Konsekuensi bagi Dokumen:** Jatmika menyadari dokumen dapat menjadi alat kuasa. Exit: permintaan Hendrik.
+
+### B38 — Utusan Kolonial
+- **B38-S01 — Permintaan Hendrik:** Hendrik adalah tokoh fiktif; alasan permintaan dokumen harus jelas dalam plot.
+- **B38-S02 — Menimbang Respons:** Jatmika memilih memberi, menolak atau mengulur sesuai Master Plot; tidak ada keputusan baru dari kartu ini.
+- **B38-S03 — Batas Akses:** Catat apa yang diperlihatkan/diserahkan dan siapa hadir. Exit: pencarian ruang simpan B39. Status PROVISIONAL.
+
+### B39 — Rumah Tanpa Pintu
+- **B39-S01 — Menguji Denah:** Denah dan versi bukti diidentifikasi.
+- **B39-S02 — Kesalahan Ukuran:** Ukuran dibandingkan secara historis masuk akal; jangan gunakan alat/metode modern.
+- **B39-S03 — Menemukan Tempat Simpan:** Lokasi dan akses harus punya jalur; penemuan tidak otomatis memindahkan custody. Exit: saksi terakhir. Status PROVISIONAL.
+
+### B40 — Saksi Terakhir
+- **B40-S01 — Mendapat Kesaksian:** Sumber dan kesempatan saksi dibatasi.
+- **B40-S02 — Tiga Versi Catatan:** Saksi menyebut tiga versi; klaim perlu dibandingkan dengan bukti material.
+- **B40-S03 — Teori Tunggal Runtuh:** Jatmika memahami versi-versi tidak boleh disatukan. Exit: krisis B41. Status PROVISIONAL.
+
+### B41 — Kematian Kedua
+- **B41-S01 — Peristiwa dan Penemuan:** Korban, waktu, tempat dan saksi belum boleh diisi sebelum keputusan kanonis.
+- **B41-S02 — Reaksi dan Tuduhan:** Setiap tokoh hanya menuduh berdasarkan pengetahuan yang dimiliki.
+- **B41-S03 — Akibat Investigasi:** Bukti dan custody dicatat; pelaku/motif tidak boleh diciptakan dalam Scene Card. **HELD** sampai gap P0 pada Timeline, Mystery, Evidence, POV dan Character Matrix ditutup.
+
+### B42 — Surat untuk Jatmika
+- **Status:** Dipertahankan dari EXPANSION-001.
+- **Batas:** Pemeriksaan ulang satu surat `MSG-002`/`EV-01`/`CU-001` pada 14 Mei 1833, 19.00–19.45 FIC-R; bukan surat kedua dan bukan `MSG-011` aktif.
+
+### B43 — Ki Wirasentika
+- **B43-S01 — Pengakuan Parsial:** Ki mengakui sebagian keterlibatan; isi tepat mengikuti Mystery/Message Ledger.
+- **B43-S02 — Menguji Batas Pengakuan:** Jatmika membedakan pengakuan, bukti pendukung, dan hal yang masih ditutup.
+- **B43-S03 — Konsekuensi Relasi:** Kepercayaan retak; pengakuan belum menyelesaikan misteri. Exit: pengejaran B44. Status PROVISIONAL.
+
+### B44 — Malam Pengejaran
+- **B44-S01 — Ancaman Memaksa Bergerak:** Pemicu dan siapa mengetahui ancaman harus jelas.
+- **B44-S02 — Pelarian dengan Salinan:** Custody salinan tidak boleh terputus; rute, moda, jarak, durasi dan simultanitas wajib diuji.
+- **B44-S03 — Setelah Pengejaran:** Catat kondisi fisik, barang, dan lokasi akhir. **HELD untuk drafting final** jika route/time/custody P0 belum terselesaikan.
+
+### B45 — Tiga Bagian Menjadi Satu
+- **B45-S01 — Menyusun Bahan:** Identitas tiga bagian/versi mengikuti Evidence Register.
+- **B45-S02 — Perbandingan Silang:** Kelompok membandingkan, bukan langsung mengesahkan keaslian.
+- **B45-S03 — Halaman yang Hilang:** Sebagian besar pola terbaca, tetapi halaman penting tetap hilang sampai B57. Exit: Bagus harus menjelaskan kebocoran. Status PROVISIONAL.
+
+### B46 — Pengakuan yang Terlambat
+- **B46-S01 — Bagus Mengambil Tanggung Jawab:** Pengakuan kebocoran disampaikan sesuai Message Ledger.
+- **B46-S02 — Tekanan dan Ketakutan:** Motif dipisahkan dari fakta tindakan; tekanan harus telah ditanam sebelum payoff.
+- **B46-S03 — Dampak Kepercayaan:** Kelompok menilai akibat, bukan memberi pengampunan otomatis. Exit: fase penemuan B47. Status PROVISIONAL.
+
+## 6. Gelombang V — B47–B54
+
+Kartu-kartu ini tidak diduplikasi. Rujukan normatif adalah `000_scene_card_expansion_001.md` dan patch temporal/provenance yang sudah tersimpan. Crosswalk yang wajib dipertahankan:
+
+| Bab | Jangkar | Batas utama |
+|---|---|---|
+| B47 | 16 Mei 1833, 09.00–10.30 FIC-R | Penemuan/observasi EV-05; pembuat dan custody pra-penemuan UNKNOWN. |
+| B48 | 16 Mei 1833, 16.00–17.00 FIC-R | Inferensi kuat ayah mungkin hidup; bukan konfirmasi dan bukan lokasi ayah. |
+| B49 | 17 Mei 1833, 08.00–12.00 FIC-R | Pemeriksaan ulang rumah; belum memperoleh PT-008. |
+| B50 | 18 Mei 1833, 09.00–15.00 FIC-R | Uji silang tiga bagian; jangan mengesahkan autentikasi melebihi ledger. |
+| B51 | 19 Mei 1833, 14.00–17.00 FIC-R | Identitas saksi tersamar; syarat relay MSG-016 terpenuhi. |
+| B52 | 20 Mei 1833, 16.00–17.00 FIC-R | Ki menyampaikan MSG-016; petunjuk lokasi bukan konfirmasi identitas Ayah. |
+| B53 | 21 Mei 1833, 07.00–11.00 FIC-R | RT-007 rekonstruksi fiktif; tiba sekitar 09.30–10.00; konfirmasi langsung pertama. |
+| B54 | 21 Mei 1833, 11.15–13.00 FIC-R | MSG-014 adalah kesaksian Ayah, bukan bukti independen otomatis. |
+
+## 7. Gelombang VI — B55–B60
+
+### B55 — Tiga Puluh Tahun yang Hilang
+- **B55-S01 — Menata Riwayat:** Ayah/keluarga memberi penjelasan riwayat fiktif; jangan menyajikannya sebagai fakta sejarah Banjar.
+- **B55-S02 — Menguji Cerita:** Jatmika membandingkan kesaksian dengan dokumen yang tersedia; perbedaan tetap terlihat.
+- **B55-S03 — Menentukan Batas:** Riwayat yang belum terbukti tetap sebagai kesaksian. Exit: penilaian moral B56. Status PROVISIONAL.
+
+### B56 — Pengkhianat atau Penyelamat
+- **B56-S01 — Menimbang Tindakan Ki:** Pisahkan motif, tindakan, akibat dan bukti.
+- **B56-S02 — Menimbang Tindakan Ayah:** Perlindungan tidak menghapus kebohongan atau dampaknya.
+- **B56-S03 — Perubahan Jatmika:** Ia menolak jawaban moral hitam-putih. Exit: petunjuk halaman terakhir B57. Status PROVISIONAL.
+
+### B57 — Rahasia Terakhir
+- **B57-S01 — Petunjuk Rumah Tangga:** Pola kebiasaan/catatan yang ditanam sebelum bab ini harus dirujuk.
+- **B57-S02 — Penemuan Halaman:** Identitas, provenance, custody dan kondisi halaman mengikuti Evidence/Custody Ledger.
+- **B57-S03 — Verifikasi:** Kunci diuji silang; jangan membuat halaman menjadi jawaban ajaib tanpa penanaman. Exit: risiko publikasi B58. Status PROVISIONAL; provenance P0 jika belum jelas.
+
+### B58 — Harga Sebuah Kebenaran
+- **B58-S01 — Mengukur Risiko:** Jatmika memetakan siapa terancam oleh pengungkapan penuh.
+- **B58-S02 — Menilai Pilihan:** Publikasi penuh, pengungkapan terbatas, dan penyimpanan bukti dibandingkan sesuai Master Plot.
+- **B58-S03 — Keputusan Moral:** Jatmika memilih bentuk pengungkapan dengan konsekuensi. Exit: pelaksanaan B59. Status PROVISIONAL.
+
+### B59 — Sungai yang Menyimpan Rahasia
+- **B59-S01 — Menyiapkan Salinan:** Salinan lengkap dan terbatas dibedakan; tidak boleh tertukar.
+- **B59-S02 — Penyerahan Terbatas:** Penerima, isi, cara, waktu dan saksi harus ditetapkan di Message/Custody/Evidence Ledger sebelum prosa final.
+- **B59-S03 — Konsekuensi:** Sebagian kesaksian/hak dipulihkan, sebagian nama tetap dilindungi. Salinan lengkap tetap disimpan sebagai bukti. Status PROVISIONAL.
+
+### B60 — Surat yang Belum Selesai
+- **B60-S01 — Jeda Epilog:** Jarak waktu setelah B59 masih OPEN sampai Timeline memutuskan.
+- **B60-S02 — Dampak Keputusan:** Tampilkan akibat yang benar-benar mengikuti keputusan B59, bukan ringkasan yang mengulang.
+- **B60-S03 — Nama yang Tersisa:** Isyarat satu nama belum terungkap tanpa membatalkan penyelesaian misteri utama. Status PROVISIONAL.
+
+## C. Rekap integrasi
+
+| Cakupan | Kartu | Status | Catatan |
+|---|---:|---|---|
+| EXPANSION-001: B01, B04, B42, B47–B54 | 14 | PROVISIONAL | Dipertahankan; tidak diduplikasi. |
+| EXPANSION-002: B02–B03, B05–B41, B43–B46, B55–B60 | 147 | PROVISIONAL | Kartu individual dimasukkan; B11 dan B41 HELD. |
+| **Total terintegrasi** | **161** | **0 CERTIFIED** | Seluruh 60 bab memiliki kartu individual atau crosswalk kartu yang dipertahankan. |
+
+## D. Batas hasil
+
+- `B11`, `B41`, dan `B44` tetap `HELD` untuk drafting final sampai blocker P0 ditutup.
+- `B19`, `B23`, `B57`, dan `B59` memiliki dependensi P0 yang harus ditutup sebelum adegan terkait dapat disertifikasi.
+- `B02`, `B03`, `B05`, `B07`–`B10`, `B12` dan kelompok P1 lain tetap provisional.
+- B47–B54 tetap mengikuti keputusan EXPANSION-001 dan patch provenance/route yang telah ada; tidak ada perubahan atas MSG-016, EV-05/CU-011, atau RT-007.
+- Integrasi bukan persetujuan terhadap setiap detail adegan sebagai kanon baru dan bukan sertifikasi kesiapan drafting.
+
+**Keputusan:** `SCENE-CARD-INTEGRATION-002 — APPLIED; REGRESSION AUDIT REQUIRED; CERTIFICATION WITHHELD (0/60).`
+
+
+
+---
+
+# P0-RESOLUTION-PATCH-001 — sinkronisasi Scene Card B11, B19, B23
+
+**Tanggal:** 1 Januari 2027  
+**Status:** PARTIALLY APPLIED — kartu disinkronkan dengan batas owner ledger; tidak ada kartu yang dinaikkan menjadi CERTIFIED.
+
+## B11 — Malam Berdarah
+
+- B11-S01 tetap menempatkan penemuan catatan kedua sebelum serangan.
+- Catatan kedua belum memiliki pemetaan sah ke EV/CU aktif. Pemilik, kustodian, penemu, pemegang, pembaca, dan lokasi simpan tetap `UNKNOWN/OPEN`.
+- B11-S02 tidak boleh menetapkan korban, pelaku, staging, atau bukti fisik yang belum tercatat pada Evidence/Custody Ledger.
+- B11-S03 hanya boleh memuat observasi langsung POV Jatmika, kesaksian yang benar-benar diterima, dan inferensi yang ditandai.
+- **Status:** `HELD`; P0 belum selesai.
+
+## B19 — Malam di Penginapan
+
+- Dokumen yang hilang dan objek yang tertinggal diperlakukan sebagai dua unit konseptual terpisah; belum diberi CU/EV baru.
+- Pemilik, pembuat, kustodian sebelum/saat/sesudah peristiwa, akses kamar, penemu salinan, dan waktu pencurian tetap `OPEN`.
+- “Salinan palsu” bukan fakta autentikasi yang sudah dibuktikan; Scene Card harus menyebutnya sebagai dugaan sampai pembandingan yang ditanam dan diuji.
+- Referensi EV-10 pada Mystery Ledger adalah referensi yatim terhadap Evidence Register versi yang diperiksa; jangan dipakai sebagai ID tervalidasi.
+- **Status:** `HELD` untuk drafting final sampai identitas unit dan rantai custody diselesaikan.
+
+## B23 — Pengkhianatan Pertama
+
+- Bagus adalah pembocor pada tingkat fakta plot, tetapi identitasnya baru diketahui Jatmika melalui pengakuan Bab 46.
+- B23 hanya menunjukkan pihak lain mengetahui rute; jangan menampilkan Jatmika menyimpulkan Bagus sebagai pelaku.
+- Sumber rute yang diperoleh Bagus, bagian rute yang bocor, waktu, penerima, medium/perantara, serta tekanan masih `OPEN`.
+- MSG-005 tetap peristiwa informasi, bukan objek fisik; tidak ada CU/CE baru.
+- **Status:** `PROVISIONAL`; P0 metadata kebocoran tetap OPEN.
+
+## Regression boundary
+
+Tidak mengubah urutan B11, tidak mengungkap Bagus sebelum Bab 46, tidak menetapkan penerima MSG-005, tidak mengubah rute/tanggal, dan tidak menciptakan EV/CU/CE/CA/MSG ID. Scene Card tidak boleh mengisi UNKNOWN yang ditetapkan owner ledger.
+
+
+---
+
+# P0-RESOLUTION-PATCH-002 — hasil resolusi B19, B23, dan pemeriksaan ulang B11
+
+**Tanggal:** 1 Januari 2027  
+**Status:** `PARTIALLY APPLIED — REGRESSION BOUNDARIES RECORDED; P0 CLOSURE WITHHELD`.
+
+## B19 — Malam di Penginapan
+
+- Pertahankan dua unit konseptual: dokumen yang hilang dan objek yang tertinggal.
+- Belum ada dasar untuk memberi nama, isi, pemilik, pembuat, kustodian, penemu, atau ID EV/CU kepada kedua unit.
+- “Salinan palsu” adalah hipotesis, bukan hasil autentikasi.
+- `CU-010` bukan otomatis dokumen B19; `EV-10` belum menjadi ID aktif yang tervalidasi.
+- Kartu B19-S01–S03 tetap mengatur penempatan, pencurian, dan pengujian objek tertinggal, tetapi tidak boleh mengarang staging atau rantai akses.
+- **Status:** `HELD — OBJECT IDENTITY / CUSTODY P0 OPEN`.
+
+## B23 — Pengkhianatan Pertama
+
+- Bagus adalah pembocor pada tingkat fakta plot; Jatmika tidak mengetahuinya pada B23.
+- `MSG-005` tetap peristiwa informasi. Rute yang bocor, waktu Bagus memperoleh informasi, penerima, medium/perantara, waktu transmisi, dan sumber tekanan belum ditetapkan.
+- B23-S01–S03 hanya boleh memperlihatkan fakta bahwa pihak lain mengetahui rute, akibat yang benar-benar dialami kelompok, dan daftar kemungkinan yang disusun Jatmika.
+- Pengakuan Bab 46 (`MSG-013`) tetap menjadi titik pengetahuan Jatmika tentang Bagus.
+- **Status:** `PROVISIONAL — TRANSMISSION CHAIN P0 OPEN`.
+
+## B11 — Malam Berdarah
+
+- Urutan `penemuan catatan kedua → serangan → penilaian akibat` dipertahankan.
+- Catatan kedua belum memiliki identitas EV/CU sah; tidak boleh disamakan dengan bagian manuskrip atau peta lain.
+- Korban, pelaku, saksi, waktu kalender/jam, posisi tokoh, bukti fisik, luka, akses, dan alibi tetap `OPEN`.
+- B11-S03 tidak boleh menampilkan alibi sebagai fakta teruji sebelum Timeline, Character Matrix, POV Knowledge Ledger, dan bukti independen diselaraskan.
+- **Status:** `HELD — P0 NOT CLOSED`.
+
+## Regression audit — P0-RESOLUTION-PATCH-002
+
+| Pemeriksaan | Hasil |
+|---|---|
+| Dua objek B19 tidak dilebur | PASS |
+| Salinan B19 tidak disebut palsu sebagai fakta terverifikasi | PASS |
+| EV-10/CU-010 tidak dipakai tanpa validasi | PASS |
+| Bagus tetap pembocor, tetapi tidak diketahui Jatmika sebelum B46 | PASS |
+| MSG-005 tidak diubah menjadi objek fisik tanpa dasar | PASS |
+| Urutan B11 tetap penemuan catatan → serangan → akibat | PASS |
+| Korban/saksi/waktu/alibi B11 dikunci tanpa sumber | FAIL-SAFE — tetap OPEN |
+| B19, B23, B11 siap sertifikasi final | NOT PASSED |
+
+**Kesimpulan:** patch diterapkan sebagai keputusan batas dan pencegahan kontradiksi, bukan sebagai penutupan substantif seluruh P0. Tidak ada bab yang dinaikkan ke `CERTIFIED`.

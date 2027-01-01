@@ -671,3 +671,102 @@ Rantai fisik CU-001 dikunci pada tingkat peran: Ayah → kurir titipan → Jatmi
 `CU-002` tetap `NOT-APPLICABLE` untuk kabar lisan `MSG-001`; Nyai menyampaikan kepada Jatmika 2 Mei 1833 10.15. Jangan membuat custody fisik untuk rumor.
 
 `EV-05`/`CU-011`: waktu observasi B47 16 Mei 1833 09.00–10.30 bukan waktu pembuatan atau waktu awal custody. Pra-penemuan custodian, jalur masuk, dan akses tetap UNKNOWN. Jangan menyimpulkan Jatmika membawa/menguasai objek hanya dari observasi.
+
+
+## 30. P0-RESOLUTION-PATCH-001 — resolusi owner ledger B11, B19, B23
+
+**Tanggal:** 1 Januari 2027  
+**Status:** PARTIALLY APPLIED — ownership boundaries resolved; physical custody and identity gaps remain HELD.  
+**Prinsip:** patch ini tidak menciptakan pemilik, kustodian, saksi, pembawa, penerima, objek, atau Evidence/Custody ID yang tidak didukung ledger pemilik.
+
+### 30.1 B11 — catatan kedua dan serangan
+
+| Elemen | Resolusi owner ledger |
+|---|---|
+| Objek yang disebut | “Catatan kedua” dalam Scene Card; unit fisik belum dapat dipetakan secara sah ke EV/CU yang sudah ada. |
+| Pemilik | `UNKNOWN`. Tidak ada dasar untuk menyatakan Jatmika, ayah, atau tokoh lain sebagai pemilik. |
+| Kustodian sebelum serangan | `UNKNOWN`. |
+| Penemu/pemegang/pembaca | `UNKNOWN`; akses tidak boleh diasumsikan dari kehadiran dalam adegan. |
+| Korban, pelaku, saksi, waktu | `OPEN`; tidak termasuk data custody yang telah diputuskan. |
+| Status rantai | `NOT-STARTED / SOURCE GAP — BOUNDED`. |
+| Referensi | CL-11; B11-S01–S03. Referensi EV/CU spesifik belum sah ditetapkan. |
+
+**Keputusan:** urutan naratif tetap `penemuan catatan kedua → serangan → penilaian akibat`. Tidak ada unit bukti baru atau peristiwa custody baru dicatat. B11 tetap `HELD` untuk drafting final. Catatan kedua tidak boleh otomatis disamakan dengan S-02, S-03, peta terbelah, atau fragmen lain.
+
+### 30.2 B19 — dokumen yang dicuri dan salinan yang tertinggal
+
+| Elemen | Dokumen asli yang dicuri | Salinan yang tertinggal |
+|---|---|---|
+| Identitas unit | `OPEN`; belum dipetakan ke CU/EV kanonis. | `OPEN`; harus menjadi unit terpisah jika terbukti berupa objek fisik terpisah. |
+| Pemilik | `UNKNOWN`. | `UNKNOWN`; pembuat salinan juga `UNKNOWN`. |
+| Kustodian sebelum peristiwa | `UNKNOWN`. | `UNKNOWN` sampai waktu pembuatannya ditentukan. |
+| Kustodian sesudah peristiwa | Pihak yang mengambil belum diketahui; jangan menyebutnya pencuri bernama tertentu. | Pihak yang menemukan/menguasai setelah peristiwa `UNKNOWN`. |
+| Status autentikasi | Belum dapat dibandingkan. | Belum terbukti palsu; “salinan palsu” tetap klaim/tafsir plot yang harus diuji. |
+| Status rantai | `OPEN / P0`. | `OPEN / P0`. |
+
+**Keputusan:** pertahankan dua unit konseptual yang tidak boleh dilebur: dokumen yang hilang dan objek yang tertinggal. Jangan menetapkan pemilik, pembuat salinan, kustodian, waktu pencurian, pelaku, atau lokasi simpan. Rujukan `EV-10` pada Mystery Ledger belum memiliki pasangan entri dalam Evidence Register yang diperiksa; karenanya tidak boleh dipakai sebagai ID yang telah tervalidasi. `CU-010` tetap dokumen pembanding generik dan tidak boleh otomatis dialihkan menjadi dokumen B19.
+
+### 30.3 B23 — kebocoran rute oleh Bagus
+
+| Elemen | Resolusi owner ledger |
+|---|---|
+| Pemilik informasi awal | Kelompok penyelidik sebagai sumber kolektif informasi rute; siapa yang menyusun/mengetahui tiap bagian rute tetap `OPEN`. |
+| Pihak yang memperoleh informasi | Bagus mengetahui informasi yang ia bocorkan; detail bagian rute dan waktu perolehan `OPEN`. |
+| Pembocor | Bagus — fakta plot dikunci oleh pengakuan Bab 46; identitas ini tidak diketahui Jatmika pada Bab 23. |
+| Penerima bocoran | `UNKNOWN / OPEN`; tidak boleh diisi Hendrik, Pieter, atau tokoh lain tanpa dasar. |
+| Medium/perantara | `UNKNOWN`; bisa lisan/tertulis/pengamatan, belum diputuskan. Jangan membuat objek fisik atau Custody ID. |
+| Kustodian | `NOT-APPLICABLE` selama informasi disampaikan secara lisan/tidak ada objek fisik yang ditetapkan. Jika kelak diputuskan ada surat/catatan, buat patch identitas unit sebelum memberi CU. |
+| Tekanan/motif | Ketakutan/tekanan adalah alasan plot umum; sumber tekanan, bentuk ancaman, dan waktunya masih `OPEN`. |
+
+**Keputusan:** MSG-005 tetap satu peristiwa kebocoran informasi, bukan objek fisik. Bab 23 hanya boleh memperlihatkan bahwa pihak lain mengetahui rute; Jatmika memiliki pengetahuan `K` tentang kebocoran dan `T` tentang sumbernya. Bagus tidak boleh diidentifikasi sebagai pembocor oleh POV sebelum MSG-013/pengakuan Bab 46.
+
+### 30.4 Koreksi silang dan ID
+
+1. `EV-06`, `EV-10`, `EV-14` yang disebut dalam dokumen turunan tidak ditemukan sebagai entri aktif pada Evidence Register versi yang diperiksa. Perlakukan sebagai referensi yatim/konflik ID, bukan sebagai bukti tervalidasi.
+2. `CU-005`–`CU-010` tetap sesuai definisi inventaris yang ada; tidak ada yang otomatis ditetapkan sebagai dokumen B11 atau B19.
+3. `MSG-005` dan `MSG-013` tetap ID pesan yang berlaku untuk kebocoran dan pengakuan Bagus. Tidak dibuat MSG baru.
+4. Tidak ada Custody ID, Event ID, atau Access ID baru dibuat oleh patch ini karena belum ada peristiwa fisik/akses yang dapat dicatat dengan dasar memadai.
+5. Semua UNKNOWN di atas adalah batas kanonis yang disengaja, bukan kelalaian yang boleh diisi oleh Scene Card.
+
+### 30.5 Dampak dan status
+
+- B11: `HELD` — pemetaan catatan kedua, korban, pelaku, saksi, waktu, bukti, dan alibi belum selesai.
+- B19: `HELD` untuk drafting final — dua unit konseptual dipisahkan, tetapi identitas, pemilik, kustodian, akses dan urutan custody belum lengkap.
+- B23: `PROVISIONAL` — identitas Bagus sebagai pembocor dikunci hanya pada tingkat plot/pengakuan Bab 46; jalur informasi masih OPEN.
+- Regression boundary: tidak mengubah urutan peristiwa, identitas Bagus yang diketahui POV, atau payoff Bab 46; tidak mengubah Route Ledger atau Timeline.
+
+**Hasil:** owner ledger telah diperjelas dengan batas kepemilikan/penguasaan yang sah. P0 belum seluruhnya ditutup; adegan yang memerlukan detail yang belum tersedia tetap ditahan.
+
+
+## 31. P0-RESOLUTION-PATCH-002 — keputusan batas custody B19, B23, dan B11
+
+**Tanggal:** 1 Januari 2027  
+**Status:** PARTIALLY RESOLVED — tidak ada rantai yang dinaikkan menjadi lengkap; batas kanonis diperjelas dan gap P0 dipertahankan secara eksplisit.
+
+### 31.1 B19 — dua unit dokumen
+
+1. Objek yang hilang dan objek yang tertinggal adalah **dua unit konseptual berbeda**. Tidak boleh digabung, dan belum boleh diberi CU/EV baru.
+2. Belum ada dasar kanonis untuk menyebut salah satu unit sebagai bagian tertentu dari Serat Watu Lembu, surat, peta, atau dokumen pembanding.
+3. Pemilik, pembuat, kustodian sebelum kejadian, pihak yang mengambil, penemu objek tertinggal, waktu, dan lokasi penyimpanan tetap `UNKNOWN / OPEN`.
+4. Sebutan “salinan palsu” hanya boleh muncul sebagai hipotesis tokoh sampai ada pembandingan yang dapat diamati dan dicatat pada Evidence Register.
+5. `CU-010` tetap dokumen pembanding generik. `EV-10` tetap referensi yatim/tidak tervalidasi sampai Evidence Register memuat identitas unit dan riwayat ID yang sah.
+6. **Gate B19:** belum dapat ditutup. Penutupan memerlukan identitas konten/versi kedua unit, relasi asli-salinan yang dapat diuji, urutan siapa memegang apa, serta bukti akses kamar yang tidak bertentangan.
+
+### 31.2 B23 — kebocoran rute
+
+1. `MSG-005` tetap peristiwa informasi, bukan objek fisik.
+2. Fakta plot bahwa Bagus membocorkan informasi tetap dikunci oleh pengakuan Bab 46 (`MSG-013`); hal ini tidak membuat penerima, medium, waktu, atau tekanan menjadi diketahui.
+3. Informasi awal berasal dari rute kelompok penyelidik, tetapi orang yang menyampaikan rincian rute kepada Bagus, bagian rute yang diketahui Bagus, dan waktu ia memperolehnya tetap `OPEN`.
+4. Penerima kebocoran, medium/perantara, waktu transmisi, waktu penerima mengetahui, dan sumber/bentuk tekanan tetap `UNKNOWN / OPEN`.
+5. Tidak ada CU/CE/CA baru karena belum ada objek fisik atau tindakan akses fisik yang ditetapkan.
+6. **Gate B23:** belum dapat ditutup. Rantai minimum yang masih diperlukan ialah: sumber rincian rute → akses Bagus → keputusan/tekanan → kanal transmisi → penerima → waktu penerimaan → bukti/landasan pengakuan Bab 46.
+
+### 31.3 B11 — batas custody catatan kedua
+
+1. “Catatan kedua” belum dapat dipetakan ke EV/CU aktif. Jangan menyamakannya dengan S-02, S-03, peta terbelah, atau fragmen lain.
+2. Pemilik, kustodian, penemu, pemegang, pembaca, dan lokasi simpan tetap `UNKNOWN / OPEN`.
+3. Urutan `penemuan catatan kedua → serangan → penilaian akibat` tetap kanonis.
+4. Tidak ada dasar untuk menambahkan unit bukti, luka, benda jatuh, jejak, atau perpindahan custody baru.
+5. **Gate B11:** tetap `HELD`. Custody saja tidak dapat menyelesaikan identitas korban, saksi, waktu, pelaku, atau alibi; seluruhnya memerlukan keputusan plot/adegan dan sinkronisasi Timeline, Character Matrix, Evidence, POV, serta Scene Card.
+
+**Regression boundary:** keputusan ini tidak mengubah identitas pelaku/penerima yang belum diketahui, tidak menambah ID, dan tidak mengubah rute atau tanggal yang telah dikunci di dokumen lain.

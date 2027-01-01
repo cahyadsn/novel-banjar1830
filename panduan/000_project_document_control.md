@@ -3,8 +3,8 @@
 ### *Misteri Banjarwatulembu: Rahasia yang Dikubur Sungai Serayu*
 
 **Nama file kanonis:** `000_project_document_control.md`  
-**Versi:** 1.1 — pembaruan inventaris Library dan status integrasi  
-**Tanggal penyusunan:** 31 Desember 2026  
+**Versi:** 1.2 — ekspansi Scene Card individual tahap 001  
+**Tanggal penyusunan:** 1 Januari 2027  
 **Status dokumen:** PROVISIONAL — inventaris Library diperbarui; sertifikasi lintas dokumen belum dilakukan  
 **Acuan prinsip tertinggi:** `000_panduan_utama.md`  
 **Acuan riset sejarah:** `000_riset_sejarah.md`  
@@ -515,6 +515,7 @@ Agenda minimum:
 |---|---|---|---|
 | 1.0 | 31 Desember 2026 | Pembuatan master control: mandat, hierarki, inventaris, pemilik data, dependensi, patch, konflik, gate produksi, dan risiko integrasi awal. | PROVISIONAL |
 | 1.1 | 31 Desember 2026 | Memperbarui inventaris berdasarkan pemeriksaan langsung Library `/banjar/`: 14 file ditemukan; 12 dokumen operasional dan PDC teridentifikasi; dua file acuan induk masih berada sebagai unggahan Project dan belum ditemukan di folder Library. Mengganti status VERIFY yang sudah terkonfirmasi dan memperbarui risiko PDC-R11. | PROVISIONAL |
+| 1.2 | 01 Januari 2027 | Mencatat SCENE-CARD-EXPANSION-001: 14 Scene Card individual untuk 11 bab target; memperbarui matriks adegan dan menambahkan regression audit. Semua kartu tetap PROVISIONAL; sertifikasi ditahan. | PROVISIONAL |
 
 ---
 
@@ -742,7 +743,7 @@ MSG-002 tetap `NO ROUTE CLAIM`; MSG-001 tetap rantai informasi lisan tanpa rute 
 
 **Status:** `COMPLETED — PASS WITH OPEN LIMITATIONS; CERTIFICATION WITHHELD`.
 
-- Cakupan audit: 60/60 bab pada `000_scene_card_matrix.md` v10 dan cross-check terhadap Panduan Utama, Timeline v8, Route Ledger v6, POV Knowledge Ledger v6, Character Matrix v2, Evidence Register v7, Custody Ledger v7, Message Ledger v9, dan Mystery Ledger v7.
+- Cakupan audit: 60/60 bab pada `000_scene_card_matrix.md` v11 dan cross-check terhadap Panduan Utama, Timeline v8, Route Ledger v6, POV Knowledge Ledger v6, Character Matrix v2, Evidence Register v7, Custody Ledger v7, Message Ledger v9, dan Mystery Ledger v7.
 - Hasil sertifikasi: `0/60 CERTIFIED`; seluruh status bab tetap `PROVISIONAL`.
 - Blocker universal: rancangan masih pada tingkat ringkasan bab, belum dipecah menjadi Scene Card individual `Bxx-Sxx` dengan seluruh field wajib.
 - Temuan per bab dan prioritas P0/P1 dicatat dalam `000_scene_certification_audit_001.md`.
@@ -751,3 +752,55 @@ MSG-002 tetap `NO ROUTE CLAIM`; MSG-001 tetap rantai informasi lisan tanpa rute 
 | Audit | Cakupan | Hasil | Status sertifikasi |
 |---|---:|---|---|
 | `SCENE-CERTIFICATION-AUDIT-001` | 60 bab | `0/60 CERTIFIED`; blocker universal scene-level decomposition dan gap P0/P1 per bab | `WITHHELD` |
+
+
+## SCENE-CARD-EXPANSION-001 — kontrol ekspansi Scene Card tahap 001
+
+**Status:** `APPLIED — 14 INDIVIDUAL SCENE CARDS CREATED / ALL PROVISIONAL`.
+
+- Cakupan: B01, B04, B42, B47–B54.
+- Hasil: 14 kartu individual, yaitu B01-S01–S03; B04-S01; B42-S01; B47-S01; B48-S01; B49-S01; B50-S01; B51-S01; B52-S01; B53-S01–S02; B54-S01.
+- Scene Card Matrix diperbarui dengan seluruh field standar dan batas `OPEN`/`SOURCE GAP`.
+- Tidak ada perubahan pada tanggal/jam kanonis, Message ID, Evidence ID, Custody ID, rute, pengetahuan POV, atau status autentikasi.
+- B01 memisahkan surat `MSG-002` (08.30) dan rumor `MSG-001` (10.15), lalu keputusan Jatmika setelah kedua kanal diterima. B04/B42 tetap mengakses satu surat yang sama.
+- B47 hanya observasi EV-05; maker/time/pre-discovery custody tetap UNKNOWN. B48 tetap inferensi. B52 tetap relay lisan MSG-016 dan pengakuan Ki sebagai kesaksian. B53 memisahkan perjalanan RT-007 dan pertemuan; B54 tetap kesaksian MSG-014.
+- B49–B52 belum dipecah lebih jauh karena sumber belum mendukung subadegan terpisah tanpa mengarang detail.
+- Sertifikasi: `0/14 CERTIFIED`; semua kartu `PROVISIONAL`. Temuan P1 yang ditandai mencakup pemetaan clue/object B49, evidence/version/custody B50, dan proof chain identitas B51.
+
+| Patch | Dampak | Status |
+|---|---|---|
+| `SCENE-CARD-EXPANSION-001` | Membuat 14 Scene Card individual untuk 11 bab terpilih; mempertahankan batas kanon dan unknown. | APPLIED — ALL PROVISIONAL; CERTIFICATION NOT GRANTED |
+
+
+## REGRESSION-AUDIT — SCENE-CARD-EXPANSION-001
+
+**Status:** `PASS WITH OPEN LIMITATIONS — 0/14 CERTIFIED`.
+
+- Regression audit terpisah: `000_regression_audit_scene_card_expansion_001.md`.
+- 14 kartu diperiksa untuk pemisahan pesan, identitas objek, batas custody, epistemik POV, kronologi, dan batas rute.
+- Seluruh pemeriksaan regresi lulus; gap yang belum diselesaikan dicatat sebagai OPEN/UNKNOWN, bukan ditutup melalui asumsi.
+
+
+## SCENE-CARD-INTEGRATION-002 — integrasi dan regression audit
+
+**Tanggal:** 1 Januari 2027  
+**Dokumen utama:** `000_scene_card_matrix.md`  
+**Dokumen audit:** `000_regression_audit_scene_card_integration_002.md`  
+**Sumber ekspansi:** `000_scene_card_expansion_001.md` dan `000_scene_card_expansion_002.md`  
+**Status:** `APPLIED — PASS WITH OPEN LIMITATIONS / CERTIFICATION WITHHELD`.
+
+- `000_scene_card_matrix.md` diperbarui dengan integrasi kartu individual EXPANSION-002; 14 kartu EXPANSION-001 dipertahankan tanpa duplikasi.
+- Rekap integrasi: 161 kartu individual pada 60 bab; seluruhnya masih PROVISIONAL; 0/60 CERTIFIED.
+- Regression audit mencakup Master Plot, Timeline, Message Ledger, Evidence Register, Custody Ledger, POV Knowledge Ledger, Mystery Ledger, dan Route Ledger.
+- Hasil: 8 register `PASS WITH OPEN LIMITATIONS`; tidak ditemukan regresi kanon yang disebabkan oleh integrasi.
+- P0 tetap terbuka: B11, B19, B23, B41, B44, B57, B59. B11, B41, dan B44 tetap HELD untuk drafting final.
+- P1 pemetaan dan kelengkapan tetap berlaku sesuai register audit.
+- Tidak ada Message/Evidence/Custody/Route/Clue/POV ID baru; tidak ada perubahan tanggal FIC-R, status autentikasi, provenance, custody, pengetahuan, atau rute.
+- RT-007 tetap rekonstruksi fiktif yang hanya lulus konsistensi naratif internal; bukan validasi geografis/historis.
+
+| Operasi | Dokumen | Hasil | Status |
+|---|---|---|---|
+| SCENE-CARD-INTEGRATION-002 | `000_scene_card_matrix.md` | 147 kartu tambahan diintegrasikan; 14 kartu sebelumnya dipertahankan; total 161. | APPLIED |
+| REGRESSION-AUDIT | `000_regression_audit_scene_card_integration_002.md` | 8 register diperiksa; PASS WITH OPEN LIMITATIONS. | COMPLETED |
+
+**Keputusan:** integrasi selesai. Sertifikasi drafting final tetap ditahan sampai blocker P0 dan persyaratan P1 diselesaikan melalui patch pada dokumen pemilik.

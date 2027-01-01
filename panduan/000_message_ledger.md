@@ -701,3 +701,42 @@ Patch Bab 47–54 tidak menambah `MSG` baru. `MSG-001` tetap kabar lisan melalui
 - `MSG-014`: penjelasan Ayah disampaikan B54, 21 Mei 1833, 11.15–13.00; waktu rekayasa/penyebaran rumor tetap tidak ditetapkan.
 - B04 (3 Mei 16.00–17.00) dan B42 (14 Mei 19.00–19.45) adalah akses ulang pada satu `MSG-002` fisik, bukan pesan baru.
 Lihat matriks temporal lengkap pada TEMPORAL-PATCH-001.
+
+
+## 16. P0-RESOLUTION-PATCH-001 — batas pemilik informasi MSG-005
+
+**Status:** PARTIALLY APPLIED — fakta kebocoran dan batas pengetahuan dikunci; metadata transmisi tetap OPEN.
+
+- MSG-005 tetap mengidentifikasi satu peristiwa kebocoran informasi rute pada Bab 23–24. Tidak ada objek fisik atau Custody ID yang ditetapkan.
+- Bagus adalah pembocor menurut fakta plot yang diakui pada Bab 46 (MSG-013). Pada Bab 23, Jatmika hanya mengetahui rute kelompok telah diketahui pihak lain; sumber kebocoran masih tafsir (`T`).
+- Sumber informasi awal adalah rute/informasi perjalanan yang berada dalam lingkaran kelompok. Siapa yang menyusun atau menyampaikan tiap detail kepada Bagus, bagian rute yang diketahui Bagus, serta waktu ia mengetahuinya tetap OPEN.
+- Penerima bocoran, medium, perantara, waktu transmisi, dan sumber tekanan terhadap Bagus tetap OPEN. Tidak boleh menetapkan Hendrik/Pieter atau pihak tertentu sebagai penerima.
+- MSG-013 tidak menambah detail yang belum ada: pengakuan Bagus pada Bab 46 hanya menyatakan kebocoran karena tekanan/ketakutan; cakupan dan penerimanya belum ditetapkan.
+- Tidak dibuat Message ID baru. Tidak ada surat/catatan fisik yang boleh ditambahkan hanya untuk mengisi celah transmisi.
+
+**Status gap:** MSG-GAP-05 tetap OPEN/P0. B23 boleh mempertahankan akibat kebocoran, tetapi tidak boleh menampilkan mekanisme, penerima, atau pengetahuan pihak lawan sebagai fakta sebelum diputuskan.
+
+
+## 23. P0-RESOLUTION-PATCH-002 — batas kanonis MSG-005 dan dependensi B19/B11
+
+**Status:** PARTIALLY RESOLVED — identitas pembocor dan batas pengetahuan dikunci; transaksi informasi belum lengkap.
+
+### MSG-005 — kebocoran rute kelompok
+
+- **Fakta plot:** Bagus adalah pembocor; pengakuan terjadi pada Bab 46 melalui `MSG-013`.
+- **Sumber informasi yang tersedia:** rute kelompok penyelidik. Ini belum mengidentifikasi siapa yang menyampaikan rincian kepada Bagus.
+- **Bagian rute yang bocor:** `OPEN`; tidak boleh diasumsikan seluruh rute atau titik tertentu.
+- **Waktu Bagus memperoleh informasi:** `OPEN`.
+- **Penerima kebocoran:** `UNKNOWN / OPEN`.
+- **Medium/perantara:** `UNKNOWN / OPEN`; jangan mengasumsikan percakapan, surat, utusan, atau pengamatan.
+- **Waktu transmisi dan penerimaan:** `OPEN`.
+- **Tekanan/motif operasional:** tekanan/ketakutan merupakan alasan plot umum; sumber, bentuk, waktu, dan bukti pendukungnya belum ditetapkan.
+- **Pengetahuan Jatmika pada B23:** `K` bahwa rute diketahui pihak lain; `T` mengenai sumber. Ia tidak mengetahui Bagus sebagai pelaku sebelum pengakuan Bab 46.
+- **Status custody:** `NOT-APPLICABLE` selama tidak ada objek fisik yang diputuskan. Jangan membuat CU/CE hanya untuk transmisi informasi abstrak.
+
+### Dependensi B19 dan B11
+
+- B19 tidak menghasilkan Message ID baru: identitas dokumen hilang dan dokumen tertinggal masih belum jelas.
+- B11 tidak menghasilkan Message ID atau Custody ID baru: identitas catatan kedua dan pemegangnya belum ditetapkan.
+- **Status MSG-005:** `OPEN / P0 — PLOT ACTOR LOCKED, TRANSMISSION CHAIN UNRESOLVED`.
+
