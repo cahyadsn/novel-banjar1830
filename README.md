@@ -33,8 +33,8 @@ Pada 1833, **Raden Jatmika** kembali ke kawasan Banjarmangu setelah menerima kab
 
 Repositori terdiri dari dua direktori utama:
 
-- **`panduan/`** — Dokumen induk, riset sejarah, register/ledger kanonis, matriks karakter, matriks kartu adegan, dan dokumen audit utama (20 file).
-- **`docs/`** — Patch kanonis, resolusi temuan kritis (P0), uji kelayakan rute/waktu, dan laporan *regression/certification audit* (22 file).
+- **`panduan/`** — Dokumen induk, riset sejarah, register/ledger kanonis, matriks karakter, matriks kartu adegan, dan dokumen audit utama (17 file).
+- **`docs/`** — Patch kanonis, resolusi temuan kritis (P0), uji kelayakan rute/waktu, ekspansi Scene Card, dan laporan *regression/certification audit* (26 file).
 
 ### 1. Dokumen Induk & Kendali (`panduan/`)
 
@@ -44,7 +44,6 @@ Repositori terdiri dari dua direktori utama:
 | [000_riset_sejarah.md](panduan/000_riset_sejarah.md) | Temuan, historiografi, bibliografi, jalur arsip (ANRI/peta), dan agenda verifikasi sejarah. |
 | [000_project_document_control.md](panduan/000_project_document_control.md) | *Control plane* proyek — inventaris dokumen, dependensi, aturan ID, perubahan, dan gerbang sertifikasi. |
 | [000_cross_document_consistency_audit.md](panduan/000_cross_document_consistency_audit.md) | Audit integrasi lintas dokumen untuk melacak konflik, celah sebab-akibat, dan prioritas tindak lanjut. |
-| [000_scene_certification_audit_001.md](panduan/000_scene_certification_audit_001.md) | Laporan audit sertifikasi adegan tahap 001. |
 
 ### 2. Register, Ledger & Matriks Teknis (`panduan/`)
 
@@ -63,8 +62,6 @@ Repositori terdiri dari dua direktori utama:
 | [000_route_ledger.md](panduan/000_route_ledger.md) | Titik rute, moda, jarak, durasi, medan, risiko, dan kelayakan perjalanan. |
 | [000_audit_jam_per_jam_route_feasibility_bab_1-60.md](panduan/000_audit_jam_per_jam_route_feasibility_bab_1-60.md) | Audit jadwal jam per jam, simultanitas, alibi, dan kelayakan pergerakan Bab 1–60. |
 | [000_scene_card_matrix.md](panduan/000_scene_card_matrix.md) | Rancangan adegan (Scene ID, POV, waktu, tujuan, bukti, pengetahuan, konsekuensi, status). |
-| [000_scene_card_expansion_001.md](panduan/000_scene_card_expansion_001.md) | Ekspansi Scene Card individual tahap 001. |
-| [000_scene_card_expansion_002.md](panduan/000_scene_card_expansion_002.md) | Ekspansi Scene Card individual tahap 002. |
 
 ### 3. Patch & Laporan Regression Audit (`docs/`)
 
@@ -92,7 +89,13 @@ Repositori terdiri dari dua direktori utama:
 - [000_regression_audit_scene_card_expansion_001.md](docs/000_regression_audit_scene_card_expansion_001.md)
 - [000_regression_audit_scene_card_integration_002.md](docs/000_regression_audit_scene_card_integration_002.md)
 - [000_regression_audit_p0_resolution_patch_003.md](docs/000_regression_audit_p0_resolution_patch_003.md)
+- [000_scene_certification_audit_001.md](docs/000_scene_certification_audit_001.md)
 - [000_scene_certification_audit_002.md](docs/000_scene_certification_audit_002.md)
+- [000_scene_certification_audit_003.md](docs/000_scene_certification_audit_003.md)
+
+**Ekspansi Scene Card Individual:**
+- [000_scene_card_expansion_001.md](docs/000_scene_card_expansion_001.md)
+- [000_scene_card_expansion_002.md](docs/000_scene_card_expansion_002.md)
 
 ---
 
@@ -179,12 +182,19 @@ flowchart TD
 
 ## Change Log
 
-Riwayat perubahan di bawah ini disusun berdasarkan perubahan *working tree* terkini serta catatan commit Git repositori (urut dari terbaru ke terawal).
+Riwayat perubahan di bawah ini disusun berdasarkan catatan commit Git repositori (urut dari terbaru ke terawal).
 
-### 2027-01-01 — *(Uncommitted / Working Tree)* — SCENE-CARD-STAGING-PATCH-001 (B11 & B19)
-**Perubahan:** `+112` baris pada 1 file di `panduan/`.
-- **Diperbarui (`panduan/`):**
-  - `panduan/000_scene_card_matrix.md` (`+112` baris) — Menambahkan *staging* rinci tingkat adegan (`B11-S01`–`S03` dan `B19-S01`–`S03`) beserta *regression audit* khusus staging (`STAGING COMPLETE / RESOLVED FOR DRAFTING; CERTIFICATION NOT GRANTED`).
+### 2027-01-01 — `36bd151` — SCENE-CERTIFICATION-AUDIT-003
+**Perubahan:** `+248 / -1` baris pada 6 file (termasuk pemindahan 3 file dari `panduan/` ke `docs/`).
+- **Ditambahkan (`docs/`):**
+  - `docs/000_scene_certification_audit_003.md` (`+111` baris) — Sertifikasi drafting B11 (`CERTIFIED FOR DRAFTING`) dan B19 (`CERTIFIED FOR DRAFTING — HANDOFF LIMITATION`).
+- **Dipindahkan (`panduan/` → `docs/`):**
+  - `000_scene_card_expansion_001.md`
+  - `000_scene_card_expansion_002.md`
+  - `000_scene_certification_audit_001.md`
+- **Diperbarui:**
+  - `panduan/000_scene_card_matrix.md` (`+127` baris) — Finalisasi *staging* `B11-S01`–`S03` dan `B19-S01`–`S03` serta catatan *regression audit* staging.
+  - `README.md` (`+11 / -1` baris)
 
 ### 2027-01-01 — `c77d58c` — SCENE-CARD-STAGING-PATCH-001
 **Perubahan:** `+12 / -3` baris pada `README.md`.
