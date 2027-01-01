@@ -943,3 +943,15 @@ MSG-005 membocorkan arah dan tujuan umum, bukan rute terukur: kelompok akan meni
 
 **Batas route audit:** patch ini tidak menetapkan titik awal bernama, persimpangan spesifik, lintasan, jarak, moda, jam keberangkatan, ETA, atau waktu tempuh. Jangan menambah RT ID atau mengklaim kelayakan perjalanan sebelum titik dan jangkar tersedia. Yang terkunci adalah arah/tujuan umum yang bocor dan urutan relay informasi.
 
+
+
+## P0-RESOLUTION-PATCH-004 — akses lokal sumur B20 (bounded FIC-R)
+
+**Lokator produksi:** `WELL-B20-01`. Ini adalah label kerja untuk satu sumur dalam adegan B20, bukan nama tempat historis, koordinat, atau identifikasi sumur nyata.
+
+- **Akses adegan:** Jatmika dan Sekar mencapai bibir sumur melalui akses lokal yang sudah tersedia dalam staging B20. Tidak ada perjalanan antarkawasan, jarak, moda perjalanan, atau ETA yang ditetapkan oleh patch ini.
+- **Metode recovery yang dipilih:** Jatmika tetap di bibir sumur dan mengangkat paket menggunakan tali serta kait sederhana; tidak turun ke dalam sumur. Sekar menjadi saksi dari area bibir sumur. Ini `STAGING-REKONSTRUKSI FIC-R`, bukan klaim tentang alat atau praktik historis yang telah diverifikasi.
+- **Batas keselamatan/blocking:** tidak ada adegan turun ke sumur, tidak ada akses ke lorong bawah tanah, dan tidak ada klaim kedalaman. Kondisi struktur sumur selain adanya bibir yang dapat dijangkau tetap tidak dideskripsikan.
+- **Akses sebelum B20:** tidak diketahui. Sumur tidak dinyatakan terkunci, dijaga, atau eksklusif; siapa pun yang pernah dapat menjangkaunya dan kapan tetap UNKNOWN. Jangan membuat alibi atau menuduh tokoh dari kemungkinan akses semata.
+- **Lead menuju sumur:** sumber petunjuk pra-B20 yang mengarahkan ke sumur belum memiliki rujukan adegan/ID yang cukup spesifik di Route Ledger. Patch ini tidak menciptakan sumber lead baru dan tidak menggunakan EV-10 atau pencurian EV-09 sebagai asal petunjuk. G20-01 tetap P0 pada aspek provenance lead/lokasi regional.
+- **Route status:** akses lokal staging `FIC-R / BOUNDED`; rute menuju lokasi, titik awal, nama geografis, jarak, moda, waktu, dan kelayakan perjalanan tetap `OPEN`. Tidak boleh dipakai sebagai rute historis atau ETA.

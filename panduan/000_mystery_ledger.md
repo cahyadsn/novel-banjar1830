@@ -148,7 +148,7 @@ Misteri investigatif dan moral harus berkembang bersama. Penemuan manuskrip buka
 | CL-14 | Bab 16; payoff Bab 27/31 | Tanda pada pohon tua menjadi penunjuk. | Lambang keluarga atau tanda milik seseorang. | Simbol adalah penanda kategori/urutan arsip atau lokasi; arti tepat perlu konsisten dengan CL-05. | Pengamat hanya melihat tanda; arti harus diuji silang. | EV-08, ROUTE, CL-05 | PLANTED |
 | CL-15 | Bab 17; payoff Bab 30/51 | Daftar saksi berisi nama yang disamarkan. | Daftar palsu atau saksi fiktif. | Orangnya mungkin nyata, tetapi nama diganti untuk perlindungan; kunci berada pada Bagian III. | Jatmika tahu ada alias, bukan identitas asli. | EV-09, CL-24 | PLANTED |
 | CL-16 | Bab 19; payoff Bab 34/45 | Dokumen dicuri, tetapi salinan palsu tertinggal. | Pencuri salah mengambil atau ingin menyesatkan. | Ada pihak yang mengincar versi tertentu; salinan palsu harus dapat dikenali melalui ciri yang ditanam. | Pemegang salinan tahu objek yang ia pegang, belum tentu tahu asalnya. | EV-10, CU, CL-13 | PLANTED |
-| CL-17 | Bab 20; payoff Bab 45/50 | Wadah berisi potongan kertas tahan air ditemukan dalam sumur. | Petunjuk harta atau pesan tersembunyi. | Potongan kertas merupakan fragmen catatan; fungsi persisnya harus cocok dengan bagian manuskrip. | Penemu mengetahui isi yang terbaca saja. | EV-11, CU, CL-12 | PLANTED |
+| CL-17 | Bab 20; payoff Bab 45/50 | Satu paket berupa wadah tertutup bersama kelompok fragmen kertas ditemukan di sumur `WELL-B20-01`. “Tahan air” belum menjadi kesimpulan material. | Petunjuk harta atau pesan tersembunyi. | Paket adalah EV-11/CU-015; fragmen mungkin bagian catatan, tetapi fungsi dan relasi dokumennya belum terautentikasi. | Jatmika menemukan dan menjadi pembaca tunggal pada B20-S03; hanya bagian yang benar-benar terbaca yang masuk pengetahuan. | EV-11, CU-015, CE-008, CA-009, CL-12 | PLANTED / BOUNDED-RESOLUTION; CONTENT AND PROVENANCE OPEN |
 | CL-18 | Bab 22; payoff Bab 40/51 | Mbah Kertawana mengingat detail yang bertentangan dengan arsip. | Saksi tua keliru atau sengaja berbohong. | Ingatannya parsial; satu detail dapat membantu menguji versi, tetapi bukan jawaban tunggal. | Mbah hanya mengetahui pengalaman/cerita yang ia alami; Jatmika menerima sebagai kesaksian berisiko bias. | EV-12, POV | PLANTED |
 | CL-19 | Bab 23; payoff Bab 46 | Informasi perjalanan bocor dari lingkaran Jatmika. | Salah satu rekan adalah pengkhianat berencana jahat. | Bagus membocorkan informasi karena takut/tertekan; fakta kebocoran benar, motif dan skala pengkhianatan disalahartikan. | Jatmika mengetahui ada kebocoran; identitas pelaku belum pasti. | MSG, POV, CL-25 | PLANTED |
 | CL-20 | Bab 24; payoff Bab 36/43/52 | Tiga nama memiliki motif, tetapi hanya satu terbukti memiliki akses tertentu. | Akses berarti pelaku. | Akses adalah syarat kesempatan, bukan bukti tindakan atau motif. | Jatmika menyusun teori dari data parsial. | EV, CU, POV | PLANTED |
@@ -534,3 +534,12 @@ Urutan pengungkapan yang wajib dipertahankan: B01 (surat 08.30; rumor 10.15, 2 M
 
 Status misteri: tindakan dan mekanisme minimum B11/B19/B23 terkunci; identitas penyerang, pencuri/pembuat tiruan, dan penghubung/pengamat ditahan sebagai misteri sengaja.
 
+
+
+## P0-RESOLUTION-PATCH-004 — CL-17 / batas tafsir EV-11
+
+- CL-17 sekarang merujuk satu paket komposit EV-11/CU-015, bukan dua unit yang diasumsikan terpisah.
+- Temuan dalam sumur tidak membuktikan bahwa wadah dibuat untuk melindungi kertas dari air; “tahan air” tetap istilah kerja/hipotesis.
+- Penemuan tidak membuktikan siapa yang menempatkan paket, kapan, mengapa, atau siapa yang sebelumnya mengakses sumur.
+- Tidak ada hubungan inferensial antara EV-11 dan EV-09/CU-013 atau EV-10/CU-014. Kehilangan EV-09 tetap meningkatkan urgensi dan kehati-hatian Jatmika, tetapi bukan petunjuk kausal ke sumur.
+- CL-17 tetap `PLANTED`; identitas paket dan custody pascarecovery telah dibatasi, sedangkan isi, asal, dan payoff tetap OPEN sampai pembacaan dan pembanding independen ditetapkan.

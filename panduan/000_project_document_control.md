@@ -835,3 +835,18 @@ Status B11/B19/B23: `RESOLVED FOR DRAFTING`. Identitas penyerang B11, pencuri/pe
 | Audit | Cakupan | Hasil | Status sertifikasi |
 |---|---:|---|---|
 | `SCENE-CERTIFICATION-AUDIT-002` | 3 bab | Kanon konsisten dengan batasan; kartu/staging P0 belum lengkap | `0/3 CERTIFIED — WITHHELD` |
+
+
+## P0-RESOLUTION-PATCH-004 — B20 / EV-11
+
+**Status:** `APPLIED WITH OPEN LIMITATIONS` — 2 Januari 2027.
+
+Dokumen pemilik yang dipropagasi: `000_evidance_register.md`, `000_custody_ledger.md`, `000_mystery_ledger.md`, `000_route_ledger.md`, `000_pov_knowledge_ledger.md`, dan `000_scene_card_matrix.md`. Dokumen patch: `000_b20_p0_resolution_001.md`.
+
+- EV-11 ditetapkan sebagai satu paket komposit wadah tertutup + kelompok fragmen kertas; CU-015 mengelola custody paket.
+- CE-008 mencatat recovery Jatmika; CA-009 mencatat pembukaan/pembacaan oleh Jatmika saja.
+- Lokator `WELL-B20-01` dan metode tali+kait adalah staging fiktif FIC-R, bukan klaim sejarah atau rute regional tervalidasi.
+- Provenance pra-penemuan, pembuat, waktu penempatan, akses historis sumur, serta sumber spesifik petunjuk menuju sumur tetap UNKNOWN/OPEN.
+- EV-09/CU-013 tetap MISSING; EV-10/CU-014 tetap terpisah; pencuri dan pembuat tiruan tetap UNKNOWN.
+
+**Gate:** B20 belum layak sertifikasi penuh. G20-02 dan custody pascarecovery G20-03 ditutup secara bounded; G20-04 ditutup sebagai pembatasan provenance/material, bukan autentikasi; G20-01 tetap P0 untuk sumber lead dan route/location; G20-05 terbatas pada akses/pembaca, sementara isi terbaca tetap belum ditetapkan; G20-06 tetap P0 karena isi fragmen yang mendorong B21 belum diputuskan. Lakukan SCENE-CERTIFICATION-AUDIT-005 setelah isi fragmen dan sumber lead disahkan.

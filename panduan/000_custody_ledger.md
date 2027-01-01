@@ -794,3 +794,34 @@ Rantai fisik CU-001 dikunci pada tingkat peran: Ayah → kurir titipan → Jatmi
 
 `CU-010` tetap dokumen pembanding generik dan tidak dialihkan ke B19. Tidak ada custody untuk MSG-005 karena kebocoran disampaikan secara lisan.
 
+
+
+## P0-RESOLUTION-PATCH-004 — CU-015 / custody EV-11
+
+**Status:** APPLIED — custody sejak recovery ditetapkan; custody pra-penemuan tetap UNKNOWN.  
+**Objek:** `EV-11` — satu paket komposit wadah tertutup + kelompok fragmen kertas.  
+**Custody ID:** `CU-015`.  
+**Lokator:** `WELL-B20-01` (label produksi fiktif, bukan toponim historis).
+
+### CU-015 — EV-11, paket wadah dan fragmen B20
+
+- **Unit:** satu paket fisik sebagaimana ditemukan; wadah dan isi tidak dipisahkan dalam identitas custody.
+- **Pemilik hukum:** `UNKNOWN`; tidak ada klaim kepemilikan yang disahkan.
+- **Pembuat/penempat:** `UNKNOWN`.
+- **Custody sebelum recovery:** `UNKNOWN / SOURCE GAP — BOUNDED`. Tidak ada rantai dari pembuat/penempat menuju sumur yang dapat ditetapkan.
+- **Peristiwa recovery:** `CE-008` — B20-S02, Jatmika mengangkat/mengambil paket dari sumur `WELL-B20-01` menggunakan tali dan kait sederhana dari bibir sumur; tidak ada tokoh yang turun ke dalam sumur. Ini adalah `STAGING-REKONSTRUKSI FIC-R`, bukan klaim praktik atau lokasi historis terverifikasi. Waktu kalender dan jam absolut tetap OPEN.
+- **Kustodian setelah recovery:** Jatmika, sebagai discoverer dan physical custodian. Tidak ada perpindahan tangan setelah recovery yang ditetapkan dalam B20.
+- **Saksi:** Sekar menyaksikan proses recovery dari area bibir sumur; ia bukan kustodian dan tidak menyentuh, membuka, atau membaca isi paket pada B20-S02.
+- **Akses pemeriksaan:** `CA-009` — B20-S03, Jatmika sendiri membuka paket dan membaca hanya bagian yang benar-benar terbaca. Sekar tidak diberi akses membaca pada staging ini. Bagus tidak hadir dan tidak memiliki akses.
+- **Kondisi saat ditemukan:** wadah tertutup dengan kelompok fragmen kertas di dalamnya. Bahan, kondisi lembap/kering, kerusakan, segel, dimensi, dan jumlah fragmen tetap UNKNOWN sampai dicatat sebagai observasi sah dalam naskah/ledger.
+- **Setelah pemeriksaan:** paket tetap satu unit di bawah custody Jatmika; lokasi penyimpanan berikutnya dan serah-terima setelah B20 tetap OPEN sampai adegan berikutnya menetapkannya.
+- **Provenance:** hanya recovery di B20 yang diketahui. Waktu penempatan, siapa menempatkan, alasan, pemilik/kustodian terdahulu, dan akses sebelum B20 tetap UNKNOWN.
+
+### Register event/access tambahan
+
+| ID | Bab/adegan | Tindakan | Pelaku/peran | Objek/lokasi | Hasil dan batas |
+|---|---|---|---|---|---|
+| `CE-008` | B20-S02 | RECOVERED / DISCOVERED | Jatmika — discoverer dan physical custodian | EV-11/CU-015; WELL-B20-01 | Recovery dari bibir sumur dengan tali dan kait sederhana; FIC-R staging; waktu absolut UNKNOWN. |
+| `CA-009` | B20-S03 | OPENED / READ-EXAMINED | Jatmika — sole reader | EV-11/CU-015 | Hanya bagian yang benar-benar terbaca; tidak mengesahkan pembuat, usia, provenance, atau makna penuh. |
+
+**Batas penting:** tidak ada custody event untuk EV-09/CU-013 yang hilang dan tidak ada perubahan CU-014/EV-10. CU-015 tidak mengisi atau memperbaiki rantai custody EV-09. Tidak ada akses oleh pencuri B19 yang dapat disimpulkan dari penemuan EV-11.

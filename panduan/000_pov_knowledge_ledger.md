@@ -640,3 +640,13 @@ Detail akses, sumber, dan batas inferensi mengikuti matriks tokoh pada TEMPORAL-
 - **Jatmika/Sekar B23:** mengetahui bahwa rencana keberangkatan bocor karena pengamat menunggu di persimpangan; identitas Bagus sebagai sumber tetap UNKNOWN/T.
 - **Jatmika B46:** mengetahui Bagus mengakui kebocoran dan ancaman; pengakuan tidak membuktikan identitas pengancam atau keseluruhan jaringan.
 
+
+
+## P0-RESOLUTION-PATCH-004 — pengetahuan dan akses B20 / EV-11
+
+- **B20-S01:** Jatmika dan Sekar hanya mengetahui petunjuk yang telah ditanam dan keputusan untuk memeriksa `WELL-B20-01`. Keduanya tidak memperoleh petunjuk dari EV-10, pencuri B19, atau pemulihan EV-09.
+- **B20-S02:** Jatmika melihat dan mengambil satu paket tertutup (EV-11/CU-015) dari sumur. Sekar menyaksikan recovery dari bibir sumur, tetapi tidak menyentuh, membuka, atau membaca paket. Bagus tidak hadir dan tidak memperoleh pengetahuan baru.
+- **B20-S03:** Jatmika adalah satu-satunya tokoh yang membuka dan membaca fragmen. Pengetahuan Jatmika dibatasi pada tanda/teks yang benar-benar terbaca; jangan menambahkan kutipan, nama, angka, arah, atau instruksi sampai isi ditetapkan secara eksplisit. Sekar tidak mengetahui isi fragmen melalui penglihatan langsung pada B20.
+- **Yang tetap tidak diketahui semua POV:** pembuat wadah, penulis fragmen, waktu penempatan, tujuan penyimpanan, kustodian sebelum recovery, riwayat akses sumur, dan hubungan apa pun dengan EV-09/EV-10.
+- **Konsekuensi EV-09:** Jatmika menerapkan kehati-hatian tambahan, membatasi siapa yang dapat melihat/menyentuh EV-11, dan tidak membiarkan catatan pribadinya dianggap sebagai pengganti EV-09. Ini perubahan perilaku, bukan pengetahuan baru tentang pencuri.
+- **Batas:** akses fisik Jatmika ke EV-11 tidak membuatnya mengetahui asal, pembuat, autentisitas, atau fungsi fragmen secara penuh.

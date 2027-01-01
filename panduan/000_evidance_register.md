@@ -586,3 +586,18 @@ Patch ini tidak mengubah `MSG-001`, `MSG-002`, `MSG-003`, `MSG-014`, `EV-01`, `E
 
 EV-06, EV-09, dan EV-10 adalah unit fiktif terpisah. EV-09/EV-10 tidak boleh dilebur; EV-06 tidak boleh disamakan dengan peta atau fragmen lain. Luka Jatmika pada B11 adalah kondisi tubuh, bukan Evidence ID baru. Tidak ada benda yang ditinggalkan penyerang B11.
 
+
+
+## P0-RESOLUTION-PATCH-004 — identitas dan batas provenance EV-11
+
+**Status:** APPLIED — identitas operasional EV-11 ditetapkan secara bounded; autentikasi dan provenance pra-penemuan tetap pending/unknown.
+
+1. `EV-11` adalah satu unit bukti komposit yang ditemukan sebagai satu paket: wadah tertutup dengan satu kelompok fragmen kertas di dalamnya. Wadah dan isi tidak diberi EV terpisah karena pada saat recovery keduanya tidak dipisahkan dan belum ada dasar pemeriksaan untuk menetapkan fragmen sebagai unit mandiri.
+2. Lokator cerita `WELL-B20-01` adalah label produksi untuk sumur dalam adegan B20, bukan nama toponim historis, koordinat, atau klaim bahwa sumur tertentu telah diverifikasi dalam sumber sejarah.
+3. Status cerita: `PLANTED` dalam rancangan; `LOCATED/RECOVERED` pada B20-S02 setelah staging penemuan terjadi. Status autentikasi tetap `AUTHENTICATION-PENDING`; provenance sebelum recovery `UNKNOWN / SOURCE GAP — BOUNDED`.
+4. Observasi yang boleh ditulis: ada wadah tertutup dan kelompok fragmen kertas di dalamnya. Bahan, ukuran, warna, bentuk rinci, jumlah fragmen, bahasa, tulisan, keadaan basah/kering, usia, serta ketahanan air tidak ditetapkan. Frasa “tahan air” pada CL-17 adalah hipotesis fungsi wadah, bukan temuan material.
+5. Provenance yang diketahui hanya titik recovery fiktif pada B20. Pembuat wadah, pembuat/penulis fragmen, waktu dan alasan penempatan, pemilik sebelumnya, kustodian sebelumnya, serta pihak yang pernah mengakses sumur/objek tetap `UNKNOWN`.
+6. EV-11 tidak mempunyai hubungan yang terbukti dengan EV-09/CU-013 yang hilang, EV-10/CU-014, daftar S-02, atau pencuri/pembuat tiruan B19. Tidak ada identifikasi pelaku atau hubungan jaringan yang dapat ditarik dari lokasi penemuan.
+7. Proposisi yang didukung langsung: pada B20, Jatmika memperoleh satu paket fisik berisi fragmen kertas dari sumur yang ditunjuk oleh staging fiktif. Proposisi “fragmen berasal dari manuskrip tertentu”, “wadah sengaja disembunyikan oleh tokoh tertentu”, dan “wadah melindungi kertas dari air” belum terbukti.
+
+**ID decision:** EV-11 dipertahankan karena telah dirujuk CL-17; tidak ada EVV/EV anak yang dibuat. Pemisahan unit hanya boleh dilakukan melalui patch baru setelah pemeriksaan yang jelas.
