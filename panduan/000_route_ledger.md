@@ -903,3 +903,36 @@ Rute Ayah–Ki pada 12 Mei tidak dirinci sebagai perjalanan layar; lokasi pertem
 ## TEMPORAL-PATCH-001 — jangkar perjalanan dan batas estimasi
 
 RT-007 tetap satu-satunya rute dalam rangkaian akhir yang memiliki slot perjalanan terjadwal: 21 Mei 1833 (`FIC-R`), B53, berangkat 07.00 dari kawasan Banjarmangu dan tiba di PT-008 sekitar 09.30–10.00; lintasan 4–6 km dan durasi 2–3 jam adalah rekonstruksi fiktif. Pertemuan berlangsung dalam slot 10.00–11.00; B54 mulai 11.15. Tidak ada rute/ETA upstream yang boleh dibuat untuk kurir MSG-002 atau perantara MSG-001. Titik asal, titik serah, moda, lintasan, dan waktu keberangkatan mereka tetap bounded unknown. Waktu penerimaan 08.30/10.15 bukan dasar untuk menghitung waktu tempuh.
+
+## 19. ROUTE-PATCH-001 — uji kelayakan perjalanan dengan titik dan jangkar waktu tersedia
+
+**Status:** `APPLIED — RT-007 INTERNALLY CONSISTENT / GEOGRAPHICALLY UNVERIFIED / NOT CERTIFIED`.
+
+### 19.1 Hasil inventarisasi
+
+Hanya `RT-007` (B53) yang memiliki titik cerita dan jangkar waktu cukup untuk uji perjalanan internal. `RT-001` tetap koridor geografis umum OPEN, bukan lintasan spesifik. RT-002–RT-006 belum memiliki pasangan titik/waktu naratif yang cukup.
+
+- `RT-007`: tempat singgah sementara Jatmika di kawasan Banjarmangu → PT-008 di kawasan Banjarwatulembu; 21 Mei 1833 (`FIC-R`); berangkat 07.00; tiba 09.30–10.00. Parameter 4–6 km, 2–3 jam, dan berjalan kaki (`MD-01`) tetap asumsi fiktif `R`.
+- `MSG-002`: hanya waktu penerimaan Jatmika 2 Mei 1833, 08.30; tidak ada titik upstream, keberangkatan, moda, lintasan, jarak, atau durasi. `NO ROUTE CLAIM`; jangan buat RT-ID atau ETA.
+- `MSG-001`: rantai informasi lisan; 10.15 adalah waktu Nyai menyampaikan kabar kepada Jatmika. Tidak ada custody fisik dan tidak ada dasar rute geografis. `NO PHYSICAL ROUTE CLAIM`.
+- Pertemuan Ayah–Ki pada 12 Mei dan relay MSG-016 pada 20 Mei adalah peristiwa komunikasi; tidak ada rute fisik yang cukup untuk diuji.
+
+### 19.2 Uji RT-007
+
+1. 07.00→09.30 menghasilkan 2 jam 30 menit; 07.00→10.00 menghasilkan 3 jam. Keduanya berada dalam rentang 2–3 jam yang ditetapkan.
+2. Kedatangan 09.30–10.00 kompatibel dengan pertemuan 10.00–11.00. Jika tiba 09.30, jeda tunggu sampai 30 menit mungkin terjadi, tetapi tidak perlu diisi dengan aktivitas baru.
+3. B54 mulai 11.15, setelah slot pertemuan B53 berakhir pada 11.00. Selang 15 menit cukup untuk urutan waktu pada tingkat cerita, tetapi patch tidak mengasumsikan perpindahan lokasi; Scene Card harus menjaga B54 kompatibel dengan lokasi pertemuan atau kelak mencatat perpindahan tanpa mengarang rute.
+4. Rentang 4–6 km dan 2–3 jam tidak saling bertentangan secara aritmetis. Tanpa lintasan, relief, cuaca, dan kondisi jalur, kecepatan aktual tidak dapat disimpulkan.
+5. Tidak ada titik antara, koordinat, jalan, dusun, jembatan, atau penyeberangan yang ditambahkan. Tidak adanya penyeberangan dalam adegan bukan klaim bahwa wilayah tersebut tidak memiliki sungai.
+
+**Keputusan:** RT-007 `PASS — INTERNAL NARRATIVE CONSISTENCY ONLY`; tetap `PROVISIONAL — FIC-R / narrative-feasible only`. Tidak tervalidasi geografis atau historis.
+
+### 19.3 Guardrails
+
+- Jangan menyebut RT-007 sebagai rute sejarah terverifikasi.
+- Jangan mengaitkan MSG-002 dengan RT-004 atau koridor lain.
+- Jangan membuat RT-ID untuk rumor lisan MSG-001 atau relay lisan MSG-016.
+- Jangan menghitung waktu upstream dari waktu penerimaan Jatmika.
+- Jangan menaikkan Scene Card B53 atau audit jam-per-jam global menjadi CERTIFIED.
+
+Lihat `000_route_patch_001_uji_kelayakan_perjalanan.md` dan `000_regression_audit_route_patch_001.md` untuk hasil lengkap.

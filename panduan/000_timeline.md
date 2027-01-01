@@ -444,3 +444,9 @@ Jangkar kanonis fiktif (`FIC-R`) kini dikonsolidasikan dalam `000_temporal_patch
 **Pemisahan waktu:** pertemuan Ayah–Ki pada 12 Mei adalah waktu sumber MSG-016; relay Ki–Jatmika pada 20 Mei adalah waktu penerimaan/pengetahuan Jatmika. B47 pagi mendahului inferensi B48 sore. B53 perjalanan mendahului konfirmasi langsung; B54 adalah percakapan/penjelasan setelah pertemuan.
 
 Tanggal bab lain tidak diisi. Semua jangkar di atas FIC-R, bukan fakta sejarah. Calendar gap B01–B60 tetap OPEN di luar jangkar yang tercantum.
+
+## ROUTE-PATCH-001 — hasil uji perjalanan B53
+
+RT-007 adalah satu-satunya perjalanan yang saat ini memiliki titik cerita dan jangkar waktu cukup untuk uji internal: Jatmika berangkat dari tempat singgah fiktif di kawasan Banjarmangu pada 21 Mei 1833 pukul 07.00 dan tiba di PT-008 sekitar 09.30–10.00. Rentang 2–3 jam cocok dengan slot tersebut; 4–6 km tetap asumsi dramaturgis fiktif, bukan hasil ukur. Pertemuan B53 berlangsung 10.00–11.00 dan B54 mulai 11.15. Tidak ada perpindahan lokasi tambahan yang diasumsikan.
+
+MSG-002 hanya memiliki waktu penerimaan 2 Mei 08.30; MSG-001 hanya memiliki waktu relay Nyai kepada Jatmika 2 Mei 10.15. Keduanya tidak cukup untuk membangun rute upstream. Pertemuan Ayah–Ki 12 Mei dan relay MSG-016 pada 20 Mei merupakan peristiwa komunikasi tanpa rute fisik yang dapat diuji. Tidak ada route ID atau ETA baru dibuat. Semua batas tersebut tetap OPEN/BOUNDED UNKNOWN; RT-007 tetap PROVISIONAL dan fiktif.

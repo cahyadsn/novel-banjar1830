@@ -525,3 +525,16 @@ Bagian awal audit yang menyatakan belum ada tanggal/jam untuk seluruh rangkaian 
 **Hasil uji terbatas:** urutan B47 pagi→B48 sore konsisten; waktu sumber MSG-016 12 Mei terpisah dari relay 20 Mei; B53 perjalanan 07.00→tiba 09.30–10.00→pertemuan 10.00–11.00 mendahului B54 11.15; B01 penerimaan surat dan rumor berjarak 1 jam 45 menit. Tidak ditemukan konflik aritmetis di antara jangkar tersebut.
 
 **Batas:** audit jam-per-jam Bab 1–60 tetap NOT CERTIFIED. Kalender bab lain, upstream route MSG-001/002, kematian kedua B41, pengejaran B44, serta beberapa jalur pesan/custody belum memiliki data cukup. Jangan mengubah OPEN menjadi jam pasti.
+
+## ROUTE-PATCH-001 — uji terbatas RT-007 dan batas perjalanan lain
+
+**Hasil:** `PASS WITH OPEN LIMITATIONS — NOT CERTIFIED`.
+
+- RT-007: 21 Mei 1833 (`FIC-R`), berangkat 07.00, tiba 09.30–10.00. Durasi tersirat 2,5–3 jam sesuai rentang 2–3 jam. Jarak 4–6 km dan moda berjalan kaki adalah asumsi fiktif `R`, bukan data geografis.
+- Pertemuan B53 10.00–11.00 mendahului B54 11.15. Selang 15 menit dicatat sebagai urutan waktu saja; tidak diasumsikan adanya perpindahan lokasi. Jika Scene Card kelak menempatkan B54 di lokasi berbeda, perpindahan harus diuji ulang.
+- Tidak ada titik antara, penyeberangan, jembatan, nama jalan, koordinat PT-008, atau kondisi cuaca yang ditambahkan.
+- MSG-002/kurir: waktu penerimaan 08.30 bukan dasar untuk menghitung waktu berangkat atau ETA upstream. Tetap `NO ROUTE CLAIM`.
+- MSG-001/perantara: rantai informasi lisan, bukan rute kurir; tidak diberi RT-ID.
+- Pertemuan Ayah–Ki dan relay MSG-016 tidak diberi lintasan fisik tanpa titik/waktu perjalanan yang sah.
+
+Hasil RT-007 hanya menunjukkan konsistensi internal naratif. RT-007 belum tervalidasi secara geografis atau historis; perjalanan bab lain tetap OPEN/HOLD sesuai gap masing-masing. Lihat `000_route_patch_001_uji_kelayakan_perjalanan.md` dan `000_regression_audit_route_patch_001.md`.

@@ -722,3 +722,17 @@ Patch ini menjadi keputusan terbaru untuk jalur informasi Bab 48–53 dan metada
 Dokumen pemilik yang dipropagasikan: Timeline, Message, POV Knowledge, Route, Master Plot, Scene Card Matrix, Evidence Register, Custody Ledger, Mystery Ledger, dan Audit Jam-per-Jam. Dokumen patch: `000_temporal_patch_001_finalisasi_metadata_waktu.md`; regression audit: `000_regression_audit_temporal_patch_001.md`.
 
 Jangkar FIC-R yang disinkronkan meliputi B01, B04, B42, B47–B54, serta pertemuan Ayah–Ki 12 Mei sebagai sumber MSG-016. Semua tanggal/jam bersifat fiksi naratif. Kalender B01–B60 belum lengkap; metadata upstream MSG-001/002 dan gap P0 lain tetap terbuka. B01/B04/B42/B47/B48/B49/B50/B51/B52/B53/B54 tetap PROVISIONAL. Tidak ada sertifikasi Scene Card, rute historis, atau audit jam-per-jam global.
+
+## ROUTE-PATCH-001 — kontrol perubahan dan status
+
+**Status:** `APPLIED — RT-007 INTERNALLY CONSISTENT / GEOGRAPHICALLY UNVERIFIED / NOT CERTIFIED`.
+
+Dokumen patch: `000_route_patch_001_uji_kelayakan_perjalanan.md`; regression audit: `000_regression_audit_route_patch_001.md`.
+
+Hasil terbatas: hanya RT-007/B53 memiliki titik cerita dan jangkar waktu cukup untuk diuji. Keberangkatan 07.00 dan kedatangan 09.30–10.00 konsisten dengan rentang 2–3 jam; jarak 4–6 km dan moda berjalan kaki tetap asumsi fiktif. Pertemuan 10.00–11.00 mendahului B54 11.15. Tidak ada titik antara, koordinat, penyeberangan, atau rute upstream baru dibuat.
+
+MSG-002 tetap `NO ROUTE CLAIM`; MSG-001 tetap rantai informasi lisan tanpa rute kurir; pertemuan Ayah–Ki dan relay MSG-016 tidak diberi rute fisik. RT-001 tetap koridor umum OPEN. RT-007 tetap PROVISIONAL dan tidak tervalidasi geografis/historis. Scene Card B53 dan audit jam-per-jam Bab 1–60 tetap NOT CERTIFIED.
+
+| Patch | Dampak | Status |
+|---|---|---|
+| `ROUTE-PATCH-001` | Menguji konsistensi waktu RT-007 dan menjaga semua rute upstream/koridor yang belum didukung tetap OPEN/UNKNOWN. | APPLIED — PASS WITH OPEN LIMITATIONS; certification WITHHELD |
