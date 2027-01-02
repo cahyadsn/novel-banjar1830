@@ -1003,3 +1003,16 @@ Rujukan: `000_b22_witness_proposition_resolution_002.md`. Addendum ini menyupers
 - INF-05 ≠ MSG-009; Mbah bukan saksi B40. EV-09 tetap missing; EV-10 bukan versi autentik ketiga. Tidak ada EV/MSG/CU baru.
 - B22-TESTIMONY-PAYOFF-DESIGN-001: `000_b22_testimony_payoff_design_001.md`; regression: `000_regression_audit_b22_testimony_payoff_design_001.md`.
 
+
+
+## EV15-REFERENCE-RECONCILIATION-001 — kontrol perubahan dan sinkronisasi
+
+**Status:** `APPLIED — EV-15 LEGACY REFERENCE DISPOSED / NO NEW ID / CL-23 EVIDENCE GATE OPEN`.
+
+- `EV-15` pada CL-23 diidentifikasi sebagai rujukan legacy tanpa entri aktif di Evidence Register. Status: `UNREGISTERED / DO NOT USE`; bukan Evidence ID yang dapat dipakai untuk mendukung identitas.
+- Mystery Ledger CL-23 diperbarui: dependensi manuskrip dinyatakan sebagai `S-02/CU-006` dan `S-03/CU-007` dengan `EV-ID PENDING`; CL-15 tetap clue penanaman alias; CL-05 hanya konteks tematik, bukan pembanding identitas independen.
+- Evidence Register diberi catatan disposisi EV-15 tanpa membuat baris Evidence ID baru. Aturan alokasi EV untuk S-01/S-02/S-03 setelah unit fisik dan akses ditetapkan tetap berlaku.
+- Scene Card B27 tetap terbatas pada inventarisasi/perbandingan bentuk yang benar-benar terlihat dan menahan identifikasi. Tanpa grafem/varian dan sumber akses yang ditetapkan, B27 tidak boleh memberi kesimpulan identitas.
+- EV-13 dan EV-14 juga belum ditemukan sebagai entri aktif dan ditahan untuk rekonsiliasi terpisah; EV-12 telah memiliki status NOT REGISTERED / DO NOT USE. Patch ini tidak mengubah status ketiganya.
+- Tidak ada EV/EVV/MSG/CU baru, nama, alias, fakta sejarah, isi S-03, atau keputusan independensi CL-28 yang dibuat.
+- Dokumen keputusan: `000_ev15_reference_reconciliation_001.md`; regression audit disertakan dalam dokumen yang sama.

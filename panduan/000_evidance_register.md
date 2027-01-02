@@ -621,3 +621,18 @@ EV-06, EV-09, dan EV-10 adalah unit fiktif terpisah. EV-09/EV-10 tidak boleh dil
 - CL-12's previous cross-reference to EV-06 is invalid: EV-06 is the separate small note found before B11, not the split map.
 - The physical unit behind CL-12 still has no validated Evidence ID in this register. It remains `UNASSIGNED / OWNER RESOLUTION REQUIRED`.
 - CL-10 and CL-12 are relevant thematic clues but do not establish the specific pre-B20 lead to `WELL-B20-01`.
+
+
+## EV15-REFERENCE-RECONCILIATION-001 — referensi legacy CL-23
+
+**Status:** `APPLIED — EV-15 NOT REGISTERED / DO NOT USE; NO NEW EVIDENCE ID ASSIGNED`.
+
+1. `EV-15` is not an active Evidence ID. No corresponding entry, unit description, classification, proposition mapping, authentication status, or provenance record exists in this Evidence Register.
+2. The sole active clue-ledger use located is the legacy cross-reference in `CL-23` (Bab 27, variation in Javanese-script name writing). That reference is retained in the audit trail only and must not be used as an evidence citation.
+3. The relevant manuscript units remain `S-02/CU-006` and `S-03/CU-007`. Their physical Evidence IDs remain `PENDING`; the existing rule against assigning an EV ID before unit identity/scene access is established remains in force. `EV-15` is not assigned to either unit.
+4. `CL-05` is contextual/thematic only for this purpose; it is not an independent identity comparator. `CL-15` records the alias-list clue, but `EV-09` is missing after B19 and does not supply an inspectable alias string in the current scene evidence.
+5. `CL-23` remains planted as a clue function, but its comparator and proof status are `OPEN`. A B27 inference may not identify two spellings as one person, or different people, until the actual graphic forms, copying sequence, source unit, and alternative explanations are specified.
+6. Search also found no active Evidence Register entries for the adjacent legacy references `EV-13` and `EV-14` used by other Mystery Ledger clues. This patch does not resolve those references; they remain separate unresolved cross-references. `EV-12` is already separately marked `NOT REGISTERED / DO NOT USE` for CL-18.
+7. No new EV, EVV, MSG, CU, physical artifact, alias, or personal name is created by this decision.
+
+**Canonical crosswalk for CL-23:** `S-02/CU-006 (EV-ID PENDING)` + `S-03/CU-007 (EV-ID PENDING)`; `CL-15` is a clue dependency, not a substitute for the missing alias text; `CL-05` is thematic context only. `EV-15` = `UNREGISTERED LEGACY REFERENCE / DO NOT USE`.
