@@ -34,7 +34,7 @@ Pada 1833, **Raden Jatmika** kembali ke kawasan Banjarmangu setelah menerima kab
 Repositori terdiri dari dua direktori utama:
 
 - **`panduan/`** — Dokumen induk, riset sejarah, register/ledger kanonis, matriks karakter, matriks kartu adegan, dan dokumen audit utama (17 file).
-- **`docs/`** — Patch kanonis, resolusi temuan kritis (P0), uji kelayakan rute/waktu, ekspansi Scene Card, dan laporan *regression/certification audit* (28 file).
+- **`docs/`** — Patch kanonis, resolusi temuan kritis (P0), uji kelayakan rute/waktu, ekspansi Scene Card, dan laporan *regression/certification audit* (30 file).
 
 ### 1. Dokumen Induk & Kendali (`panduan/`)
 
@@ -78,6 +78,7 @@ Repositori terdiri dari dua direktori utama:
 - [000_p0_resolution_patch_002.md](docs/000_p0_resolution_patch_002.md)
 - [000_p0_resolution_patch_003.md](docs/000_p0_resolution_patch_003.md)
 - [000_b20_p0_resolution_001.md](docs/000_b20_p0_resolution_001.md)
+- [000_b20_lead_resolution_002_content_resolution_001.md](docs/000_b20_lead_resolution_002_content_resolution_001.md)
 
 **Laporan Regression Audit:**
 - [000_regression_audit_final_enam_bab_fic_patch_001.md](docs/000_regression_audit_final_enam_bab_fic_patch_001.md)
@@ -90,6 +91,7 @@ Repositori terdiri dari dua direktori utama:
 - [000_regression_audit_scene_card_expansion_001.md](docs/000_regression_audit_scene_card_expansion_001.md)
 - [000_regression_audit_scene_card_integration_002.md](docs/000_regression_audit_scene_card_integration_002.md)
 - [000_regression_audit_p0_resolution_patch_003.md](docs/000_regression_audit_p0_resolution_patch_003.md)
+- [000_regression_audit_b20_lead_content_resolution_001.md](docs/000_regression_audit_b20_lead_content_resolution_001.md)
 - [000_scene_certification_audit_001.md](docs/000_scene_certification_audit_001.md)
 - [000_scene_certification_audit_002.md](docs/000_scene_certification_audit_002.md)
 - [000_scene_certification_audit_003.md](docs/000_scene_certification_audit_003.md)
@@ -185,6 +187,23 @@ flowchart TD
 ## Change Log
 
 Riwayat perubahan di bawah ini disusun berdasarkan catatan commit Git repositori (urut dari terbaru ke terawal).
+
+### 2027-01-02 — `6d87088` — B20-LEAD-RESOLUTION-002
+**Perubahan:** `+232 / -1` baris pada 9 file.
+- **Ditambahkan (`docs/`):**
+  - `docs/000_b20_lead_resolution_002_content_resolution_001.md` (`+105` baris) — Resolusi isi petunjuk/lead untuk Bab 20 (B20).
+  - `docs/000_regression_audit_b20_lead_content_resolution_001.md` (`+38` baris) — Laporan *regression audit* untuk `B20-LEAD-RESOLUTION-002`.
+- **Diperbarui (`panduan/`):**
+  - `panduan/000_evidance_register.md` (`+20` baris)
+  - `panduan/000_scene_card_matrix.md` (`+20` baris)
+  - `panduan/000_project_document_control.md` (`+14` baris)
+  - `panduan/000_mystery_ledger.md` (`+11` baris)
+  - `panduan/000_pov_knowledge_ledger.md` (`+9` baris)
+  - `panduan/000_route_ledger.md` (`+9` baris)
+  - `panduan/000_master_plot.md` (`+7` baris)
+
+### 2027-01-02 — `918afa5` — Update README.md
+- Memperbarui dokumentasi repositori dan Change Log hingga `B20-P0-RESOLUTION-001`.
 
 ### 2027-01-02 — `8cc0882` — B20-P0-RESOLUTION-001
 **Perubahan:** `+384 / -8` baris pada 9 file.
