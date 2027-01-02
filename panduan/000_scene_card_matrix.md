@@ -280,58 +280,52 @@ Salin template ini untuk setiap adegan yang akan ditulis. Jangan mengisi tanggal
 
 #### B20 — Rahasia dalam Sumur
 
-**Fungsi dramatik:** Penemuan bukti tersembunyi; kehilangan EV-09 dari B19 menjadi tekanan aktif bagi cara Jatmika menjaga dan menilai informasi, tetapi tidak menjadi petunjuk langsung menuju sumur.
+**Fungsi dramatik:** Penemuan material yang mengubah arah penyelidikan. Kehilangan EV-09 dari B19 menjadi konsekuensi aktif: Jatmika memperketat akses, tidak menyamakan EV-10 dengan dokumen yang hilang, dan tidak menganggap EV-11 sebagai pengganti EV-09.
 
-**POV:** Jatmika. Pengetahuan dibatasi pada petunjuk yang telah ditanam, apa yang dilihat/ditemukan, dan bagian potongan yang benar-benar terbaca.
+**POV:** Jatmika. Pengetahuan dibatasi pada seed visual CL-14 yang ia lihat di B16, proses recovery, dan satu gugus kata yang benar-benar terbaca.
 
-**Status:** `HELD — P0`; tiga kartu individual telah diekspansi melalui `SCENE-CARD-EXPANSION-003`, tetapi sertifikasi final ditahan oleh gap Evidence, Custody, lokasi, dan Route Ledger.
+**Status:** `CERTIFIED FOR DRAFTING — BOUNDED FIC-R STAGING`; bukan sertifikasi provenance historis atau rute regional.
 
 #### B20-S01 — Menelusuri Petunjuk ke Sumur
-- **Urutan/fungsi:** setelah B19-S03. EV-09 tetap hilang; EV-10 bukan pengganti dan bukan sumber petunjuk sumur. Kelompok hanya boleh mengikuti petunjuk yang sudah ditanam sebelum B20.
-- **Waktu:** setelah B19; tanggal/jam absolut OPEN.
-- **Lokasi:** titik awal dan sumur spesifik OPEN; lokasi, akses, dan hubungan geografis belum terkunci.
-- **POV/tujuan:** Jatmika menguji petunjuk yang sudah ada dan menentukan apakah pemeriksaan sumur dibenarkan.
-- **Hambatan:** sumber petunjuk langsung dan dasar pemilihan sumur tertentu belum dicatat. Catatan pribadi B17 hanya pembanding terbatas, bukan pengganti EV-09.
-- **Aksi/blocking:** Jatmika dan Sekar menilai petunjuk yang telah ditanam. Pemeriksaan fisik hanya dilakukan setelah hubungan petunjuk-lokasi dapat ditunjukkan dari sumber kanonis. Jangan membuat arahan baru dari EV-10 atau dari pencuri B19.
-- **Pengetahuan:** Jatmika tahu EV-09 hilang dan EV-10 berbeda; tidak tahu pencuri/pembuat. Sekar mengetahui hasil pembandingan sejauh ia hadir. Bagus tidak otomatis mengetahui isi/hasil pembandingan.
-- **Bukti/custody:** tidak ada unit baru/EV/CU yang ditetapkan. EV-09/CU-013 tetap MISSING; EV-10/CU-014 tetap unit terpisah pada Jatmika selama custody tidak diubah.
-- **Exit:** tiba pada tahap pemeriksaan lokasi hanya jika dasar lokasi telah disahkan; jika belum, berhenti pada keputusan/pertanyaan.
-- **Status:** `HELD — P0 SOURCE/LOCATION GAP`.
+
+- **Urutan/fungsi:** setelah B19-S03. EV-09 tetap `MISSING`; EV-10 bukan pengganti dan bukan sumber petunjuk sumur.
+- **Sumber lead:** ingatan Jatmika atas torehan pendek sekunder di bawah tanda utama CL-14 pada pohon tua B16. Torehan menghadap jalur menurun menuju sumber air lama di kaki lereng. Ini seed editorial `FIC-R`, bukan tradisi lokal atau bukti historis.
+- **Waktu:** setelah B19; tanggal dan jam absolut tetap OPEN.
+- **Lokasi:** sumur diberi lokator produksi `WELL-B20-01`. Lokator tidak menyatakan nama tempat, koordinat, atau toponim historis. Titik awal dan rute regional tidak ditetapkan.
+- **POV/tujuan:** Jatmika menguji petunjuk visual yang ia ingat; Sekar mendampinginya dan membantu mengamati jalur. Keduanya belum mengetahui siapa pembuat tanda atau siapa yang pernah mengakses sumur.
+- **Hambatan:** jalur hanya memberi dasar untuk menguji sumber air lama; tidak membuktikan adanya benda tersimpan atau provenance wadah.
+- **Aksi/blocking:** Jatmika dan Sekar mengikuti jalur menurun yang ditandai secara visual dalam staging. Mereka mencapai bibir sumur `WELL-B20-01`. Jangan menambahkan titik geografis, nama desa, jarak, atau ETA.
+- **Pengetahuan:** Jatmika mengetahui bahwa torehan B16 dapat mengarah ke sumber air lama; ia belum mengetahui adanya EV-11. Sekar mengetahui jalur dan pemeriksaan melalui kehadiran langsung. Bagus tidak hadir.
+- **Bukti/custody:** belum ada recovery pada scene ini. EV-09/CU-013 tetap `MISSING`; EV-10/CU-014 tetap terpisah.
+- **Exit:** Jatmika memutuskan memeriksa sumur dari bibirnya; metode recovery ditampilkan pada B20-S02.
+- **Status:** `PASS — LEAD SOURCE BOUNDED FIC-R`.
 
 #### B20-S02 — Penemuan Wadah
-- **Urutan/fungsi:** hanya setelah B20-S01 menetapkan sumur dan metode pemeriksaan yang masuk akal.
-- **Waktu:** waktu penemuan dan waktu penempatan wadah OPEN/UNKNOWN; jangan menyimpulkan umur dari kondisi benda.
-- **Lokasi/staging:** sumur, posisi wadah, kedalaman, cara mencapai/mengangkat, dan keadaan akses OPEN. Detail mikro kelak harus diberi label STAGING-REKONSTRUKSI.
-- **POV/tujuan:** Jatmika menemukan dan mengamankan material tanpa menyatakan asal atau makna yang belum diketahui.
-- **Hambatan:** metode penemuan, kondisi wadah/penutup/isi, dan kelayakan akses belum dicatat.
-- **Aksi/blocking:** observasi awal hanya setelah lokasi dan metode disahkan. Jangan menetapkan bahan sebagai “tahan air” tanpa dasar material; jangan menambah alat, saksi, atau teknik khusus.
-- **Pengetahuan:** penemu mengetahui hanya apa yang tampak/terasa; pembuat, waktu penempatan, tujuan, dan hubungan dengan EV-09 tetap UNKNOWN.
-- **Bukti/custody:** EV-11 disebut CL-17 tetapi belum tervalidasi sebagai entri operasional Evidence Register dalam audit ini. CU untuk wadah/potongan belum terdaftar. Jangan membuat ID atau menyatakan custody lengkap.
-- **Exit:** objek ditemukan tanpa klaim autentikasi atau kaitan dengan pencurian B19.
-- **Status:** `HELD — P0 EVIDENCE/CUSTODY/PROVENANCE GAP`.
+
+- **Urutan/fungsi:** setelah B20-S01 menetapkan sumur sebagai lokasi pemeriksaan.
+- **Waktu:** waktu recovery dan waktu penempatan wadah tetap UNKNOWN; tanggal/jam absolut OPEN.
+- **Lokasi/staging:** `WELL-B20-01`, label produksi fiktif. Jatmika tetap di bibir sumur; ia mengangkat satu paket tertutup menggunakan tali dan kait sederhana. Tidak ada tokoh yang turun ke sumur. Ini `STAGING-REKONSTRUKSI FIC-R`.
+- **POV/tujuan:** Jatmika menemukan dan mengamankan satu paket komposit EV-11/CU-015 tanpa menyimpulkan asal, usia, atau maknanya.
+- **Hambatan:** kondisi sumur, kedalaman, material wadah, segel, kelembapan, kerusakan, dimensi, dan jumlah fragmen tidak ditetapkan.
+- **Aksi/blocking:** Jatmika menangani dan mengambil paket; Sekar menyaksikan dari area bibir sumur. Sekar tidak menyentuh paket. Tidak ada alat atau teknik tambahan.
+- **Pengetahuan:** Jatmika dan Sekar mengetahui hanya bahwa satu wadah tertutup berisi kelompok fragmen ditemukan. Pembuat, penempat, waktu, tujuan penyimpanan, dan akses pra-B20 tetap UNKNOWN.
+- **Bukti/custody:** `CE-008` — Jatmika recovery/discoverer dan physical custodian. `CU-015` mengelola satu paket komposit. EV-11 tidak dipisah menjadi unit anak. Sekar saksi, bukan kustodian.
+- **Exit:** paket tetap di bawah custody Jatmika dan dibawa ke pemeriksaan B20-S03; lokasi penyimpanan berikutnya belum ditetapkan.
+- **Status:** `PASS — EV-11/CU-015 AND CE-008 CONSISTENT`.
 
 #### B20-S03 — Pembacaan Awal Potongan Kertas
-- **Urutan/fungsi:** setelah unit kertas ditemukan dan akses fisik/pembaca ditetapkan.
-- **Waktu/lokasi:** setelah B20-S02; durasi dan tempat pemeriksaan OPEN.
-- **POV/tujuan:** Jatmika memisahkan apa yang benar-benar terbaca dari dugaan tentang fungsi fragmen.
-- **Hambatan:** jumlah potongan, urutan, kondisi, bahasa, tulisan, dan bagian hilang belum ditetapkan Evidence Register.
-- **Aksi/blocking:** hanya tanda/teks yang kelak tercatat sebagai terbaca boleh dibacakan. Sekar hanya membaca bila akses eksplisit diberikan. Jangan menambahkan kutipan, nama, angka, arah, atau instruksi.
-- **Pengetahuan:** penemu mengetahui isi yang terbaca saja. Fungsi sebagai fragmen catatan adalah hipotesis CL-17; hubungan dengan EV-09, S-02, atau Serat Watu Lembu belum terbukti.
-- **Bukti/custody:** EV-11 berstatus PENDING VALIDATION; CU/CA tidak ditambahkan. EV-09/CU-013 dan EV-10/CU-014 tidak berubah.
-- **Exit/transisi B20→B21:** kebutuhan menelusuri jejak menuju pegunungan harus berasal dari isi yang kelak disahkan; tidak membuat rute dari teks yang belum ditetapkan.
-- **Status:** `HELD — P0 CONTENT/ACCESS/ROUTE DEPENDENCY`.
 
-**Regression boundary B19→B20:** EV-09 tetap MISSING; EV-10 tetap terpisah; pencuri/pembuat anonim; tidak ada hubungan antara pencurian dan sumur yang dinyatakan; tidak ada ID, custody event, tanggal/jam, rute, atau detail material baru.
+- **Urutan/fungsi:** setelah recovery dan sebelum handoff naratif B21.
+- **Waktu/lokasi:** setelah B20-S02; waktu dan tempat pemeriksaan rinci OPEN.
+- **POV/tujuan:** Jatmika memisahkan pembacaan langsung dari hipotesis mengenai fungsi fragmen.
+- **Hambatan:** bagian teks lain tidak lengkap/tidak terbaca; bahasa/aksara asli, ejaan diplomatik, bahan, jumlah, urutan fragmen, usia, dan penulis tidak ditetapkan.
+- **Aksi/blocking:** Jatmika sendiri membuka paket dan membaca hanya gugus kata `“… watu cacah ing punggung tanah …”` (transkripsi kerja ternormalisasi, `FIC-R`). Tidak ada pembacaan langsung oleh Sekar. Tidak ada kutipan tambahan.
+- **Pengetahuan:** Jatmika boleh mengajukan hipotesis bahwa fragmen berkaitan dengan catatan batas/tanah dan penanda batu di bentang tinggi. Ia tidak mengetahui nama tempat, arah, jarak, pemilik, penulis, tanggal, atau hubungan dengan S-01/Serat Watu Lembu. Tidak ditetapkan bahwa ia membacakan isi kepada Sekar.
+- **Bukti/custody:** `CA-009` — Jatmika sole reader. Paket tetap satu unit EV-11/CU-015 di bawah custody Jatmika setelah pemeriksaan. Lokasi penyimpanan berikutnya tetap OPEN.
+- **Exit/transisi B20→B21:** gugus kata memunculkan pertanyaan untuk mencari pembanding penanda batu pada bentang tinggi. Ini handoff investigatif/tematik saja, bukan nama tujuan atau rute.
+- **Status:** `PASS — BOUNDED CONTENT / ACCESS / CUSTODY`.
 
-#### B21 — Jejak Menuju Pegunungan
-
-- **Fungsi dramatik:** Petualangan dan tekanan relasi.
-- **POV kerja:** Jatmika (PROVISIONAL; konfirmasi dengan kebutuhan informasi dan POV knowledge ledger).
-- **Rangkaian adegan inti:** Perjalanan menguji hubungan Jatmika dan Sekar sekaligus menuntut pembacaan medan.
-- **Kontinuitas kritis:** Uji rute, cuaca, bekal, waktu tempuh, kondisi fisik, serta alasan kedua tokoh mengambil jalur itu.
-- **Dependensi:** bab sebelumnya dan register yang relevan; pastikan sebab-akibat tidak melompati kejadian.
-- **Exit beat:** tetapkan perubahan/pertanyaan/ancaman yang secara kausal mendorong bab berikutnya; jangan memakai cliffhanger dekoratif.
-- **Status:** `PROVISIONAL`.
+**Regression boundary B19→B20:** EV-09/CU-013 tetap `MISSING`; EV-10/CU-014 tetap terpisah; pencuri dan pembuat tiruan tetap `UNKNOWN`; tidak ada hubungan kausal pencurian dengan sumur; tidak ada provenance pra-penemuan, tanggal/jam, toponim, koordinat, jarak, moda, atau ETA baru.
 
 #### B22 — Kesaksian Mbah Kertawana
 
@@ -2273,3 +2267,13 @@ Semua detail tata ruang mikro yang tidak tercatat dalam ledger diberi label **`S
 - Handoff isi EV-11 hanya memotivasi pencarian pembanding penanda batu di bentang tinggi.
 - Tidak ada rute fisik yang disahkan. B21 hanya boleh menampilkan keputusan/persiapan pencarian sampai titik awal/akhir dan jangkar waktu tersedia.
 - Jangan menetapkan Mbah Kertawana sebagai tujuan perjalanan.
+
+
+## SCENE-CERTIFICATION-AUDIT-005 — keputusan B20
+
+- B20-S01: `PASS — LEAD SOURCE BOUNDED FIC-R`.
+- B20-S02: `PASS — EV-11/CU-015, CE-008, staging, witness access`.
+- B20-S03: `PASS — CA-009, sole reader Jatmika, bounded text, custody`.
+- B20 overall: `CERTIFIED FOR DRAFTING — BOUNDED FIC-R STAGING`.
+- Certification does not authenticate EV-11 provenance/material, identify prior custodians, or certify regional route/location.
+- B21 remains outside this certification and requires independent location and route decisions.

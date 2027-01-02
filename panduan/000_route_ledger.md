@@ -1007,3 +1007,13 @@ Tidak dibuat RT-ID karena belum ada pasangan titik dan jangkar waktu yang dapat 
 `B21-ROUTE-RESOLUTION-001 = ROUTE NOT CERTIFIED / SOURCE GAP`.
 
 Ini bukan kegagalan kontinuitas naratif B21; ini adalah penahanan parameter perjalanan agar jarak, moda, waktu, dan geografi tidak direka.
+
+
+## B21-LOCATION-RESOLUTION-001 — lokasi pembanding
+
+- Banjarmangu dipertahankan hanya sebagai **kawasan referensi investigasi** karena sudah tercatat sebagai jangkar kawasan dalam Route Ledger dan ruang kerja fiktif Ki berada di kawasan tersebut.
+- Tidak ada dasar untuk menyatakan penanda batu EV-11 berada di Banjarmangu atau bahwa B21 menuju ruang kerja Ki.
+- Lokasi pembanding fisik tetap `UNRESOLVED / P0`.
+- Tempat Mbah Kertawana tidak boleh menjadi tujuan B21: lokasi tinggal/pertemuan dan aksesnya belum ditetapkan dalam Character Matrix.
+- PT-008 tetap lokasi pondok singgah fiktif B53, bukan tujuan B21.
+- Tidak dibuat RT-ID, jarak, moda, durasi, ETA, atau koordinat. B21 route calculation tetap blocked.

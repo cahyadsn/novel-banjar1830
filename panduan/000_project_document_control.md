@@ -877,3 +877,24 @@ Dokumen pemilik yang dipropagasi: `000_evidance_register.md`, `000_custody_ledge
 - B21-ROUTE-RESOLUTION-001 selesai fail-closed: tidak ada RT-ID atau parameter perjalanan karena titik awal/akhir, moda, jarak, durasi, medan, dan jangkar waktu belum tersedia.
 - B20 boleh maju ke audit sertifikasi staging/POV/custody dengan label FIC-R seed; audit tidak boleh mengesahkan provenance pra-penemuan EV-11.
 - B21 belum route-certified dan tidak boleh menyebut Mbah Kertawana sebagai tujuan perjalanan tanpa dasar terpisah.
+
+
+## SCENE-CERTIFICATION-AUDIT-005 — B20
+
+**Status:** `CERTIFIED FOR DRAFTING — BOUNDED FIC-R STAGING`.
+
+- B20-S01 lulus: sumber lead CL-14 yang ditanam pada B16, jalur menurun dan lokator staging `WELL-B20-01`.
+- B20-S02 lulus: EV-11/CU-015, CE-008; Jatmika recovery, Sekar saksi, metode tali+kait dari bibir sumur.
+- B20-S03 lulus: CA-009; Jatmika sole reader; satu gugus kata FIC-R; custody tetap pada Jatmika.
+- EV-09/CU-013 tetap MISSING; EV-10/CU-014 tetap terpisah.
+- Sertifikasi tidak mengautentikasi provenance pra-penemuan, material, usia, pembuat, atau lokasi geografis sumur.
+
+## B21-LOCATION-RESOLUTION-001
+
+**Status:** `PARTIALLY RESOLVED — REGIONAL REFERENCE ONLY; PHYSICAL COMPARATOR OPEN / P0`.
+
+- Banjarmangu adalah kawasan referensi investigasi saja, berdasarkan jangkar kawasan yang sudah ada dalam Route Ledger; bukan lokasi penanda batu yang sudah dibuktikan.
+- Lokasi pembanding fisik belum dapat ditetapkan dari dokumen cerita.
+- Mbah Kertawana tidak ditetapkan sebagai tujuan B21 karena lokasi tinggal/pertemuan belum tercatat.
+- PT-008 tetap lokasi B53, bukan B21.
+- Route calculation B21 tetap ditahan sampai titik awal, lokasi pembanding fisik, akses, dan jangkar waktu tersedia.
