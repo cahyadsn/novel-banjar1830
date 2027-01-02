@@ -850,3 +850,17 @@ Dokumen pemilik yang dipropagasi: `000_evidance_register.md`, `000_custody_ledge
 - EV-09/CU-013 tetap MISSING; EV-10/CU-014 tetap terpisah; pencuri dan pembuat tiruan tetap UNKNOWN.
 
 **Gate:** B20 belum layak sertifikasi penuh. G20-02 dan custody pascarecovery G20-03 ditutup secara bounded; G20-04 ditutup sebagai pembatasan provenance/material, bukan autentikasi; G20-01 tetap P0 untuk sumber lead dan route/location; G20-05 terbatas pada akses/pembaca, sementara isi terbaca tetap belum ditetapkan; G20-06 tetap P0 karena isi fragmen yang mendorong B21 belum diputuskan. Lakukan SCENE-CERTIFICATION-AUDIT-005 setelah isi fragmen dan sumber lead disahkan.
+
+
+## B20-LEAD-RESOLUTION-002 / B20-CONTENT-RESOLUTION-001
+
+**Status:** `PARTIALLY APPLIED — CONTENT BOUNDED; LEAD SOURCE NOT CLOSED / P0`.
+
+- CL-12 crosswalk EV-06 dinyatakan invalid karena EV-06 adalah catatan kecil B10/B11, bukan peta. Evidence ID unit peta CL-12 tetap belum ditetapkan.
+- Tidak ditemukan sumber lead pra-B20 yang secara spesifik mengarahkan ke WELL-B20-01. G20-01 tetap OPEN/P0.
+- Isi EV-11 dibatasi pada satu gugus kata fiktif ternormalisasi `“… watu cacah ing punggung tanah …”`; hipotesis catatan batas/tanah dan penanda batu di bentang tinggi, bukan autentikasi S-01 atau identifikasi tempat.
+- B21 menerima handoff tematik saja; Route Ledger belum menyatakan titik, rute, moda, jarak, durasi, atau ETA.
+- B20 belum layak untuk SCENE-CERTIFICATION-AUDIT-005 sampai sumber lead ke sumur ditetapkan secara sah dan route dependencies B21 diputuskan.
+- Dokumen patch: `000_b20_lead_resolution_002_content_resolution_001.md`.
+
+- Regression audit: `000_regression_audit_b20_lead_content_resolution_001.md` — `PASS WITH P0 OPEN`; B20 not certified.

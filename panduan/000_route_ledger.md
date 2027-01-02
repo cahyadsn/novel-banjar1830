@@ -955,3 +955,12 @@ MSG-005 membocorkan arah dan tujuan umum, bukan rute terukur: kelompok akan meni
 - **Akses sebelum B20:** tidak diketahui. Sumur tidak dinyatakan terkunci, dijaga, atau eksklusif; siapa pun yang pernah dapat menjangkaunya dan kapan tetap UNKNOWN. Jangan membuat alibi atau menuduh tokoh dari kemungkinan akses semata.
 - **Lead menuju sumur:** sumber petunjuk pra-B20 yang mengarahkan ke sumur belum memiliki rujukan adegan/ID yang cukup spesifik di Route Ledger. Patch ini tidak menciptakan sumber lead baru dan tidak menggunakan EV-10 atau pencurian EV-09 sebagai asal petunjuk. G20-01 tetap P0 pada aspek provenance lead/lokasi regional.
 - **Route status:** akses lokal staging `FIC-R / BOUNDED`; rute menuju lokasi, titik awal, nama geografis, jarak, moda, waktu, dan kelayakan perjalanan tetap `OPEN`. Tidak boleh dipakai sebagai rute historis atau ETA.
+
+
+## B20-LEAD-RESOLUTION-002 / B20-CONTENT-RESOLUTION-001 — status lead dan handoff B21
+
+- Sumber pra-B20 yang mengarahkan ke `WELL-B20-01` belum ditemukan dalam clue/owner ledger yang tersedia. G20-01 tetap `OPEN / P0`; lokator sumur adalah staging fiktif, bukan hasil route inference yang tervalidasi.
+- EV-11's bounded reading `“… watu cacah ing punggung tanah …”` hanya memberi hipotesis pencarian pembanding pada bentang tinggi/lereng. Ia tidak memberi titik geografis, bearing, koordinat, jarak, moda, waktu, atau ETA.
+- B21 dapat memiliki handoff naratif menuju pencarian penanda batu di kawasan tinggi, tetapi tidak ada route segment yang dapat disertifikasi sampai titik awal/akhir dan lokasi pembanding ditetapkan dari sumber sah.
+- Jangan menyamakan tujuan B21 dengan tempat Mbah Kertawana tinggal tanpa dukungan Character Matrix/Route Ledger.
+- `B20-CONTENT-RESOLUTION-001`: `PARTIAL — NARRATIVE HANDOFF ONLY; ROUTE NOT CERTIFIED`.

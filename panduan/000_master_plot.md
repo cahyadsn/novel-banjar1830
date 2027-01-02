@@ -666,3 +666,10 @@ B23: Bagus membocorkan secara lisan rencana kelompok meninggalkan lokasi Mbah Ke
 
 **Status:** B11/B19/B23 `RESOLVED FOR DRAFTING`; identitas penyerang, pencuri/pembuat tiruan, dan jaringan penerima tetap misteri yang disengaja.
 
+
+
+## B20-LEAD-RESOLUTION-002 / B20-CONTENT-RESOLUTION-001 — batas kausal B20→B21
+
+- Tidak ada clue pra-B20 yang dalam dokumen pemilik saat ini secara spesifik membuktikan arah ke `WELL-B20-01`; sumber lead B20-S01 tetap P0/OPEN. CL-10/CL-12 tidak boleh diperluas menjadi petunjuk sumur tanpa keputusan baru.
+- EV-11 memberikan satu gugus kata fiktif terbatas: `“… watu cacah ing punggung tanah …”` (“… batu penanda hitungan di punggung tanah/rusuk lereng …”). Ini menggeser pertanyaan dari “harta tersembunyi” menuju kemungkinan catatan batas/tanah dan penanda batu di bentang tinggi.
+- B21 dapat bergerak sebagai pencarian pembanding pada kawasan tinggi, bukan perjalanan ke koordinat/nama tempat yang sudah terbaca. Rute fisik tetap bergantung pada Route Ledger.

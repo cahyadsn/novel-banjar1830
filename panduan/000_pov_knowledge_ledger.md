@@ -650,3 +650,12 @@ Detail akses, sumber, dan batas inferensi mengikuti matriks tokoh pada TEMPORAL-
 - **Yang tetap tidak diketahui semua POV:** pembuat wadah, penulis fragmen, waktu penempatan, tujuan penyimpanan, kustodian sebelum recovery, riwayat akses sumur, dan hubungan apa pun dengan EV-09/EV-10.
 - **Konsekuensi EV-09:** Jatmika menerapkan kehati-hatian tambahan, membatasi siapa yang dapat melihat/menyentuh EV-11, dan tidak membiarkan catatan pribadinya dianggap sebagai pengganti EV-09. Ini perubahan perilaku, bukan pengetahuan baru tentang pencuri.
 - **Batas:** akses fisik Jatmika ke EV-11 tidak membuatnya mengetahui asal, pembuat, autentisitas, atau fungsi fragmen secara penuh.
+
+
+## B20-CONTENT-RESOLUTION-001 — batas pengetahuan fragmen
+
+- Pada B20-S03, Jatmika adalah satu-satunya pembaca langsung EV-11. Gugus kata yang dapat ia baca dibatasi pada `“… watu cacah ing punggung tanah …”` sebagai transkripsi kerja FIC-R.
+- Jatmika dapat mengajukan hipotesis bahwa teks berkaitan dengan catatan batas/tanah dan penanda batu di bentang tinggi. Ia tidak mengetahui lokasi, arah, jarak, pemilik, penulis, tanggal, atau hubungan fragmen dengan S-01/Serat Watu Lembu.
+- Sekar menyaksikan recovery, tetapi tidak membaca fragmen. Patch ini tidak menetapkan bahwa Jatmika membacakan isi kepada Sekar; karena itu Sekar tidak memperoleh pengetahuan isi dari B20.
+- Bagus tidak hadir dan tidak memperoleh pengetahuan baru.
+- EV-06 tetap catatan terpisah; kemiripan tema tidak menjadi bukti sumber atau penulis yang sama.

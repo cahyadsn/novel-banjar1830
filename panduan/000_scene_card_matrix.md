@@ -2230,3 +2230,23 @@ Semua detail tata ruang mikro yang tidak tercatat dalam ledger diberi label **`S
 - Status: `HELD — P0 CONTENT / LEAD-TO-B21 DEPENDENCY`.
 
 **Regression guardrails:** EV-09/CU-013 tetap MISSING; EV-10/CU-014 tetap unit terpisah dan berada pada Jatmika sesuai custody B19; identitas pencuri/pembuat tiruan tetap UNKNOWN; tidak ada hubungan EV-11 dengan EV-09/EV-10; Bagus tidak diberi akses; tidak ada tanggal/jam absolut, toponim historis, jarak, moda perjalanan, ETA, atau isi fragmen baru.
+
+
+## B20-LEAD-RESOLUTION-002 / B20-CONTENT-RESOLUTION-001 — koreksi kartu B20
+
+### B20-S01 — Menelusuri Petunjuk ke Sumur
+- Audit clue tidak menemukan sumber pra-B20 yang secara spesifik mengarahkan Jatmika/Sekar ke `WELL-B20-01`.
+- CL-10/CL-12 dan EV-06 tidak boleh dipakai sebagai pembuktian lokasi sumur; EV-06 bukan peta dan crosswalk CL-12→EV-06 invalid.
+- B20-S01 tetap `HELD — P0 LEAD PROVENANCE`. Adegan tidak boleh menyatakan bahwa sumur ditemukan melalui deduksi dari clue tertentu sebelum sumber lead diputuskan.
+
+### B20-S03 — Pembacaan Awal Potongan Kertas
+- Jatmika adalah pembaca tunggal (`CA-009`).
+- Gugus kata yang terbaca dibatasi pada `“… watu cacah ing punggung tanah …”` (transkripsi kerja ternormalisasi, FIC-R); terjemahan kerja: “… batu penanda hitungan di punggung tanah/rusuk lereng …”.
+- Bagian lain tidak terbaca/tidak lengkap. Jangan menambahkan nama, angka, arah, tanggal, koordinat, kutipan lain, atau atribusi penulis.
+- Jatmika mengajukan hipotesis catatan batas/tanah dan penanda batu di bentang tinggi; hubungan dengan S-01/Serat Watu Lembu belum terbukti.
+- Exit ke B21 hanya berupa pertanyaan investigatif menuju pembanding di kawasan tinggi; bukan rute atau tujuan geografis yang sudah ditetapkan.
+- Status: `CONTENT BOUNDED / SCENE HELD — P0 LEAD SOURCE`.
+
+### B21 — Jejak Menuju Pegunungan
+- Handoff tematik dari gugus kata EV-11 dapat memotivasi pencarian penanda batu di bentang tinggi.
+- Tujuan, titik awal/akhir, rute, moda, jarak, durasi, dan kelayakan tetap OPEN. Jangan menganggap lokasi Mbah Kertawana sebagai tujuan tanpa dukungan terpisah.

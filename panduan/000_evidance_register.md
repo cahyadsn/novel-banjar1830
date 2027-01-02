@@ -601,3 +601,23 @@ EV-06, EV-09, dan EV-10 adalah unit fiktif terpisah. EV-09/EV-10 tidak boleh dil
 7. Proposisi yang didukung langsung: pada B20, Jatmika memperoleh satu paket fisik berisi fragmen kertas dari sumur yang ditunjuk oleh staging fiktif. Proposisi “fragmen berasal dari manuskrip tertentu”, “wadah sengaja disembunyikan oleh tokoh tertentu”, dan “wadah melindungi kertas dari air” belum terbukti.
 
 **ID decision:** EV-11 dipertahankan karena telah dirujuk CL-17; tidak ada EVV/EV anak yang dibuat. Pemisahan unit hanya boleh dilakukan melalui patch baru setelah pemeriksaan yang jelas.
+
+
+## B20-CONTENT-RESOLUTION-001 — bounded reading of EV-11
+
+**Status:** APPLIED — `FIC-R / REKONSTRUKSI FIKTIF`; not a historical transcription.
+
+- EV-11 remains one composite package with CU-015. No child evidence ID is created.
+- The only readable word group assigned to Jatmika in B20-S03 is the normalized working transcription: `“… watu cacah ing punggung tanah …”`.
+- Working reader-facing translation: `“… batu penanda hitungan di punggung tanah/rusuk lereng …”`.
+- Text before/after this group is incomplete or unreadable. Original script, exact orthography, material, fragment count, original sequence, and date remain UNKNOWN.
+- The fragment may be interpreted as a land-boundary/land-record notation, but it is not authenticated as S-01 or any part of Serat Watu Lembu.
+- The thematic echo with EV-06 does not establish common author, source, or provenance.
+- The content may motivate an inquiry into a fixed stone marker in upland terrain, but supplies no named place, bearing, coordinate, distance, or route.
+- EV-11's provenance before CE-008, authorship, placement date, purpose, and prior custodians remain UNKNOWN. No link to EV-09/EV-10 is established.
+
+## B20-LEAD-RESOLUTION-002 — CL-12 crosswalk correction
+
+- CL-12's previous cross-reference to EV-06 is invalid: EV-06 is the separate small note found before B11, not the split map.
+- The physical unit behind CL-12 still has no validated Evidence ID in this register. It remains `UNASSIGNED / OWNER RESOLUTION REQUIRED`.
+- CL-10 and CL-12 are relevant thematic clues but do not establish the specific pre-B20 lead to `WELL-B20-01`.

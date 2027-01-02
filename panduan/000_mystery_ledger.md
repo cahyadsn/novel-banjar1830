@@ -143,7 +143,7 @@ Misteri investigatif dan moral harus berkembang bersama. Penemuan manuskrip buka
 | CL-09 | Bab 9; payoff Bab 27/50–52 | Nama hilang dari salinan daftar. | Kesalahan juru tulis atau penghapusan sengaja oleh musuh. | Nama dihapus/disamarkan sebagai bagian dari perlindungan sekaligus manipulasi; pelaku dan konteks harus dipisahkan. | Jatmika tahu ada kekosongan; belum tahu siapa dan mengapa. | EV-05, CL-18, CL-24 | PLANTED |
 | CL-10 | Bab 10; payoff Bab 31/39 | Peta mengarah ke tempat yang berubah oleh aliran sungai. | Lokasi rahasia atau harta berada di titik lama. | Peta/penanda perlu dibaca sebagai hubungan tempat dan catatan tanah; perubahan geografi membuat tafsir literal keliru. | Jatmika hanya tahu penanda tidak cocok dengan keadaan kini. | EV-06, ROUTE, CL-18 | PLANTED |
 | CL-11 | Bab 11; payoff belum ditetapkan | Serangan terjadi setelah penemuan catatan kedua. | Penyerang adalah pihak yang mengetahui seluruh manuskrip. | Serangan menunjukkan kebocoran/ancaman, tetapi tidak membuktikan penyerang tahu semua isi atau siapa dalang. | Korban/saksi hanya tahu kejadian yang dialami. | EV, CU, TIMELINE, ROUTE | OPEN |
-| CL-12 | Bab 12; payoff Bab 45/50 | Bagian pertama peta ditemukan dalam keadaan terbelah. | Peta sengaja dipotong untuk menyembunyikan harta. | Peta/lembar adalah petunjuk terfragmentasi menuju catatan tanah; bukan peta harta. | Jatmika mengetahui fragmen yang ditemukan saja. | EV-06, CU, CL-10 | PLANTED |
+| CL-12 | Bab 12; payoff Bab 45/50 | Bagian pertama peta ditemukan dalam keadaan terbelah. | Peta sengaja dipotong untuk menyembunyikan harta. | Peta/lembar adalah petunjuk terfragmentasi menuju catatan tanah; bukan peta harta. | Jatmika mengetahui fragmen yang ditemukan saja. | EV-ID PENDING (CL-12 map unit unresolved), CU OPEN, CL-10 | PLANTED |
 | CL-13 | Bab 14; payoff Bab 34/45 | Dua salinan catatan tidak sama. | Salah salin biasa atau satu salinan palsu. | Perbedaan dapat berasal dari beberapa tahap penyalinan/perubahan; harus dibandingkan dengan Bagian III. | Tokoh hanya mengetahui varian yang mereka lihat. | EV-07, CU, CL-24 | PLANTED |
 | CL-14 | Bab 16; payoff Bab 27/31 | Tanda pada pohon tua menjadi penunjuk. | Lambang keluarga atau tanda milik seseorang. | Simbol adalah penanda kategori/urutan arsip atau lokasi; arti tepat perlu konsisten dengan CL-05. | Pengamat hanya melihat tanda; arti harus diuji silang. | EV-08, ROUTE, CL-05 | PLANTED |
 | CL-15 | Bab 17; payoff Bab 30/51 | Daftar saksi berisi nama yang disamarkan. | Daftar palsu atau saksi fiktif. | Orangnya mungkin nyata, tetapi nama diganti untuk perlindungan; kunci berada pada Bagian III. | Jatmika tahu ada alias, bukan identitas asli. | EV-09, CL-24 | PLANTED |
@@ -543,3 +543,12 @@ Status misteri: tindakan dan mekanisme minimum B11/B19/B23 terkunci; identitas p
 - Penemuan tidak membuktikan siapa yang menempatkan paket, kapan, mengapa, atau siapa yang sebelumnya mengakses sumur.
 - Tidak ada hubungan inferensial antara EV-11 dan EV-09/CU-013 atau EV-10/CU-014. Kehilangan EV-09 tetap meningkatkan urgensi dan kehati-hatian Jatmika, tetapi bukan petunjuk kausal ke sumur.
 - CL-17 tetap `PLANTED`; identitas paket dan custody pascarecovery telah dibatasi, sedangkan isi, asal, dan payoff tetap OPEN sampai pembacaan dan pembanding independen ditetapkan.
+
+
+## B20-LEAD-RESOLUTION-002 / B20-CONTENT-RESOLUTION-001
+
+- CL-17 tetap mengacu pada EV-11/CU-015/CE-008/CA-009; status provenance pra-penemuan dan relasi dokumen tetap terbatas.
+- CL-12 tidak boleh menggunakan EV-06 sebagai identitas peta. EV-06 adalah catatan kecil B10/B11. Unit fisik CL-12 belum memiliki Evidence ID operasional.
+- Tidak ditemukan sumber lead pra-B20 yang cukup spesifik untuk mengarahkan kelompok ke `WELL-B20-01`. Relasi CL-17→CL-12 adalah relasi clue tingkat misteri, bukan bukti lead ke sumur. G20-01 tetap OPEN/P0.
+- Isi kerja EV-11 yang terbaca Jatmika: `“… watu cacah ing punggung tanah …”` (FIC-R; terjemahan kerja: “… batu penanda hitungan di punggung tanah/rusuk lereng …”). Ini mendukung hipotesis catatan batas/tanah dan pertanyaan menuju bentang tinggi; bukan identifikasi S-01, penulis, tempat, atau rute.
+- Payoff CL-17 pada B45/B50 tetap memerlukan pembanding independen; fragmen EV-11 tidak boleh menjadi bukti tunggal untuk menyatukan manuskrip.
