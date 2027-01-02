@@ -611,3 +611,12 @@ Untuk kesinambungan B20–B21, sumur fiktif WELL-B20-01 ditempatkan pada kaki le
 ## B22-WITNESS-PROPOSITION-RESOLUTION-002 — batas informasi dan pengetahuan
 
 WIT-B22-01 dikunci hanya sebagai fungsi konflik ingatan–catatan; WIT-B22-02 hanya sebagai fungsi pertanyaan uji silang; WIT-B22-03 hanya sebagai fungsi batas epistemik karena ingatan Mbah parsial. Isi klaim, detail pembanding, sumber faktual per klaim, kutipan, alasan/cakupan keterbatasan ingatan, dan hasil uji silang tetap OPEN. Jangan menyimpulkan SRC-MEM hanya dari label “mengingat”; gunakan SRC-UNCERTAIN sampai sumber dinyatakan. INF-05 tetap kesaksian lisan tanpa MSG atau artefak baru. Tidak ada perubahan tanggal, lokasi, akses, usia, riwayat, atau custody. Rujuk `000_b22_witness_proposition_resolution_002.md`; B22 tetap belum tersertifikasi.
+
+## B22-ACCESS-CHAIN-RESOLUTION-001 — batas akses kanonis
+
+- Pertemuan Jatmika–Mbah Kertawana terkunci hanya pada tingkat keberadaan dalam Master Plot; `INF-05` adalah kesaksian lisan dan Jatmika adalah pendengar langsung yang terkonfirmasi.
+- Jalur kontak, pengundang/penghubung, alasan Mbah bersedia, lokasi, tanggal, jam, dan durasi pertemuan tetap `OPEN/P0`; jangan menambahkan hubungan atau riwayat.
+- Sekar dan Bagus tidak otomatis hadir. Jatmika adalah satu-satunya pendengar terkonfirmasi, bukan bukti bahwa ia satu-satunya orang di lokasi.
+- Penggarap anonim B21 bukan penghubung Mbah. MSG-005 tetap rantai terpisah setelah pertemuan; tidak membuktikan Bagus mendengar INF-05.
+- B22 tidak boleh memakai LOC-B21-01, WELL-B20-01, rumah Mbah, atau lokasi lain sebagai tempat pertemuan.
+- Status akses: `BOUNDED / MECHANISM OPEN-P0`; B22 tetap belum tersertifikasi. Rujuk `000_b22_access_chain_resolution_001.md`.

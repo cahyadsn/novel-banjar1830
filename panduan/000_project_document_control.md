@@ -962,3 +962,12 @@ Rujukan: `000_b22_witness_proposition_resolution_002.md`. Addendum ini menyupers
 - INF-05 tetap oral; tidak ada MSG/EV/custody baru. MSG-005 tetap pasca-pertemuan dan terpisah.
 - Regression audit: `000_regression_audit_b22_scene_integration_003.md`.
 - Status: `BEAT STRUCTURE ALIGNED / FACTUAL TESTIMONY OPEN / B22 CERTIFICATION WITHHELD`.
+
+## B22-ACCESS-CHAIN-RESOLUTION-001 — batas akses kanonis
+
+- Pertemuan Jatmika–Mbah Kertawana terkunci hanya pada tingkat keberadaan dalam Master Plot; `INF-05` adalah kesaksian lisan dan Jatmika adalah pendengar langsung yang terkonfirmasi.
+- Jalur kontak, pengundang/penghubung, alasan Mbah bersedia, lokasi, tanggal, jam, dan durasi pertemuan tetap `OPEN/P0`; jangan menambahkan hubungan atau riwayat.
+- Sekar dan Bagus tidak otomatis hadir. Jatmika adalah satu-satunya pendengar terkonfirmasi, bukan bukti bahwa ia satu-satunya orang di lokasi.
+- Penggarap anonim B21 bukan penghubung Mbah. MSG-005 tetap rantai terpisah setelah pertemuan; tidak membuktikan Bagus mendengar INF-05.
+- B22 tidak boleh memakai LOC-B21-01, WELL-B20-01, rumah Mbah, atau lokasi lain sebagai tempat pertemuan.
+- Status akses: `BOUNDED / MECHANISM OPEN-P0`; B22 tetap belum tersertifikasi. Rujuk `000_b22_access_chain_resolution_001.md`.

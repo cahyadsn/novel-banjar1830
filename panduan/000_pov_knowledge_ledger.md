@@ -691,3 +691,12 @@ Mulai patch ini, keputusan kanonis yang lebih baru untuk WIT-B22-01–03 adalah:
 Keputusan ini membatasi isi, bukan mengisi detail yang tidak tersedia. Gunakan `SRC-UNCERTAIN` pada tingkat indeks sampai sumber setiap klaim benar-benar dinyatakan; jangan menyimpulkan `SRC-MEM` dari kata “mengingat”. Jatmika tetap satu-satunya pendengar terkonfirmasi. INF-05 tetap kesaksian lisan; tidak ada MSG/EV/custody baru. CL-18/RH-08 tetap planted, bukan resolved secara faktual. B22 tetap belum tersertifikasi.
 
 Rujukan: `000_b22_witness_proposition_resolution_002.md`. Addendum ini menyupersesi rumusan kerja lama yang menggambarkan WIT-B22-01/02/03 tanpa batas fungsi di atas.
+
+## B22-ACCESS-CHAIN-RESOLUTION-001 — batas akses kanonis
+
+- Pertemuan Jatmika–Mbah Kertawana terkunci hanya pada tingkat keberadaan dalam Master Plot; `INF-05` adalah kesaksian lisan dan Jatmika adalah pendengar langsung yang terkonfirmasi.
+- Jalur kontak, pengundang/penghubung, alasan Mbah bersedia, lokasi, tanggal, jam, dan durasi pertemuan tetap `OPEN/P0`; jangan menambahkan hubungan atau riwayat.
+- Sekar dan Bagus tidak otomatis hadir. Jatmika adalah satu-satunya pendengar terkonfirmasi, bukan bukti bahwa ia satu-satunya orang di lokasi.
+- Penggarap anonim B21 bukan penghubung Mbah. MSG-005 tetap rantai terpisah setelah pertemuan; tidak membuktikan Bagus mendengar INF-05.
+- B22 tidak boleh memakai LOC-B21-01, WELL-B20-01, rumah Mbah, atau lokasi lain sebagai tempat pertemuan.
+- Status akses: `BOUNDED / MECHANISM OPEN-P0`; B22 tetap belum tersertifikasi. Rujuk `000_b22_access_chain_resolution_001.md`.
