@@ -607,3 +607,7 @@ Untuk kesinambungan B20–B21, sumur fiktif WELL-B20-01 ditempatkan pada kaki le
 ### Lokasi dan akses
 - Lokasi pertemuan, pihak yang mengatur, jalur undangan, alasan Mbah bersedia, siapa yang hadir, serta lokasi mengambil air setelah pertemuan masih OPEN/P0.
 - Tidak boleh memakai LOC-B21-01 atau menjadikan penggarap anonim sebagai penghubung Mbah tanpa patch tersendiri.
+
+## B22-WITNESS-PROPOSITION-RESOLUTION-002 — batas informasi dan pengetahuan
+
+WIT-B22-01 dikunci hanya sebagai fungsi konflik ingatan–catatan; WIT-B22-02 hanya sebagai fungsi pertanyaan uji silang; WIT-B22-03 hanya sebagai fungsi batas epistemik karena ingatan Mbah parsial. Isi klaim, detail pembanding, sumber faktual per klaim, kutipan, alasan/cakupan keterbatasan ingatan, dan hasil uji silang tetap OPEN. Jangan menyimpulkan SRC-MEM hanya dari label “mengingat”; gunakan SRC-UNCERTAIN sampai sumber dinyatakan. INF-05 tetap kesaksian lisan tanpa MSG atau artefak baru. Tidak ada perubahan tanggal, lokasi, akses, usia, riwayat, atau custody. Rujuk `000_b22_witness_proposition_resolution_002.md`; B22 tetap belum tersertifikasi.

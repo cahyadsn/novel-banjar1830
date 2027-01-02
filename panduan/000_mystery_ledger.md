@@ -571,3 +571,15 @@ Status misteri: tindakan dan mekanisme minimum B11/B19/B23 terkunci; identitas p
 - Prior cross-reference `EV-12` is not supported by the current Evidence Register: no EV-12 entry exists. It is therefore marked `NOT REGISTERED / DO NOT USE` pending an explicit decision whether any physical record is intended.
 - `INF-05` is the active oral-information reference. No EV-12, custody chain, recording, or written transcript is created by this patch.
 - Specific conflicting proposition(s) remain OPEN/P0. The clue cannot be drafted as a complete historical account.
+
+## B22-WITNESS-PROPOSITION-RESOLUTION-002 — keputusan batas isi WIT-B22-01–03
+
+Mulai patch ini, keputusan kanonis yang lebih baru untuk WIT-B22-01–03 adalah:
+
+- **WIT-B22-01:** terkunci hanya sebagai fungsi konflik—Mbah menyatakan ada detail ingatan yang tidak selaras dengan catatan. Isi faktual, objek/peristiwa, klaim persis, isi catatan, dan klasifikasi sumber tetap `OPEN/P0`.
+- **WIT-B22-02:** terkunci hanya sebagai fungsi pertanyaan uji silang—satu detail diperlakukan Jatmika sebagai hal yang perlu diperiksa, bukan jawaban atau autentikasi. Isi detail, relasinya dengan WIT-B22-01, dan hasil pemeriksaan tetap `OPEN`.
+- **WIT-B22-03:** terkunci hanya sebagai fungsi batas epistemik—ingatan Mbah parsial. Kutipan persis, alasan, cakupan, dan riwayat yang menyebabkan keterbatasan itu tetap `OPEN`; jangan menciptakan penjelasan biografis/medis/psikologis.
+
+Keputusan ini membatasi isi, bukan mengisi detail yang tidak tersedia. Gunakan `SRC-UNCERTAIN` pada tingkat indeks sampai sumber setiap klaim benar-benar dinyatakan; jangan menyimpulkan `SRC-MEM` dari kata “mengingat”. Jatmika tetap satu-satunya pendengar terkonfirmasi. INF-05 tetap kesaksian lisan; tidak ada MSG/EV/custody baru. CL-18/RH-08 tetap planted, bukan resolved secara faktual. B22 tetap belum tersertifikasi.
+
+Rujukan: `000_b22_witness_proposition_resolution_002.md`. Addendum ini menyupersesi rumusan kerja lama yang menggambarkan WIT-B22-01/02/03 tanpa batas fungsi di atas.

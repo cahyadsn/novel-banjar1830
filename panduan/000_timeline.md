@@ -492,3 +492,7 @@ MSG-002 hanya memiliki waktu penerimaan 2 Mei 08.30; MSG-001 hanya memiliki wakt
 - After the B22 meeting, Bagus separates briefly to fetch water and is threatened; he verbally discloses the group's plan to leave the following morning toward the south and return toward Banjarwat lembu. This is the MSG-005 sequence.
 - The water point, its distance from the meeting, exact time, and route are not fixed. Do not create an ETA or infer that Mbah knew the plan.
 - B22→B23 causal order remains: meeting → Bagus separates for water → threat and oral disclosure → information reaches an observer → B23 group discovers route leak.
+
+## B22-WITNESS-PROPOSITION-RESOLUTION-002 — batas informasi dan pengetahuan
+
+WIT-B22-01 dikunci hanya sebagai fungsi konflik ingatan–catatan; WIT-B22-02 hanya sebagai fungsi pertanyaan uji silang; WIT-B22-03 hanya sebagai fungsi batas epistemik karena ingatan Mbah parsial. Isi klaim, detail pembanding, sumber faktual per klaim, kutipan, alasan/cakupan keterbatasan ingatan, dan hasil uji silang tetap OPEN. Jangan menyimpulkan SRC-MEM hanya dari label “mengingat”; gunakan SRC-UNCERTAIN sampai sumber dinyatakan. INF-05 tetap kesaksian lisan tanpa MSG atau artefak baru. Tidak ada perubahan tanggal, lokasi, akses, usia, riwayat, atau custody. Rujuk `000_b22_witness_proposition_resolution_002.md`; B22 tetap belum tersertifikasi.

@@ -762,3 +762,7 @@ Bagus mengakui bahwa ia secara lisan memberi tahu penghubung tak dikenal tentang
 - Substansi proposisi, jalur pertemuan, siapa yang hadir, dan waktu/lokasi wawancara tetap OPEN sampai diputuskan dalam patch isi/akses.
 - Batas: Mbah menyampaikan hanya pengalaman/cerita yang benar-benar ia miliki; pendengar hanya mengetahui bagian yang didengar langsung.
 - `MSG-005` adalah jalur terpisah setelah pertemuan: Bagus membocorkan rencana perjalanan karena ancaman. Jangan campur isi MSG-005 dengan kesaksian Mbah.
+
+## B22-WITNESS-PROPOSITION-RESOLUTION-002 — batas informasi dan pengetahuan
+
+WIT-B22-01 dikunci hanya sebagai fungsi konflik ingatan–catatan; WIT-B22-02 hanya sebagai fungsi pertanyaan uji silang; WIT-B22-03 hanya sebagai fungsi batas epistemik karena ingatan Mbah parsial. Isi klaim, detail pembanding, sumber faktual per klaim, kutipan, alasan/cakupan keterbatasan ingatan, dan hasil uji silang tetap OPEN. Jangan menyimpulkan SRC-MEM hanya dari label “mengingat”; gunakan SRC-UNCERTAIN sampai sumber dinyatakan. INF-05 tetap kesaksian lisan tanpa MSG atau artefak baru. Tidak ada perubahan tanggal, lokasi, akses, usia, riwayat, atau custody. Rujuk `000_b22_witness_proposition_resolution_002.md`; B22 tetap belum tersertifikasi.

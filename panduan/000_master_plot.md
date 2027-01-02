@@ -716,3 +716,15 @@ B23: Bagus membocorkan secara lisan rencana kelompok meninggalkan lokasi Mbah Ke
 - Specific testimony content and meeting access remain OPEN/P0; do not invent names, dates, locations, actors, or a complete chronology.
 - Bagus's later threat and MSG-005 leak are a separate post-meeting causal chain. Jatmika/Sekar do not know Bagus is the source until B46.
 - The prior CL-18 reference to EV-12 is unsupported by the Evidence Register; use INF-05 only unless an EV-12 physical artifact is explicitly established.
+
+## B22-WITNESS-PROPOSITION-RESOLUTION-002 — keputusan batas isi WIT-B22-01–03
+
+Mulai patch ini, keputusan kanonis yang lebih baru untuk WIT-B22-01–03 adalah:
+
+- **WIT-B22-01:** terkunci hanya sebagai fungsi konflik—Mbah menyatakan ada detail ingatan yang tidak selaras dengan catatan. Isi faktual, objek/peristiwa, klaim persis, isi catatan, dan klasifikasi sumber tetap `OPEN/P0`.
+- **WIT-B22-02:** terkunci hanya sebagai fungsi pertanyaan uji silang—satu detail diperlakukan Jatmika sebagai hal yang perlu diperiksa, bukan jawaban atau autentikasi. Isi detail, relasinya dengan WIT-B22-01, dan hasil pemeriksaan tetap `OPEN`.
+- **WIT-B22-03:** terkunci hanya sebagai fungsi batas epistemik—ingatan Mbah parsial. Kutipan persis, alasan, cakupan, dan riwayat yang menyebabkan keterbatasan itu tetap `OPEN`; jangan menciptakan penjelasan biografis/medis/psikologis.
+
+Keputusan ini membatasi isi, bukan mengisi detail yang tidak tersedia. Gunakan `SRC-UNCERTAIN` pada tingkat indeks sampai sumber setiap klaim benar-benar dinyatakan; jangan menyimpulkan `SRC-MEM` dari kata “mengingat”. Jatmika tetap satu-satunya pendengar terkonfirmasi. INF-05 tetap kesaksian lisan; tidak ada MSG/EV/custody baru. CL-18/RH-08 tetap planted, bukan resolved secara faktual. B22 tetap belum tersertifikasi.
+
+Rujukan: `000_b22_witness_proposition_resolution_002.md`. Addendum ini menyupersesi rumusan kerja lama yang menggambarkan WIT-B22-01/02/03 tanpa batas fungsi di atas.
