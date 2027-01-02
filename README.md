@@ -34,7 +34,7 @@ Pada 1833, **Raden Jatmika** kembali ke kawasan Banjarmangu setelah menerima kab
 Repositori terdiri dari dua direktori utama:
 
 - **`panduan/`** — Dokumen induk, riset sejarah, register/ledger kanonis, matriks karakter, matriks kartu adegan, dan dokumen audit utama (17 file).
-- **`docs/`** — Patch kanonis, resolusi temuan kritis (P0), uji kelayakan rute/waktu, ekspansi Scene Card, dan laporan *regression/certification audit* (48 file).
+- **`docs/`** — Patch kanonis, resolusi temuan kritis (P0), uji kelayakan rute/waktu, ekspansi Scene Card, dan laporan *regression/certification audit* (50 file).
 
 ### 1. Dokumen Induk & Kendali (`panduan/`)
 
@@ -86,6 +86,7 @@ Repositori terdiri dari dua direktori utama:
 - [000_b21_route_resolution_002.md](docs/000_b21_route_resolution_002.md)
 - [000_b22_witness_source_resolution_001.md](docs/000_b22_witness_source_resolution_001.md)
 - [000_b22_access_chain_resolution_001.md](docs/000_b22_access_chain_resolution_001.md)
+- [000_b22_access_decision_002.md](docs/000_b22_access_decision_002.md)
 
 **Laporan Regression Audit:**
 - [000_regression_audit_final_enam_bab_fic_patch_001.md](docs/000_regression_audit_final_enam_bab_fic_patch_001.md)
@@ -107,6 +108,7 @@ Repositori terdiri dari dua direktori utama:
 - [000_regression_audit_b22_witness_proposition_resolution_002.md](docs/000_regression_audit_b22_witness_proposition_resolution_002.md)
 - [000_regression_audit_b22_scene_integration_003.md](docs/000_regression_audit_b22_scene_integration_003.md)
 - [000_regression_audit_b22_access_chain_resolution_001.md](docs/000_regression_audit_b22_access_chain_resolution_001.md)
+- [000_regression_audit_b22_access_decision_002.md](docs/000_regression_audit_b22_access_decision_002.md)
 - [000_scene_certification_audit_001.md](docs/000_scene_certification_audit_001.md)
 - [000_scene_certification_audit_002.md](docs/000_scene_certification_audit_002.md)
 - [000_scene_certification_audit_003.md](docs/000_scene_certification_audit_003.md)
@@ -206,6 +208,20 @@ flowchart TD
 
 Menampilkan **5 change log terakhir**. Untuk riwayat perubahan lengkap dari awal repositori, lihat [change_log.md](change_log.md).
 
+### 2027-01-02 — `e83b314` — B22-ACCESS-DECISION-002
+**Perubahan:** `+171 / -12` baris pada 6 file.
+- **Ditambahkan (`docs/`):**
+  - `docs/000_b22_access_decision_002.md` (`+67` baris) — Keputusan akses lanjutan untuk Bab 22 (B22).
+  - `docs/000_regression_audit_b22_access_decision_002.md` (`+42` baris) — Laporan *regression audit* untuk keputusan akses Bab 22 (B22).
+- **Diperbarui (`panduan/`):**
+  - `panduan/000_scene_card_matrix.md` (`+42 / -12` baris)
+  - `panduan/000_project_document_control.md` (`+12` baris)
+  - `panduan/000_pov_knowledge_ledger.md` (`+10` baris)
+  - `panduan/000_timeline.md` (`+10` baris)
+
+### 2027-01-02 — `5163949` — Pisahkan change_log.md & batasi Change Log README.md (5 terbaru)
+- Memisahkan riwayat perubahan lengkap ke `change_log.md` dan membatasi tampilan Change Log di `README.md` menjadi 5 entri terakhir.
+
 ### 2027-01-02 — `d540126` — Update README.md (B22-ACCESS-CHAIN-RESOLUTION-001)
 - Memperbarui dokumentasi repositori dan Change Log hingga `B22-ACCESS-CHAIN-RESOLUTION-001`.
 
@@ -223,18 +239,6 @@ Menampilkan **5 change log terakhir**. Untuk riwayat perubahan lengkap dari awal
 
 ### 2027-01-02 — `bb6031c` — Update README.md (B22-SCENE-INTEGRATION-003)
 - Memperbarui dokumentasi repositori dan Change Log hingga `B22-SCENE-INTEGRATION-003`.
-
-### 2027-01-02 — `70a918f` — B22-SCENE-INTEGRATION-003
-**Perubahan:** `+100 / -25` baris pada 4 file.
-- **Ditambahkan (`docs/`):**
-  - `docs/000_regression_audit_b22_scene_integration_003.md` (`+52` baris) — Laporan *regression audit* integrasi adegan Bab 22 (B22).
-- **Diperbarui (`panduan/`):**
-  - `panduan/000_scene_card_matrix.md` (`+53 / -25` baris)
-  - `panduan/000_project_document_control.md` (`+11` baris)
-  - `panduan/000_master_plot.md` (`+9` baris)
-
-### 2027-01-02 — `5bc3a88` — Update README.md (B22-WITNESS-SOURCE & PROPOSITION RESOLUTION)
-- Memperbarui dokumentasi repositori dan Change Log hingga `B22-WITNESS-PROPOSITION-RESOLUTION-002`.
 
 > Lihat selengkapnya di [change_log.md](change_log.md).
 

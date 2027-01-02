@@ -5,6 +5,20 @@ Kembali ke dokumentasi utama: [README.md](README.md).
 
 ---
 
+### 2027-01-02 — `e83b314` — B22-ACCESS-DECISION-002
+**Perubahan:** `+171 / -12` baris pada 6 file.
+- **Ditambahkan (`docs/`):**
+  - `docs/000_b22_access_decision_002.md` (`+67` baris) — Keputusan akses lanjutan untuk Bab 22 (B22).
+  - `docs/000_regression_audit_b22_access_decision_002.md` (`+42` baris) — Laporan *regression audit* untuk keputusan akses Bab 22 (B22).
+- **Diperbarui (`panduan/`):**
+  - `panduan/000_scene_card_matrix.md` (`+42 / -12` baris)
+  - `panduan/000_project_document_control.md` (`+12` baris)
+  - `panduan/000_pov_knowledge_ledger.md` (`+10` baris)
+  - `panduan/000_timeline.md` (`+10` baris)
+
+### 2027-01-02 — `5163949` — Pisahkan change_log.md & batasi Change Log README.md (5 terbaru)
+- Memisahkan riwayat perubahan lengkap ke `change_log.md` dan membatasi tampilan Change Log di `README.md` menjadi 5 entri terakhir.
+
 ### 2027-01-02 — `d540126` — Update README.md (B22-ACCESS-CHAIN-RESOLUTION-001)
 - Memperbarui dokumentasi repositori dan Change Log hingga `B22-ACCESS-CHAIN-RESOLUTION-001`.
 
