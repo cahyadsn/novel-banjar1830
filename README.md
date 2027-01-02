@@ -34,7 +34,7 @@ Pada 1833, **Raden Jatmika** kembali ke kawasan Banjarmangu setelah menerima kab
 Repositori terdiri dari dua direktori utama:
 
 - **`panduan/`** — Dokumen induk, riset sejarah, register/ledger kanonis, matriks karakter, matriks kartu adegan, dan dokumen audit utama (17 file).
-- **`docs/`** — Patch kanonis, resolusi temuan kritis (P0), uji kelayakan rute/waktu, ekspansi Scene Card, dan laporan *regression/certification audit* (33 file).
+- **`docs/`** — Patch kanonis, resolusi temuan kritis (P0), uji kelayakan rute/waktu, ekspansi Scene Card, dan laporan *regression/certification audit* (36 file).
 
 ### 1. Dokumen Induk & Kendali (`panduan/`)
 
@@ -81,6 +81,7 @@ Repositori terdiri dari dua direktori utama:
 - [000_b20_lead_resolution_002_content_resolution_001.md](docs/000_b20_lead_resolution_002_content_resolution_001.md)
 - [000_b20_lead_source_decision_003.md](docs/000_b20_lead_source_decision_003.md)
 - [000_b21_route_resolution_001.md](docs/000_b21_route_resolution_001.md)
+- [000_b21_location_resolution_001.md](docs/000_b21_location_resolution_001.md)
 
 **Laporan Regression Audit:**
 - [000_regression_audit_final_enam_bab_fic_patch_001.md](docs/000_regression_audit_final_enam_bab_fic_patch_001.md)
@@ -95,10 +96,12 @@ Repositori terdiri dari dua direktori utama:
 - [000_regression_audit_p0_resolution_patch_003.md](docs/000_regression_audit_p0_resolution_patch_003.md)
 - [000_regression_audit_b20_lead_content_resolution_001.md](docs/000_regression_audit_b20_lead_content_resolution_001.md)
 - [000_regression_audit_b20_b21_decision_route.md](docs/000_regression_audit_b20_b21_decision_route.md)
+- [000_regression_audit_scene_certification_005_b21_location_001.md](docs/000_regression_audit_scene_certification_005_b21_location_001.md)
 - [000_scene_certification_audit_001.md](docs/000_scene_certification_audit_001.md)
 - [000_scene_certification_audit_002.md](docs/000_scene_certification_audit_002.md)
 - [000_scene_certification_audit_003.md](docs/000_scene_certification_audit_003.md)
 - [000_scene_certification_audit_004.md](docs/000_scene_certification_audit_004.md)
+- [000_scene_certification_audit_005.md](docs/000_scene_certification_audit_005.md)
 
 **Ekspansi Scene Card Individual:**
 - [000_scene_card_expansion_001.md](docs/000_scene_card_expansion_001.md)
@@ -190,6 +193,20 @@ flowchart TD
 ## Change Log
 
 Riwayat perubahan di bawah ini disusun berdasarkan catatan commit Git repositori (urut dari terbaru ke terawal).
+
+### 2027-01-02 — `5836a54` — SCENE-CERTIFICATION-AUDIT-005 & B21-LOCATION-RESOLUTION-001
+**Perubahan:** `+191 / -42` baris pada 6 file.
+- **Ditambahkan (`docs/`):**
+  - `docs/000_b21_location_resolution_001.md` (`+52` baris) — Resolusi lokasi untuk Bab 21 (B21).
+  - `docs/000_scene_certification_audit_005.md` (`+43` baris) — Laporan audit sertifikasi adegan tahap 005.
+  - `docs/000_regression_audit_scene_certification_005_b21_location_001.md` (`+19` baris) — Laporan *regression audit* untuk `SCENE-CERTIFICATION-AUDIT-005` dan `B21-LOCATION-RESOLUTION-001`.
+- **Diperbarui (`panduan/`):**
+  - `panduan/000_scene_card_matrix.md` (`+88 / -42` baris)
+  - `panduan/000_project_document_control.md` (`+21` baris)
+  - `panduan/000_route_ledger.md` (`+10` baris)
+
+### 2027-01-02 — `716d02d` — Update README.md (B20-LEAD-SOURCE-DECISION-003 & B21-ROUTE-RESOLUTION-001)
+- Memperbarui dokumentasi repositori dan Change Log hingga `B20-LEAD-SOURCE-DECISION-003 & B21-ROUTE-RESOLUTION-001`.
 
 ### 2027-01-02 — `71ea905` — B20-LEAD-SOURCE-DECISION-003 & B21-ROUTE-RESOLUTION-001
 **Perubahan:** `+218 / -2` baris pada 10 file.
