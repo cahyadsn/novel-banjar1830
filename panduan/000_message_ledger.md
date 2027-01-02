@@ -778,3 +778,43 @@ WIT-B22-01 dikunci hanya sebagai fungsi konflik ingatan–catatan; WIT-B22-02 ha
 - Pembandingan B40 memakai catatan pengamatan Jatmika atas EV-09, EV-10 sebagai suspected fabrication, dan CL-13/EV-07; tidak menciptakan pesan baru atau memperluas isi MSG-009.
 - INF-05 tetap satu kesaksian lisan; tidak ada Message ID baru.
 
+---
+
+## FIC-R-SEED-INTEGRATION-001 — integrasi seed literal S-01/S-02/S-03 dan provenance CL-28
+
+**Status patch:** `APPLIED — REGRESSION PASS WITH LIMITATIONS`
+**Otoritas:** `000_fic_r_literal_seed_decision_001.md` (keputusan kreatif FIC-R; bukan klaim sejarah).
+**Batas keputusan:** hanya satu pengenalan identitas privat yang lolos: `Juru Watu → Raka Wening`. Lima pasangan lain tetap `KEY-INDICATED / IDENTITY OPEN`. Publikasi nama tetap keputusan etis terpisah.
+
+### Seed literal kanonis
+- S-01: `Karta Wening` (S01-L03); `Raka Wening` (S01-L07); `Tanu Seta` (S01-L11); `Sura Jati` (S01-L14); `Wira Nala` (S01-L18); `Jaya Kerta` (S01-L22).
+- S-02, urutan tetap: `Sela`; `Juru Watu`; `Tanu Kidul`; `Wong Kali`; `Pangreksa Wetan`; `Pikul Geni`.
+- S-03: kunci concordance tiga kolom dan tanda `=` (bentuk dipertahankan), `~` (ejaan dinormalisasi), `↷` (bentuk/entri dipindahkan dalam riwayat salinan, urutan asli tetap jangkar).
+- Hasil posisi 1–6: `Sela → Karta Wening (=)`; `Juru Watu → Raka Wening (~; Raka Weneng dinormalisasi)`; `Tanu Kidul → Tanu Seta (↷)`; `Wong Kali → Sura Jati (=)`; `Pangreksa Wetan → Wira Nala (~)`; `Pikul Geni → Jaya Kerta (↷)`.
+- Lima hasil selain posisi 2 tidak boleh dinaikkan menjadi identitas terkonfirmasi.
+
+### CL-28 dan akses
+CL-28 adalah tuturan lisan Raka Wening kepada nenek maternal Sekar pada 1831 (`FIC-R`, tanggal tepat tidak ditetapkan), diteruskan nenek kepada ibu Sekar, lalu ibu kepada Sekar sebelum B32. Sekar tidak mendengar langsung dari Raka. Sumber pertama independen secara asal-usul dari S-01/S-02/S-03 dan INF-05, tetapi transmisi berlapis membatasi reliabilitas. CL-28 bukan surat, artefak, pesan bernomor, atau bukti mutlak.
+
+Pada B50 (18 Mei 1833, 09.00–15.00 `FIC-R`), Ki Wirasentika mengatur pembacaan terawasi. Ki tetap mengendalikan fisik S-01/S-02/S-03; Jatmika dan Sekar hanya membaca/mencatat. Tidak ada serah-terima custody dan provenance upstream tetap `OPEN/UNKNOWN`.
+
+### Batas ID dan status lama
+- Tidak membuat EV, MSG, CU, atau CL baru. `EV-15` tetap `UNREGISTERED LEGACY REFERENCE / DO NOT USE`.
+- `EV-09` tetap `MISSING` setelah B19; `EV-10` tetap `SUSPECTED FABRICATION`.
+- `CU-005`, `CU-006`, `CU-007` tetap terpisah; jangan menggabungkan unit S-01/S-02/S-03.
+- `INF-05` dan `MSG-009` tetap terpisah; CL-28 tidak menggantikan keduanya.
+- Jika ada catatan lama yang menyebut comparator, CL-28, atau identitas spesifik masih `OPEN` tanpa seed literal, status itu disupersesi hanya pada lingkup keputusan FIC-R ini. Status autentikasi artefak dan custody upstream tidak disupersesi.
+
+### Perubahan bab wajib
+- B17: enam alias S-02 ditanam dalam urutan persis; catatan Jatmika hanya merekam apa yang ia lihat, bukan autentikasi mandiri.
+- B27: tanam `Raka Weneng/Raka Wening` sebagai varian transliterasi; jangan simpulkan identitas.
+- B30: `Juru Watu` disebut alias; `Raka Wening` baru bentuk pembanding/kandidat.
+- B32: Sekar menyampaikan rantai lisan keluarga dan batas bahwa sumbernya adalah ibu.
+- B50: tampilkan pembacaan aktual S-01/S-02/S-03 dalam pengawasan Ki; tak ada pemindahan benda.
+- B51: Jatmika menguji concordance, menerima CL-28 sebagai jalur independen terbatas, lalu mengenali satu identitas secara privat; lima lainnya dan publikasi tetap terbuka.
+
+### Sinkronisasi Message Ledger
+- Tidak ada MSG baru dan tidak ada perubahan ID pesan.
+- CL-28 adalah transmisi kesaksian keluarga yang dikelola sebagai jalur pengetahuan pada Mystery/POV, bukan pesan plot formal dan bukan objek pembawa.
+- `INF-05` dan `MSG-009` tetap terpisah dan tidak menjadi sumber CL-28.
+- `MSG-016` tetap relay lisan terpisah pada B52; syaratnya terpenuhi oleh payoff identitas B51, tetapi isi dan provenance MSG-016 tidak berubah.

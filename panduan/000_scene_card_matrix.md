@@ -2707,3 +2707,64 @@ Rujukan: `000_b22_access_decision_002.md`.
 - **B51-S03:** identifikasi alias tidak membuktikan nama tersebut pernah/tidak pernah dibacakan. Publikasi nama tetap keputusan etis terpisah.
 - **Batas:** tidak ada EV/MSG/CU baru; EV-09 tetap missing; EV-10 tetap suspected fabrication; INF-05 tetap oral; identitas spesifik dan autentikasi penuh tetap conditional/open.
 
+---
+
+## FIC-R-SEED-INTEGRATION-001 — integrasi seed literal S-01/S-02/S-03 dan provenance CL-28
+
+**Status patch:** `APPLIED — REGRESSION PASS WITH LIMITATIONS`
+**Otoritas:** `000_fic_r_literal_seed_decision_001.md` (keputusan kreatif FIC-R; bukan klaim sejarah).
+**Batas keputusan:** hanya satu pengenalan identitas privat yang lolos: `Juru Watu → Raka Wening`. Lima pasangan lain tetap `KEY-INDICATED / IDENTITY OPEN`. Publikasi nama tetap keputusan etis terpisah.
+
+### Seed literal kanonis
+- S-01: `Karta Wening` (S01-L03); `Raka Wening` (S01-L07); `Tanu Seta` (S01-L11); `Sura Jati` (S01-L14); `Wira Nala` (S01-L18); `Jaya Kerta` (S01-L22).
+- S-02, urutan tetap: `Sela`; `Juru Watu`; `Tanu Kidul`; `Wong Kali`; `Pangreksa Wetan`; `Pikul Geni`.
+- S-03: kunci concordance tiga kolom dan tanda `=` (bentuk dipertahankan), `~` (ejaan dinormalisasi), `↷` (bentuk/entri dipindahkan dalam riwayat salinan, urutan asli tetap jangkar).
+- Hasil posisi 1–6: `Sela → Karta Wening (=)`; `Juru Watu → Raka Wening (~; Raka Weneng dinormalisasi)`; `Tanu Kidul → Tanu Seta (↷)`; `Wong Kali → Sura Jati (=)`; `Pangreksa Wetan → Wira Nala (~)`; `Pikul Geni → Jaya Kerta (↷)`.
+- Lima hasil selain posisi 2 tidak boleh dinaikkan menjadi identitas terkonfirmasi.
+
+### CL-28 dan akses
+CL-28 adalah tuturan lisan Raka Wening kepada nenek maternal Sekar pada 1831 (`FIC-R`, tanggal tepat tidak ditetapkan), diteruskan nenek kepada ibu Sekar, lalu ibu kepada Sekar sebelum B32. Sekar tidak mendengar langsung dari Raka. Sumber pertama independen secara asal-usul dari S-01/S-02/S-03 dan INF-05, tetapi transmisi berlapis membatasi reliabilitas. CL-28 bukan surat, artefak, pesan bernomor, atau bukti mutlak.
+
+Pada B50 (18 Mei 1833, 09.00–15.00 `FIC-R`), Ki Wirasentika mengatur pembacaan terawasi. Ki tetap mengendalikan fisik S-01/S-02/S-03; Jatmika dan Sekar hanya membaca/mencatat. Tidak ada serah-terima custody dan provenance upstream tetap `OPEN/UNKNOWN`.
+
+### Batas ID dan status lama
+- Tidak membuat EV, MSG, CU, atau CL baru. `EV-15` tetap `UNREGISTERED LEGACY REFERENCE / DO NOT USE`.
+- `EV-09` tetap `MISSING` setelah B19; `EV-10` tetap `SUSPECTED FABRICATION`.
+- `CU-005`, `CU-006`, `CU-007` tetap terpisah; jangan menggabungkan unit S-01/S-02/S-03.
+- `INF-05` dan `MSG-009` tetap terpisah; CL-28 tidak menggantikan keduanya.
+- Jika ada catatan lama yang menyebut comparator, CL-28, atau identitas spesifik masih `OPEN` tanpa seed literal, status itu disupersesi hanya pada lingkup keputusan FIC-R ini. Status autentikasi artefak dan custody upstream tidak disupersesi.
+
+### Perubahan bab wajib
+- B17: enam alias S-02 ditanam dalam urutan persis; catatan Jatmika hanya merekam apa yang ia lihat, bukan autentikasi mandiri.
+- B27: tanam `Raka Weneng/Raka Wening` sebagai varian transliterasi; jangan simpulkan identitas.
+- B30: `Juru Watu` disebut alias; `Raka Wening` baru bentuk pembanding/kandidat.
+- B32: Sekar menyampaikan rantai lisan keluarga dan batas bahwa sumbernya adalah ibu.
+- B50: tampilkan pembacaan aktual S-01/S-02/S-03 dalam pengawasan Ki; tak ada pemindahan benda.
+- B51: Jatmika menguji concordance, menerima CL-28 sebagai jalur independen terbatas, lalu mengenali satu identitas secara privat; lima lainnya dan publikasi tetap terbuka.
+
+### Sinkronisasi Scene Card Matrix — perubahan wajib pada kartu terkait
+**B17-S01–S03**
+- Tanam enam bentuk alias S-02 sesuai urutan literal. Jatmika dapat mencatat bentuk yang terlihat; jangan menyebut catatan itu autentikasi mandiri atau menyiratkan ia telah mengetahui identitas.
+
+**B27-S01–S03**
+- Tanam `Raka Weneng` dan `Raka Wening` sebagai varian ejaan/transliterasi. Jatmika mencatat anomali dan menahan kesimpulan sampai kunci serta sumber lain diuji.
+
+**B30-S01–S03**
+- Tegaskan `Juru Watu` sebagai alias dan `Raka Wening` sebagai bentuk nama pembanding/kandidat. Hindari reveal final.
+
+**B32-S01–S03**
+- Sekar menjelaskan rantai pengetahuan CL-28: nenek maternal menerima tuturan Raka; ibu menerima dari nenek; Sekar menerima dari ibu. Sekar tidak mengklaim mendengar langsung Raka.
+
+**B50-S01**
+- Ki Wirasentika mengatur pembacaan terawasi S-01/S-02/S-03; ia tetap memegang kendali fisik. Jatmika/Sekar membaca dan mencatat saja. Waktu tetap 18 Mei 1833, 09.00–15.00 FIC-R.
+
+**B51-S01**
+- Jatmika membaca concordance enam posisi; posisi 2 muncul sebagai `Juru Watu → Raka Wening`. Lima posisi lain tetap belum teridentifikasi.
+
+**B51-S02**
+- Sekar menguraikan provenance CL-28 dan transmisi berlapis; Jatmika memeriksa independensi asal-usul dari manuskrip/INF-05 serta batas reliabilitas.
+
+**B51-S03**
+- Jatmika menyimpulkan satu identitas secara privat. Ia tidak mengumumkan nama, tidak mengesahkan biografi/status sipil, dan tidak membuka lima identitas lain.
+
+**Status kartu:** tetap `PROVISIONAL` sampai audit Scene Certification khusus B51 selesai. Patch ini bukan sertifikasi otomatis atas Scene Card.
