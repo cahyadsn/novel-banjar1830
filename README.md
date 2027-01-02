@@ -34,7 +34,7 @@ Pada 1833, **Raden Jatmika** kembali ke kawasan Banjarmangu setelah menerima kab
 Repositori terdiri dari dua direktori utama:
 
 - **`panduan/`** — Dokumen induk, riset sejarah, register/ledger kanonis, matriks karakter, matriks kartu adegan, dan dokumen audit utama (17 file).
-- **`docs/`** — Patch kanonis, resolusi temuan kritis (P0), uji kelayakan rute/waktu, ekspansi Scene Card, dan laporan *regression/certification audit* (46 file).
+- **`docs/`** — Patch kanonis, resolusi temuan kritis (P0), uji kelayakan rute/waktu, ekspansi Scene Card, dan laporan *regression/certification audit* (48 file).
 
 ### 1. Dokumen Induk & Kendali (`panduan/`)
 
@@ -85,6 +85,7 @@ Repositori terdiri dari dua direktori utama:
 - [000_b21_location_seed_decision_002.md](docs/000_b21_location_seed_decision_002.md)
 - [000_b21_route_resolution_002.md](docs/000_b21_route_resolution_002.md)
 - [000_b22_witness_source_resolution_001.md](docs/000_b22_witness_source_resolution_001.md)
+- [000_b22_access_chain_resolution_001.md](docs/000_b22_access_chain_resolution_001.md)
 
 **Laporan Regression Audit:**
 - [000_regression_audit_final_enam_bab_fic_patch_001.md](docs/000_regression_audit_final_enam_bab_fic_patch_001.md)
@@ -105,6 +106,7 @@ Repositori terdiri dari dua direktori utama:
 - [000_regression_audit_scene_card_expansion_005_certification_007.md](docs/000_regression_audit_scene_card_expansion_005_certification_007.md)
 - [000_regression_audit_b22_witness_proposition_resolution_002.md](docs/000_regression_audit_b22_witness_proposition_resolution_002.md)
 - [000_regression_audit_b22_scene_integration_003.md](docs/000_regression_audit_b22_scene_integration_003.md)
+- [000_regression_audit_b22_access_chain_resolution_001.md](docs/000_regression_audit_b22_access_chain_resolution_001.md)
 - [000_scene_certification_audit_001.md](docs/000_scene_certification_audit_001.md)
 - [000_scene_certification_audit_002.md](docs/000_scene_certification_audit_002.md)
 - [000_scene_certification_audit_003.md](docs/000_scene_certification_audit_003.md)
@@ -203,6 +205,21 @@ flowchart TD
 ## Change Log
 
 Riwayat perubahan di bawah ini disusun berdasarkan catatan commit Git repositori (urut dari terbaru ke terawal).
+
+### 2027-01-02 — `b49ca60` — B22-ACCESS-CHAIN-RESOLUTION-001
+**Perubahan:** `+165` baris pada 7 file.
+- **Ditambahkan (`docs/`):**
+  - `docs/000_b22_access_chain_resolution_001.md` (`+93` baris) — Resolusi rantai akses untuk Bab 22 (B22).
+  - `docs/000_regression_audit_b22_access_chain_resolution_001.md` (`+27` baris) — Laporan *regression audit* untuk rantai akses Bab 22 (B22).
+- **Diperbarui (`panduan/`):**
+  - `panduan/000_karakter_matrix.md` (`+9` baris)
+  - `panduan/000_pov_knowledge_ledger.md` (`+9` baris)
+  - `panduan/000_project_document_control.md` (`+9` baris)
+  - `panduan/000_scene_card_matrix.md` (`+9` baris)
+  - `panduan/000_timeline.md` (`+9` baris)
+
+### 2027-01-02 — `bb6031c` — Update README.md (B22-SCENE-INTEGRATION-003)
+- Memperbarui dokumentasi repositori dan Change Log hingga `B22-SCENE-INTEGRATION-003`.
 
 ### 2027-01-02 — `70a918f` — B22-SCENE-INTEGRATION-003
 **Perubahan:** `+100 / -25` baris pada 4 file.
