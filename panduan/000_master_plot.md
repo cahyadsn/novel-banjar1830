@@ -737,3 +737,16 @@ B22-S01–S03 diselaraskan dengan keputusan `B22-WITNESS-PROPOSITION-RESOLUTION-
 Pada beat wawancara, sumber klaim dipilah per proposisi ke `SRC-MEM`, `SRC-HEARSAY`, `SRC-RETRO`, atau `SRC-UNCERTAIN` hanya jika ucapan memberi dasar yang cukup. Jatmika tidak boleh memaksa klasifikasi; bagian yang tidak jelas tetap `SRC-UNCERTAIN`. Jatmika adalah satu-satunya pendengar terkonfirmasi. Sekar/Bagus tidak memperoleh kehadiran atau pengetahuan otomatis. INF-05 tetap kesaksian lisan; tidak ada MSG/EV/custody baru. MSG-005 tetap rantai terpisah setelah pertemuan.
 
 Status integrasi: `BEAT STRUCTURE ALIGNED / FACTUAL TESTIMONY OPEN / B22 CERTIFICATION WITHHELD`.
+
+## B22-TESTIMONY-CONTENT-DECISION-001 — konflik daftar tertulis dan pembacaan lisan (FIC-R)
+
+Untuk dunia fiksi novel, Mbah mengingat bahwa pembacaan daftar saksi sempat terhenti/jeda dan setidaknya satu nama yang tercantum dalam versi catatan yang diakses Jatmika tidak terdengar dibacakan. Catatan tertulis memberi kesan daftar dibacakan utuh dalam satu rangkaian. Konflik ini adalah keputusan pengarang `FIC-R`, bukan klaim sejarah.
+
+Jatmika menguji perbedaan antara nama yang tercantum dan nama yang benar-benar dibacakan. Mbah tidak dapat menyebut nama tersebut atau menjelaskan sebab jeda. Tidak boleh disimpulkan penghapusan sengaja, pemalsuan, atau keterlibatan tokoh tertentu. WIT-B22-01–03 tetap berada di bawah INF-05; tidak ada Message/Evidence/Custody ID baru. Payoff Bab 40/51 wajib memakai pembanding independen dan tidak boleh menjadikan kesaksian sebagai satu-satunya kebenaran.
+
+## B22-TESTIMONY-PAYOFF-DESIGN-001 — payoff konflik daftar (FIC-R)
+
+- **B40:** tiga versi diuji melalui MSG-009, pengamatan/catatan Jatmika atas EV-09, pembanding EV-10, dan CL-13/EV-07. Kesimpulan hanya bahwa variasi tekstual dan riwayat versi perlu dipisahkan; bukan penetapan satu versi asli atau bukti pembacaan lisan.
+- **B51:** identitas alias diuji setelah S-03 dapat dibandingkan dengan CL-23/CL-26 dan sumber independen CL-28. Identifikasi hanya sah bila tiga jalur konvergen; bila CL-28 tidak independen, status identitas tetap provisional.
+- **Pagar:** INF-05 bukan MSG-009; Mbah bukan saksi B40. Bukti daftar tertulis tidak membuktikan apakah nama dibacakan. Tidak ada tuduhan kepada Ki sebelum bukti/pengakuan dengan ruang lingkup jelas di B52. Semua detail payoff adalah FIC-R.
+

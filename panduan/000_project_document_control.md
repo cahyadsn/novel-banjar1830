@@ -983,3 +983,23 @@ Rujukan: `000_b22_witness_proposition_resolution_002.md`. Addendum ini menyupers
 - Lokasi tidak diberi nama/toponim/alamat/koordinat; bukan rumah Mbah, LOC-B21-01, atau WELL-B20-01. Tanggal, jam, durasi, rute, dan moda tetap OPEN.
 - INF-05 tetap oral; tidak ada MSG/EV/custody/rekaman/transkrip baru. Isi faktual WIT-B22-01–03 tetap OPEN.
 - Dokumen keputusan: `000_b22_access_decision_002.md`; regression audit: `000_regression_audit_b22_access_decision_002.md`.
+
+## B22-TESTIMONY-CONTENT-DECISION-001 — kontrol perubahan
+
+**Status:** `APPLIED — AUTHORIAL FIC-R CONTENT LOCKED / B22 NOT CERTIFIED`.
+
+- Substansi WIT-B22-01–03 ditetapkan sebagai konflik antara daftar tertulis yang tampak dibacakan utuh dan ingatan Mbah tentang jeda serta satu nama tertulis yang tidak terdengar dibacakan.
+- Detail uji silang adalah beda `tercantum` vs `dibacakan`; identitas nama dan sebabnya tetap tidak diketahui.
+- Seluruh isi baru berlabel keputusan pengarang FIC-R, bukan klaim sejarah. Tidak ada pelaku, tanggal, lokasi, riwayat saksi, artefak, Message ID, Evidence ID, atau Custody ID baru.
+- INF-05 tetap oral; MSG-005 tetap terpisah. CL-18/RH-08 tetap menunggu payoff silang Bab 40/51.
+- Dokumen patch: `000_b22_testimony_content_decision_001.md`. Regression audit: `000_regression_audit_b22_testimony_content_decision_001.md`.
+
+## B22-TESTIMONY-PAYOFF-DESIGN-001 — kontrol perubahan
+
+**Status:** `APPLIED — PAYOFF ARCHITECTURE LOCKED / AUTHENTICATION AND IDENTITY BOUNDED`.
+
+- Bab 40 menguji tiga versi melalui MSG-009, pengamatan Jatmika atas EV-09, EV-10 sebagai suspected fabrication, dan CL-13/EV-07. Tidak menetapkan versi asli/palsu atau memverifikasi pembacaan lisan.
+- Bab 51 menguji identitas alias melalui S-03, CL-23/CL-26, dan sumber independen CL-28. Identitas spesifik tetap conditional pada konvergensi; publikasi nama adalah keputusan etis terpisah.
+- INF-05 ≠ MSG-009; Mbah bukan saksi B40. EV-09 tetap missing; EV-10 bukan versi autentik ketiga. Tidak ada EV/MSG/CU baru.
+- B22-TESTIMONY-PAYOFF-DESIGN-001: `000_b22_testimony_payoff_design_001.md`; regression: `000_regression_audit_b22_testimony_payoff_design_001.md`.
+

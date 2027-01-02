@@ -331,15 +331,15 @@ Salin template ini untuk setiap adegan yang akan ditulis. Jangan mengisi tanggal
 
 - **Fungsi dramatik:** Konflik antara ingatan dan arsip.
 - **POV kerja:** Jatmika (PROVISIONAL; konfirmasi dengan kebutuhan informasi dan POV knowledge ledger).
-- **Rangkaian adegan inti:** Mbah menyatakan ada ketidakselarasan antara ingatannya dan catatan; detail faktual yang dibandingkan belum ditetapkan.
-- **Kontinuitas kritis:** Catat sumber ingatan, usia saat peristiwa, waktu cerita direkam, kepentingan, dan bagian yang mungkin keliru.
+- **Rangkaian adegan inti (keputusan pengarang FIC-R):** versi catatan yang diakses Jatmika menyajikan daftar saksi seolah dibacakan utuh; Mbah mengingat jeda dan setidaknya satu nama tertulis yang tidak terdengar dibacakan. Ia tidak dapat menyebut nama atau sebab jeda.
+- **Kontinuitas kritis:** pisahkan klaim FIC-R dari fakta sejarah; catat sumber ingatan dan batas klaim. Jangan menambahkan usia saat peristiwa, tanggal, tempat, nama, pelaku, atau alasan yang belum ditetapkan.
 - **Dependensi:** bab sebelumnya dan register yang relevan; pastikan sebab-akibat tidak melompati kejadian.
 - **Exit beat:** tetapkan perubahan/pertanyaan/ancaman yang secara kausal mendorong bab berikutnya; jangan memakai cliffhanger dekoratif.
-- **Status:** `PROVISIONAL`.
+- **Status:** `SUPERSEDED BY B22-TESTIMONY-CONTENT-DECISION-001`.
 
 #### B22 — Kesaksian Mbah Kertawana
 
-**Status:** `ACCESS STAGING DECIDED — FIC-R / TESTIMONY CONTENT HELD P0`  
+**Status:** `ACCESS AND TESTIMONY CONTENT DECIDED — FIC-R / PAYOFF AND CERTIFICATION OPEN`  
 **POV:** Jatmika terbatas. Informasi Mbah hanya masuk sebagai ucapan yang didengar Jatmika; narasi tidak boleh menyatakan isi ingatan sebagai fakta objektif.  
 **Lokasi pertemuan:** keputusan staging kreatif `FIC-R`: ruang terbuka bersama yang netral di lingkungan permukiman, bukan rumah Mbah, bukan LOC-B21-01, dan bukan WELL-B20-01. Tidak diberi nama/toponim, pemilik, alamat, atau koordinat; tidak menjadi klaim geografi/sejarah.  
 **Waktu:** sesudah B21 dalam urutan bab; tanggal, jam, dan durasi kalender tetap `OPEN`.  
@@ -2590,7 +2590,7 @@ B21 kini memiliki titik awal, titik akhir fiktif, moda, rentang jarak, durasi, d
 
 ### B22 — Kesaksian Mbah Kertawana
 
-**Status:** `ACCESS STAGING DECIDED — FIC-R / TESTIMONY CONTENT HELD P0`  
+**Status:** `ACCESS AND TESTIMONY CONTENT DECIDED — FIC-R / PAYOFF AND CERTIFICATION OPEN`  
 **POV:** Jatmika terbatas. Informasi Mbah hanya masuk sebagai ucapan yang didengar Jatmika; narasi tidak boleh menyatakan isi ingatan sebagai fakta objektif.  
 **Lokasi pertemuan:** keputusan staging kreatif `FIC-R`: ruang terbuka bersama yang netral di lingkungan permukiman, bukan rumah Mbah, bukan LOC-B21-01, dan bukan WELL-B20-01. Tidak diberi nama/toponim, pemilik, alamat, atau koordinat; tidak menjadi klaim geografi/sejarah.  
 **Waktu:** sesudah B21 dalam urutan bab; tanggal, jam, dan durasi kalender tetap `OPEN`.  
@@ -2602,7 +2602,7 @@ B21 kini memiliki titik awal, titik akhir fiktif, moda, rentang jarak, durasi, d
 
 - **Fungsi dramatik:** memastikan siapa yang berbicara, bagaimana Jatmika memperoleh kesempatan mendengar, dan batas apa yang diakui saksi sebelum substansi kesaksian disampaikan.
 - **Beat:** Jatmika mengonfirmasi identitas panggilan saksi tanpa mengungkap identitas saksi tersamarkan lain; menanyakan apakah Mbah mengalami sendiri atau mendengar dari orang lain; meminta Mbah membedakan ingatan langsung, cerita yang diterima, dan tafsir belakangan.
-- **Batas staging:** jangan menambahkan rumah, dusun, pemilik tempat, pengantar, hubungan keluarga, janji, atau alasan perlindungan sebagai fakta. Lokasi/akses P0 tetap terbuka.
+- **Batas staging:** mekanisme akses mengikuti B22-ACCESS-DECISION-002; substansi kesaksian mengikuti keputusan FIC-R pada B22-TESTIMONY-CONTENT-DECISION-001.
 - **POV:** Jatmika hanya mengetahui jawaban yang benar-benar diucapkan dan perilaku yang diamati.
 - **Custody:** tidak ada objek baru yang diserahkan atau diterima. EV-11 tetap pada Jatmika kecuali ada adegan transfer terpisah yang belum diputuskan.
 - **Exit:** saksi menyatakan batas ingatan dan kategori sumber sebelum memberi detail yang dapat diuji.
@@ -2610,16 +2610,16 @@ B21 kini memiliki titik awal, titik akhir fiktif, moda, rentang jarak, durasi, d
 #### B22-S02 — Kesaksian yang Berbeda dari Arsip
 
 - **Fungsi dramatik:** menghadirkan konflik antara ingatan lisan dan catatan tanpa memenangkan salah satunya.
-- **Beat:** Mbah menyampaikan satu atau lebih detail yang berbeda dari arsip, tetapi setiap proposisi spesifik harus ditetapkan melalui patch isi kesaksian sebelum drafting final. Dalam versi kartu ini, substansi proposisi masih `OPEN / P0`; jangan mengarang nama, tanggal, tempat, tindakan, urutan, atau pelaku.
+- **Beat (keputusan pengarang FIC-R):** versi catatan yang diakses Jatmika menyajikan daftar saksi seolah dibacakan utuh dalam satu rangkaian. Mbah mengingat ada jeda/terhentinya pembacaan dan setidaknya satu nama yang tercantum dalam daftar tertulis tidak terdengar dibacakan. Ia tidak dapat menyebut nama itu atau menjelaskan sebab jeda.
 - **Setiap proposisi kelak wajib dicatat sebagai:** (a) apa yang Mbah klaim; (b) apakah ia melihat/mengalami sendiri; (c) jarak waktu peristiwa ke ingatan; (d) apakah detail diterima dari orang lain; (e) kondisi pengamatan; (f) tingkat keyakinan; (g) bukti silang yang mungkin menguatkan/menyangkal.
-- **Bahasa narasi:** “Mbah mengatakan/mengingat…” bukan “peristiwa itu terjadi…”.
+- **Bahasa narasi:** “Mbah mengatakan/mengingat…” bukan “peristiwa itu terjadi…”. Substansi ini adalah FIC-R, bukan fakta sejarah.
 - **POV:** Jatmika dapat mengetahui bahwa kesaksian berbeda dari catatan; ia belum dapat menyimpulkan arsip salah, Mbah berbohong, atau ada konspirasi.
 - **Exit:** satu detail yang dapat diuji menjadi pertanyaan lanjutan; bukan jawaban final.
 
 #### B22-S03 — Uji Reliabilitas dan Konsekuensi
 
 - **Fungsi dramatik:** menilai bobot kesaksian dan menanam konsekuensi kebocoran informasi tanpa mencampur kedua jalur.
-- **Beat:** Jatmika mengulang secara netral proposisi yang ia dengar, menanyakan batas ingatan, dan membedakan ketidakpastian dari kontradiksi. Sekar dapat membantu menjaga percakapan tetap terarah hanya jika kehadirannya dan aksesnya dikunci; status hadir Sekar pada B22 masih perlu dikonfirmasi.
+- **Beat:** Jatmika mengulang secara netral proposisi yang ia dengar, menguji beda antara nama yang tercantum dan nama yang dibacakan, lalu menanyakan apakah Mbah dapat menyebut nama atau sebab jeda. Jawaban terbatas: tidak. Sekar tidak hadir dalam percakapan menurut B22-ACCESS-DECISION-002.
 - **Reliabilitas:** ingatan parsial, jarak waktu, pengaruh cerita orang lain, kondisi pengamatan, dan konsistensi internal harus ditampilkan. Tidak ada penilaian bahwa Mbah sengaja berbohong tanpa bukti.
 - **Pasca-pertemuan:** setelah pertemuan B22, Bagus terpisah sebentar untuk mengambil air dan diancam laki-laki tak dikenal; ia membocorkan secara lisan rencana kelompok berangkat pagi berikutnya ke selatan menuju kawasan Banjarwatulembu. Ini adalah rantai MSG-005, bukan bagian dari kesaksian Mbah dan bukan bukti Mbah mengetahui rute yang dibocorkan.
 - **Batas urutan:** ancaman/kebocoran terjadi setelah pertemuan, bukan sebelum atau selama kesaksian. Lokasi mengambil air, jarak dari tempat pertemuan, jam, dan rute lanjutan masih OPEN.
@@ -2629,9 +2629,9 @@ B21 kini memiliki titik awal, titik akhir fiktif, moda, rentang jarak, durasi, d
 
 | ID kerja | Proposisi | Dasar Mbah | Status |
 |---|---|---|---|
-| WIT-B22-01 | Detail yang berbeda dari arsip — isi belum ditetapkan | SRC-MEM atau SRC-HEARSAY harus dipilih | OPEN / P0 |
-| WIT-B22-02 | Detail pendukung/kontradiktif kedua — belum ditetapkan | Belum diketahui | OPEN |
-| WIT-B22-03 | Penjelasan Mbah tentang batas ingatan — kata-kata persis belum ditetapkan | Refleksi pribadi saat wawancara | OPEN |
+| WIT-B22-01 | Catatan memberi kesan daftar dibacakan utuh; Mbah mengingat jeda dan satu nama tertulis yang tidak terdengar dibacakan | SRC-MEM — keputusan pengarang FIC-R | LOCKED — FIC-R |
+| WIT-B22-02 | Perbedaan antara nama yang tercantum dan nama yang benar-benar dibacakan menjadi pertanyaan uji silang | SRC-MEM untuk apa yang didengar; sebab SRC-UNCERTAIN | LOCKED — TESTABLE DETAIL / RESULT OPEN |
+| WIT-B22-03 | Mbah tidak dapat menyebut nama yang tidak terdengar atau menjelaskan sebab jeda | SRC-RETRO — keputusan pengarang FIC-R | LOCKED — EPISTEMIC LIMIT |
 
 Tidak ada ID bukti baru yang dibuat. ID kerja di atas bukan Evidence ID atau Message ID.
 
@@ -2679,3 +2679,31 @@ Rujukan: `000_b22_witness_proposition_resolution_002.md`. Addendum ini menyupers
 - INF-05 tetap kesaksian lisan. Tidak dibuat MSG, EV, rekaman, transkrip, atau custody baru. WIT-B22-01–03 tetap hanya fungsi konflik, uji silang, dan batas epistemik; substansi faktual tetap OPEN.
 
 Rujukan: `000_b22_access_decision_002.md`.
+
+## B22-TESTIMONY-CONTENT-DECISION-001 — substansi konflik ingatan–arsip (FIC-R)
+
+**Status:** `APPLIED — AUTHORIAL FIC-R CONTENT LOCKED / NOT HISTORICAL CLAIM`.
+
+- **WIT-B22-01:** versi catatan yang diakses Jatmika menyajikan daftar saksi seolah dibacakan utuh dalam satu rangkaian. Mbah menyatakan ia mengingat jeda/terhentinya pembacaan dan setidaknya satu nama yang tercantum pada daftar tertulis tidak terdengar dibacakan.
+- **WIT-B22-02:** pertanyaan uji silang adalah perbedaan antara nama yang `tercantum` dan nama yang benar-benar `dibacakan`. Mbah tidak dapat menyebut nama yang tidak terdengar; Jatmika tidak boleh menyimpulkan penghapusan sengaja atau pemalsuan.
+- **WIT-B22-03:** Mbah mengingat jeda dan batas pendengarannya, tetapi tidak mengingat nama maupun sebabnya. Tidak ada penjelasan medis, psikologis, atau biografis.
+- Ketiga proposisi merupakan keputusan pengarang untuk dunia fiksi (`FIC-R`), bukan fakta sejarah atau klaim tentang saksi nyata. `SRC-MEM` dipakai untuk apa yang Mbah dengar dalam dunia fiksi; `SRC-RETRO` hanya untuk refleksi batas ingatannya.
+- Catatan pembanding tetap versi yang telah diakses Jatmika; tidak dibuat Evidence ID, artefak, transkrip, atau custody baru. `INF-05` tetap oral.
+- B22-S02 menampilkan konflik; B22-S03 menguji batas klaim. Identitas nama, sebab jeda, pembaca, pelaku, tanggal, tempat, dan hasil verifikasi tetap OPEN.
+- Rujuk `000_b22_testimony_content_decision_001.md` dan regression audit terkait. B22 belum tersertifikasi.
+
+## B22-TESTIMONY-PAYOFF-DESIGN-001 — sinkronisasi B40 dan B51 (FIC-R)
+
+**Status:** `PAYOFF ARCHITECTURE LOCKED / SCENE CARDS STILL PROVISIONAL`.
+
+### B40 — Saksi Terakhir
+- **B40-S01:** saksi `MSG-009` adalah sumber terpisah dari Mbah/INF-05. Identitas, akses, dan waktu pengamatan saksi tetap mengikuti Message Ledger; ia hanya boleh menyatakan versi yang benar-benar pernah dilihat/dipegang.
+- **B40-S02:** uji silang memakai tiga jalur: (a) catatan pribadi Jatmika dari pengamatan EV-09 di B17, (b) pembanding EV-10 dengan takik/koreksi margin/urutan alias yang berbeda, dan (c) klaim tiga versi dari MSG-009 dibandingkan dengan CL-13/EV-07 dan DOC-THREE-VERSIONS. Catatan pribadi bukan autentikasi mandiri; EV-10 bukan versi ketiga yang autentik.
+- **B40-S03:** hasilnya hanya bahwa variasi versi perlu dipertahankan dan diuji melalui S-03. Tidak ada keputusan versi asli/palsu, pembuat, motif, atau bukti langsung tentang pembacaan lisan Mbah. Exit B41 tetap krisis, bukan payoff identitas.
+
+### B51 — Nama yang Sebenarnya
+- **B51-S01:** setelah integrasi B50, S-03 menyediakan kunci alias dan jejak perubahan/pemindahan bentuk nama sebagai keputusan pengarang FIC-R.
+- **B51-S02:** identitas alias hanya boleh diputuskan melalui konvergensi kunci S-03, variasi nama CL-23/CL-26, dan jalur independen CL-28. Jika CL-28 mengulang isi dokumen atau asal pengetahuannya tidak jelas, jangan hitung sebagai penguat independen.
+- **B51-S03:** identifikasi alias tidak membuktikan nama tersebut pernah/tidak pernah dibacakan. Publikasi nama tetap keputusan etis terpisah.
+- **Batas:** tidak ada EV/MSG/CU baru; EV-09 tetap missing; EV-10 tetap suspected fabrication; INF-05 tetap oral; identitas spesifik dan autentikasi penuh tetap conditional/open.
+

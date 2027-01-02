@@ -583,3 +583,21 @@ Mulai patch ini, keputusan kanonis yang lebih baru untuk WIT-B22-01–03 adalah:
 Keputusan ini membatasi isi, bukan mengisi detail yang tidak tersedia. Gunakan `SRC-UNCERTAIN` pada tingkat indeks sampai sumber setiap klaim benar-benar dinyatakan; jangan menyimpulkan `SRC-MEM` dari kata “mengingat”. Jatmika tetap satu-satunya pendengar terkonfirmasi. INF-05 tetap kesaksian lisan; tidak ada MSG/EV/custody baru. CL-18/RH-08 tetap planted, bukan resolved secara faktual. B22 tetap belum tersertifikasi.
 
 Rujukan: `000_b22_witness_proposition_resolution_002.md`. Addendum ini menyupersesi rumusan kerja lama yang menggambarkan WIT-B22-01/02/03 tanpa batas fungsi di atas.
+
+## B22-TESTIMONY-CONTENT-DECISION-001 — spesifikasi CL-18 / RH-08 (FIC-R)
+
+**Status:** `CONTENT LOCKED AS AUTHORIAL FIC-R / PAYOFF NOT RESOLVED`.
+
+- Konflik spesifik: versi catatan memberi kesan daftar saksi dibacakan utuh; Mbah mengingat jeda dan setidaknya satu nama yang tercantum tidak terdengar dibacakan.
+- Detail yang dapat diuji: beda antara nama yang tercantum dalam catatan dan nama yang benar-benar dibacakan secara lisan.
+- Mbah tidak dapat menyebut nama yang tidak terdengar dan tidak mengetahui sebab jeda. Tidak ada tuduhan penghapusan sengaja atau identifikasi pelaku.
+- Ini keputusan pengarang untuk dunia fiksi (`FIC-R`), bukan klaim sejarah. `SRC-MEM` berlaku pada apa yang Mbah dengar; `SRC-RETRO` hanya pada refleksi keterbatasan ingatannya.
+- CL-18/RH-08 tetap `PLANTED / PAYOFF TEST REQUIRED`; pembandingan Bab 40/51 harus menguji versi catatan dan sumber independen yang telah ada. Jangan menciptakan bukti baru hanya untuk membenarkan kesaksian.
+
+## B22-TESTIMONY-PAYOFF-DESIGN-001 — pembatasan payoff CL-18 / RH-08 / CL-34 / CL-44
+
+- **CL-18/RH-08:** kesaksian Mbah diuji, tetapi klaim tentang nama yang tidak terdengar dibacakan tidak memperoleh verifikasi independen hanya dari tiga versi tertulis. Status `PAYOFF-BOUNDED / ORAL-READING CLAIM NOT INDEPENDENTLY VERIFIED`.
+- **CL-34:** MSG-009 dan perbandingan CL-13/EV-07, catatan B17 tentang EV-09, serta EV-10 menguji keberadaan/variasi versi. EV-09 tetap missing; EV-10 tetap suspected fabrication; tidak ada versi yang otomatis asli. Status `THREE-VERSION CLAIM CROSS-CHECKED / AUTHENTICATION PARTIAL`.
+- **CL-44:** identitas alias Bab 51 memerlukan konvergensi S-03 + CL-23/CL-26 + sumber independen CL-28. Bila CL-28 tidak independen atau provenance kunci S-03 belum memadai, identitas tetap provisional. Pengungkapan identitas tidak mewajibkan publikasi nama.
+- **Relasi:** INF-05 dan MSG-009 adalah dua sumber berbeda; saksi B40 bukan Mbah. Tidak ada EV/MSG/CU baru.
+

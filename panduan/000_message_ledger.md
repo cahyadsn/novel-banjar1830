@@ -766,3 +766,15 @@ Bagus mengakui bahwa ia secara lisan memberi tahu penghubung tak dikenal tentang
 ## B22-WITNESS-PROPOSITION-RESOLUTION-002 — batas informasi dan pengetahuan
 
 WIT-B22-01 dikunci hanya sebagai fungsi konflik ingatan–catatan; WIT-B22-02 hanya sebagai fungsi pertanyaan uji silang; WIT-B22-03 hanya sebagai fungsi batas epistemik karena ingatan Mbah parsial. Isi klaim, detail pembanding, sumber faktual per klaim, kutipan, alasan/cakupan keterbatasan ingatan, dan hasil uji silang tetap OPEN. Jangan menyimpulkan SRC-MEM hanya dari label “mengingat”; gunakan SRC-UNCERTAIN sampai sumber dinyatakan. INF-05 tetap kesaksian lisan tanpa MSG atau artefak baru. Tidak ada perubahan tanggal, lokasi, akses, usia, riwayat, atau custody. Rujuk `000_b22_witness_proposition_resolution_002.md`; B22 tetap belum tersertifikasi.
+
+## B22-TESTIMONY-CONTENT-DECISION-001 — klarifikasi INF-05
+
+`INF-05` tetap satu kesaksian lisan Mbah Kertawana. Isi kreatif yang kini ditetapkan untuk WIT-B22-01–03 adalah keputusan pengarang FIC-R: Mbah mengingat jeda pembacaan daftar dan satu nama tertulis yang tidak terdengar dibacakan; ia tidak dapat menyebut nama atau sebabnya. Ini bukan pesan fisik, rekaman, transkrip, atau Message ID baru. `MSG-005` tetap terpisah dan pasca-pertemuan.
+
+## B22-TESTIMONY-PAYOFF-DESIGN-001 — batas MSG-009 dan INF-05
+
+- `MSG-009` tetap kesaksian saksi Bab 40 tentang tiga versi catatan; identitas, akses, waktu pengamatan, dan penerima langsung tetap mengikuti gap yang tercatat pada entri MSG-009.
+- `MSG-009` bukan INF-05 dan pembicaranya tidak boleh diasumsikan Mbah Kertawana. Saksi MSG-009 tidak otomatis mengetahui jeda pembacaan yang disampaikan Mbah.
+- Pembandingan B40 memakai catatan pengamatan Jatmika atas EV-09, EV-10 sebagai suspected fabrication, dan CL-13/EV-07; tidak menciptakan pesan baru atau memperluas isi MSG-009.
+- INF-05 tetap satu kesaksian lisan; tidak ada Message ID baru.
+

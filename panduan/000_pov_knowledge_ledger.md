@@ -710,3 +710,21 @@ Rujukan: `000_b22_witness_proposition_resolution_002.md`. Addendum ini menyupers
 - **Orang lain:** tidak ada pendengar tambahan yang ditetapkan. Kehadiran orang di sekitar ruang bersama tidak berarti mereka mendengar atau memahami percakapan.
 
 Keputusan mekanisme pertemuan dan alasan situasional Mbah adalah staging kreatif FIC-R, bukan kesaksian Mbah tentang riwayatnya dan bukan fakta sejarah. INF-05 tetap oral; tidak ada MSG/EV/custody/rekaman/transkrip baru.
+
+## B22-TESTIMONY-CONTENT-DECISION-001 — batas pengetahuan proposisi (FIC-R)
+
+- **Mbah:** dalam keputusan fiksi, ia mengingat jeda pembacaan dan tidak mendengar satu nama yang kemudian tercantum dalam versi catatan. Ia tidak mengetahui nama yang dimaksud, alasan jeda, pembuat versi catatan, atau motif siapa pun.
+- **Jatmika:** setelah mendengar INF-05, ia mengetahui bahwa Mbah mengklaim adanya jeda dan perbedaan antara nama tertulis dengan nama yang dibacakan. Ia belum mengetahui nama, sebab, pelaku, atau apakah catatan keliru.
+- **Sekar/Bagus:** tidak hadir dan tidak memperoleh INF-05. Tidak ada pengetahuan baru bagi keduanya.
+- **Klasifikasi:** `SRC-MEM` untuk apa yang Mbah klaim ia dengar; `SRC-RETRO` untuk pengakuan batas ingatan; sebab perbedaan `SRC-UNCERTAIN`.
+- Semua substansi ini diberi label keputusan pengarang `FIC-R`, bukan fakta sejarah. INF-05 tetap oral; tidak ada EV/MSG/custody baru.
+
+## B22-TESTIMONY-PAYOFF-DESIGN-001 — batas pengetahuan Bab 40 dan 51
+
+- **Jatmika B40:** mengetahui klaim saksi MSG-009 dan perbedaan yang benar-benar ia bandingkan pada catatan/versi yang diakses. Ia tidak mengetahui bahwa Mbah benar tentang pembacaan lisan; ia hanya memiliki INF-05 sebagai klaim saksi.
+- **Jatmika B51:** mengetahui identitas alias hanya setelah kunci S-03, CL-23/CL-26, dan sumber CL-28 diperiksa. Tingkat kepastian mengikuti independensi dan kecocokan sumber.
+- **Sekar:** hanya mengetahui bahan yang diperlihatkan/dibandingkan ketika ia hadir; tidak mendapat INF-05 secara otomatis.
+- **Mbah:** tidak mengetahui hasil Bab 40/51 tanpa penyampaian eksplisit kemudian.
+- **Saksi MSG-009:** tidak otomatis mengetahui INF-05, EV-09 secara penuh, S-03, atau identitas alias.
+- **Ki:** tidak otomatis mengetahui hasil identifikasi; pengakuan B52 tetap klaim terbatas pada hal yang diucapkannya.
+
