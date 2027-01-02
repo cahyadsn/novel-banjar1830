@@ -34,7 +34,7 @@ Pada 1833, **Raden Jatmika** kembali ke kawasan Banjarmangu setelah menerima kab
 Repositori terdiri dari dua direktori utama:
 
 - **`panduan/`** — Dokumen induk, riset sejarah, register/ledger kanonis, matriks karakter, matriks kartu adegan, dan dokumen audit utama (17 file).
-- **`docs/`** — Patch kanonis, resolusi temuan kritis (P0), uji kelayakan rute/waktu, ekspansi Scene Card, dan laporan *regression/certification audit* (45 file).
+- **`docs/`** — Patch kanonis, resolusi temuan kritis (P0), uji kelayakan rute/waktu, ekspansi Scene Card, dan laporan *regression/certification audit* (46 file).
 
 ### 1. Dokumen Induk & Kendali (`panduan/`)
 
@@ -104,6 +104,7 @@ Repositori terdiri dari dua direktori utama:
 - [000_regression_audit_scene_card_expansion_004_certification_006.md](docs/000_regression_audit_scene_card_expansion_004_certification_006.md)
 - [000_regression_audit_scene_card_expansion_005_certification_007.md](docs/000_regression_audit_scene_card_expansion_005_certification_007.md)
 - [000_regression_audit_b22_witness_proposition_resolution_002.md](docs/000_regression_audit_b22_witness_proposition_resolution_002.md)
+- [000_regression_audit_b22_scene_integration_003.md](docs/000_regression_audit_b22_scene_integration_003.md)
 - [000_scene_certification_audit_001.md](docs/000_scene_certification_audit_001.md)
 - [000_scene_certification_audit_002.md](docs/000_scene_certification_audit_002.md)
 - [000_scene_certification_audit_003.md](docs/000_scene_certification_audit_003.md)
@@ -202,6 +203,18 @@ flowchart TD
 ## Change Log
 
 Riwayat perubahan di bawah ini disusun berdasarkan catatan commit Git repositori (urut dari terbaru ke terawal).
+
+### 2027-01-02 — `70a918f` — B22-SCENE-INTEGRATION-003
+**Perubahan:** `+100 / -25` baris pada 4 file.
+- **Ditambahkan (`docs/`):**
+  - `docs/000_regression_audit_b22_scene_integration_003.md` (`+52` baris) — Laporan *regression audit* integrasi adegan Bab 22 (B22).
+- **Diperbarui (`panduan/`):**
+  - `panduan/000_scene_card_matrix.md` (`+53 / -25` baris)
+  - `panduan/000_project_document_control.md` (`+11` baris)
+  - `panduan/000_master_plot.md` (`+9` baris)
+
+### 2027-01-02 — `5bc3a88` — Update README.md (B22-WITNESS-SOURCE & PROPOSITION RESOLUTION)
+- Memperbarui dokumentasi repositori dan Change Log hingga `B22-WITNESS-PROPOSITION-RESOLUTION-002`.
 
 ### 2027-01-02 — `787131f` — B22-WITNESS-PROPOSITION-RESOLUTION-002
 **Perubahan:** `+106` baris pada 9 file.
