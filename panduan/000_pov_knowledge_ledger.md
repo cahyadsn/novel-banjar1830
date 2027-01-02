@@ -659,3 +659,11 @@ Detail akses, sumber, dan batas inferensi mengikuti matriks tokoh pada TEMPORAL-
 - Sekar menyaksikan recovery, tetapi tidak membaca fragmen. Patch ini tidak menetapkan bahwa Jatmika membacakan isi kepada Sekar; karena itu Sekar tidak memperoleh pengetahuan isi dari B20.
 - Bagus tidak hadir dan tidak memperoleh pengetahuan baru.
 - EV-06 tetap catatan terpisah; kemiripan tema tidak menjadi bukti sumber atau penulis yang sama.
+
+
+## POV-ADDENDUM — B16 CL-14 seed / B20 recall
+
+
+- **Jatmika, B16:** melihat torehan pendek sekunder pada tanda pohon tua dan arah visualnya ke jalur menurun/sumber air lama. Pengetahuannya hanya berupa kemungkinan penanda lokasi; ia belum tahu itu sumur atau tempat penyimpanan.
+- **Jatmika, B20-S01:** mengingat tanda tersebut dan menguji jalur bersama Sekar. Ia boleh menyimpulkan jalur mencapai sumur yang ia periksa, tetapi tidak boleh menyimpulkan siapa yang membuat tanda atau menaruh EV-11.
+- **Sekar, B20:** mengetahui jalur dan penemuan melalui kehadiran/observasi langsung; tidak membaca fragmen. Isi EV-11 tetap hanya diketahui Jatmika kecuali ada adegan pembacaan lisan yang disahkan terpisah.

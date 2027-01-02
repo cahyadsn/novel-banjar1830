@@ -673,3 +673,12 @@ B23: Bagus membocorkan secara lisan rencana kelompok meninggalkan lokasi Mbah Ke
 - Tidak ada clue pra-B20 yang dalam dokumen pemilik saat ini secara spesifik membuktikan arah ke `WELL-B20-01`; sumber lead B20-S01 tetap P0/OPEN. CL-10/CL-12 tidak boleh diperluas menjadi petunjuk sumur tanpa keputusan baru.
 - EV-11 memberikan satu gugus kata fiktif terbatas: `“… watu cacah ing punggung tanah …”` (“… batu penanda hitungan di punggung tanah/rusuk lereng …”). Ini menggeser pertanyaan dari “harta tersembunyi” menuju kemungkinan catatan batas/tanah dan penanda batu di bentang tinggi.
 - B21 dapat bergerak sebagai pencarian pembanding pada kawasan tinggi, bukan perjalanan ke koordinat/nama tempat yang sudah terbaca. Rute fisik tetap bergantung pada Route Ledger.
+
+
+## B20-LEAD-SOURCE-DECISION-003 / B21-ROUTE-RESOLUTION-001
+
+
+- Sumber lead ke sumur diputuskan sebagai seed visual FIC-R yang ditanam di B16 melalui perluasan CL-14: torehan pendek sekunder pada tanda pohon tua menghadap jalur menurun ke sumber air lama di kaki lereng.
+- B20 menguji ulang petunjuk tersebut; ia tidak berasal dari EV-06, CL-10, CL-12, EV-09, atau EV-10.
+- Isi EV-11 tetap terbatas pada `“… watu cacah ing punggung tanah …”`.
+- B21 hanya memiliki handoff investigatif. Route Ledger menahan rute fisik karena titik awal/akhir, moda, jarak, durasi, medan, dan jangkar waktu belum tersedia.

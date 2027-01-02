@@ -864,3 +864,16 @@ Dokumen pemilik yang dipropagasi: `000_evidance_register.md`, `000_custody_ledge
 - Dokumen patch: `000_b20_lead_resolution_002_content_resolution_001.md`.
 
 - Regression audit: `000_regression_audit_b20_lead_content_resolution_001.md` — `PASS WITH P0 OPEN`; B20 not certified.
+
+
+## B20-LEAD-SOURCE-DECISION-003 / B21-ROUTE-RESOLUTION-001
+
+
+**Status:** `LEAD DECIDED — FIC-R SEED IN B16; B21 ROUTE NOT CERTIFIED`.
+
+- CL-14 diperluas dengan torehan sekunder pada tanda pohon tua B16 yang menghadap jalur menurun ke sumber air lama di kaki lereng. Jatmika hanya mencatat kemungkinan penanda lokasi; B20 mengujinya bersama Sekar.
+- G20-01 sumber lead sumur ditutup sebagai keputusan editorial FIC-R, bukan temuan sejarah atau autentikasi provenance EV-11.
+- EV-06 bukan peta; CL-12→EV-06 tetap invalid. EV-09/CU-013 tetap MISSING; EV-10/CU-014 tetap terpisah; EV-11/CU-015 dan custody-nya tidak berubah.
+- B21-ROUTE-RESOLUTION-001 selesai fail-closed: tidak ada RT-ID atau parameter perjalanan karena titik awal/akhir, moda, jarak, durasi, medan, dan jangkar waktu belum tersedia.
+- B20 boleh maju ke audit sertifikasi staging/POV/custody dengan label FIC-R seed; audit tidak boleh mengesahkan provenance pra-penemuan EV-11.
+- B21 belum route-certified dan tidak boleh menyebut Mbah Kertawana sebagai tujuan perjalanan tanpa dasar terpisah.

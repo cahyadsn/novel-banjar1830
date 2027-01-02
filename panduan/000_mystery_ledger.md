@@ -552,3 +552,14 @@ Status misteri: tindakan dan mekanisme minimum B11/B19/B23 terkunci; identitas p
 - Tidak ditemukan sumber lead pra-B20 yang cukup spesifik untuk mengarahkan kelompok ke `WELL-B20-01`. Relasi CL-17→CL-12 adalah relasi clue tingkat misteri, bukan bukti lead ke sumur. G20-01 tetap OPEN/P0.
 - Isi kerja EV-11 yang terbaca Jatmika: `“… watu cacah ing punggung tanah …”` (FIC-R; terjemahan kerja: “… batu penanda hitungan di punggung tanah/rusuk lereng …”). Ini mendukung hipotesis catatan batas/tanah dan pertanyaan menuju bentang tinggi; bukan identifikasi S-01, penulis, tempat, atau rute.
 - Payoff CL-17 pada B45/B50 tetap memerlukan pembanding independen; fragmen EV-11 tidak boleh menjadi bukti tunggal untuk menyatukan manuskrip.
+
+
+## B20-LEAD-SOURCE-DECISION-003 — CL-14 seed
+
+
+- CL-14 diperluas secara editorial melalui satu torehan pendek sekunder di bawah tanda utama pada pohon tua B16; arah visualnya menghadap jalur menurun menuju sumber air lama di kaki lereng.
+- Jatmika hanya mencatat kemungkinan penanda lokasi pada B16. Ia belum mengetahui bahwa sumber air itu adalah sumur atau bahwa ada paket di sana.
+- Pada B20, ia menguji ulang penanda dan jalur tersebut bersama Sekar, lalu mencapai `WELL-B20-01`.
+- Detail ini `FIC-R / STAGING-REKONSTRUKSI`; bukan klaim tradisi lokal atau bukti siapa yang mengakses sumur.
+- CL-14 tidak berubah menjadi lambang keluarga. Tidak ada Evidence ID baru.
+- G20-01 `CLOSED — EDITORIAL FIC-R SEED`; provenance pra-penemuan EV-11 tetap UNKNOWN.

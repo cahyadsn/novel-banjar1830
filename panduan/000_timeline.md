@@ -458,3 +458,11 @@ MSG-002 hanya memiliki waktu penerimaan 2 Mei 08.30; MSG-001 hanya memiliki wakt
 - **B22→B23:** sesudah pertemuan Mbah Kertawana, Bagus terpisah sebentar untuk mengambil air. Seorang laki-laki tak dikenal mengancam akan mencederainya; Bagus secara lisan menyampaikan rencana kelompok berangkat pagi berikutnya ke arah selatan dan kembali ke kawasan Banjarwatulembu. Penghubung meneruskan informasi kepada pengamat di persimpangan jalur selatan. Pada B23, Jatmika/Sekar mengetahui rute bocor tetapi tidak mengetahui Bagus sebagai sumber. B46 tetap titik pengakuan.
 - `TL-G09` ditutup untuk urutan kausal dan sumber informasi Bagus. Tanggal kalender, jam tepat, lintasan, jarak, moda, dan ETA B23 tidak ditetapkan oleh patch ini; jangan mengklaim route feasibility.
 
+
+
+## TIMELINE-ADDENDUM — B16 lead seed / B21 route hold
+
+
+- **B16:** dalam pemeriksaan tanda pohon tua, Jatmika melihat torehan pendek sekunder yang menghadap jalur menurun ke sumber air lama di kaki lereng. Ia mencatatnya sebagai kemungkinan penanda lokasi; belum mengidentifikasi sumur atau isi yang mungkin tersimpan. `FIC-R`.
+- **B20:** Jatmika mengingat dan menguji petunjuk visual B16 bersama Sekar, lalu menemukan `WELL-B20-01`. Waktu penempatan paket EV-11 tetap UNKNOWN.
+- **B21:** perjalanan antartempat belum memiliki titik awal/akhir dan jangkar waktu. Hanya keputusan/persiapan mencari pembanding di bentang tinggi yang boleh ditulis sampai route resolution lanjutan.

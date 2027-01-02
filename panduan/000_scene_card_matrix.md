@@ -1728,9 +1728,9 @@ Kartu di bawah merupakan pemecahan individual tingkat kerja. Detail yang belum d
 - **B15-S03 — Membaca Sisa Kehadiran:** Amati jejak yang mungkin bertahan; bedakan observasi dari tafsir. Exit: kelompok menyadari pihak lain mungkin bergerak lebih dahulu. Status PROVISIONAL; route/custody OPEN.
 
 ### B16 — Tanda pada Pohon Tua
-- **B16-S01 — Meninjau Simbol:** Tanda yang sudah ditanam diperiksa kembali.
+- **B16-S01 — Meninjau Simbol:** Tanda yang sudah ditanam diperiksa kembali. Jatmika melihat satu torehan pendek sekunder di bawah tanda utama; arahnya menghadap jalur menurun ke sumber air lama di kaki lereng (`FIC-R`).
 - **B16-S02 — Membandingkan Konteks:** Jatmika menguji tafsir lambang keluarga terhadap kemungkinan penanda lokasi/kategori.
-- **B16-S03 — Koreksi Tafsir:** Kesimpulan baru tetap provisional sampai ada pembanding independen. Exit: pencarian diarahkan ke daftar saksi. Status PROVISIONAL.
+- **B16-S03 — Koreksi Tafsir:** Kesimpulan simbol sebagai penanda lokasi/kategori tetap provisional. Jatmika hanya mencatat kemungkinan bahwa torehan sekunder mengarah ke sumber air lama; ia belum mengidentifikasi sumur atau dugaan penyimpanan benda. Exit tetap pencarian daftar saksi. Status PROVISIONAL; detail lead FIC-R.
 
 ### B17 — Orang-Orang Tanpa Nama
 - **B17-S01 — Daftar Saksi:** Tetapkan artefak sebagai bagian fiksi; identitas dokumen dan custody mengikuti Evidence/Custody Ledger.
@@ -2250,3 +2250,26 @@ Semua detail tata ruang mikro yang tidak tercatat dalam ledger diberi label **`S
 ### B21 — Jejak Menuju Pegunungan
 - Handoff tematik dari gugus kata EV-11 dapat memotivasi pencarian penanda batu di bentang tinggi.
 - Tujuan, titik awal/akhir, rute, moda, jarak, durasi, dan kelayakan tetap OPEN. Jangan menganggap lokasi Mbah Kertawana sebagai tujuan tanpa dukungan terpisah.
+
+
+## B20-LEAD-SOURCE-DECISION-003 — integrasi seed CL-14
+
+### B16 — Tanda pada Pohon Tua
+- Tambahan staging FIC-R: torehan pendek sekunder di bawah tanda utama menghadap jalur menurun menuju sumber air lama di kaki lereng.
+- Jatmika mencatat kemungkinan penanda lokasi; ia tidak mengetahui identitas sumur, riwayat akses, atau keberadaan paket.
+- Tidak ada objek baru yang diambil dan tidak ada Evidence ID baru.
+
+### B20-S01 — Menelusuri Petunjuk ke Sumur
+- Sumber lead: ingatan Jatmika atas torehan sekunder CL-14 yang ditanam di B16.
+- Jatmika dan Sekar menguji jalur menurun tersebut; mereka mencapai sumur yang diberi lokator produksi `WELL-B20-01`.
+- Petunjuk ini tidak membuktikan akses pra-B20, pembuat tanda, waktu penempatan, atau provenance EV-11.
+- EV-09 tetap MISSING; EV-10 tidak menjadi sumber lead.
+
+### B20-S02/S03
+- EV-11/CU-015, CE-008, CA-009, pembaca tunggal Jatmika, dan batas isi fragmen tidak berubah.
+- Status B20: `LEAD SOURCE DECIDED — FIC-R`; provenance EV-11 tetap UNKNOWN.
+
+### B21 — Jejak Menuju Pegunungan
+- Handoff isi EV-11 hanya memotivasi pencarian pembanding penanda batu di bentang tinggi.
+- Tidak ada rute fisik yang disahkan. B21 hanya boleh menampilkan keputusan/persiapan pencarian sampai titik awal/akhir dan jangkar waktu tersedia.
+- Jangan menetapkan Mbah Kertawana sebagai tujuan perjalanan.
