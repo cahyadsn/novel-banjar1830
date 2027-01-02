@@ -951,3 +951,14 @@ Mulai patch ini, keputusan kanonis yang lebih baru untuk WIT-B22-01–03 adalah:
 Keputusan ini membatasi isi, bukan mengisi detail yang tidak tersedia. Gunakan `SRC-UNCERTAIN` pada tingkat indeks sampai sumber setiap klaim benar-benar dinyatakan; jangan menyimpulkan `SRC-MEM` dari kata “mengingat”. Jatmika tetap satu-satunya pendengar terkonfirmasi. INF-05 tetap kesaksian lisan; tidak ada MSG/EV/custody baru. CL-18/RH-08 tetap planted, bukan resolved secara faktual. B22 tetap belum tersertifikasi.
 
 Rujukan: `000_b22_witness_proposition_resolution_002.md`. Addendum ini menyupersesi rumusan kerja lama yang menggambarkan WIT-B22-01/02/03 tanpa batas fungsi di atas.
+
+
+## B22-SCENE-INTEGRATION-003 — integrasi beat wawancara
+
+- Scene Card Matrix B22-S01–S03 diselaraskan dengan fungsi WIT-B22-01–03 pada `B22-WITNESS-PROPOSITION-RESOLUTION-002`.
+- WIT-01 = fungsi konflik ingatan–catatan; WIT-02 = pertanyaan uji silang (tidak otomatis detail kedua); WIT-03 = pagar epistemik bahwa ingatan parsial.
+- Detail faktual, kutipan, sumber spesifik, konteks peristiwa, alasan/cakupan keterbatasan ingatan, dan hasil uji tetap OPEN.
+- POV: Jatmika satu-satunya pendengar terkonfirmasi; Sekar dan Bagus tidak diberi kehadiran/pengetahuan otomatis.
+- INF-05 tetap oral; tidak ada MSG/EV/custody baru. MSG-005 tetap pasca-pertemuan dan terpisah.
+- Regression audit: `000_regression_audit_b22_scene_integration_003.md`.
+- Status: `BEAT STRUCTURE ALIGNED / FACTUAL TESTIMONY OPEN / B22 CERTIFICATION WITHHELD`.

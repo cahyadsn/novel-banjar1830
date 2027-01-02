@@ -331,7 +331,7 @@ Salin template ini untuk setiap adegan yang akan ditulis. Jangan mengisi tanggal
 
 - **Fungsi dramatik:** Konflik antara ingatan dan arsip.
 - **POV kerja:** Jatmika (PROVISIONAL; konfirmasi dengan kebutuhan informasi dan POV knowledge ledger).
-- **Rangkaian adegan inti:** Saksi tua mengingat detail yang bertentangan dengan catatan tertulis.
+- **Rangkaian adegan inti:** Mbah menyatakan ada ketidakselarasan antara ingatannya dan catatan; detail faktual yang dibandingkan belum ditetapkan.
 - **Kontinuitas kritis:** Catat sumber ingatan, usia saat peristiwa, waktu cerita direkam, kepentingan, dan bagian yang mungkin keliru.
 - **Dependensi:** bab sebelumnya dan register yang relevan; pastikan sebab-akibat tidak melompati kejadian.
 - **Exit beat:** tetapkan perubahan/pertanyaan/ancaman yang secara kausal mendorong bab berikutnya; jangan memakai cliffhanger dekoratif.
@@ -348,40 +348,43 @@ Salin template ini untuk setiap adegan yang akan ditulis. Jangan mengisi tanggal
 
 #### B22-S01 — Membuka Pertemuan dan Menguji Akses
 
-- **Fungsi dramatik:** memastikan siapa yang berbicara, bagaimana Jatmika memperoleh kesempatan mendengar, dan batas apa yang diakui saksi sebelum substansi kesaksian disampaikan.
-- **Beat:** Jatmika mengonfirmasi identitas panggilan saksi tanpa mengungkap identitas saksi tersamarkan lain; menanyakan apakah Mbah mengalami sendiri atau mendengar dari orang lain; meminta Mbah membedakan ingatan langsung, cerita yang diterima, dan tafsir belakangan.
-- **Batas staging:** jangan menambahkan rumah, dusun, pemilik tempat, pengantar, hubungan keluarga, janji, atau alasan perlindungan sebagai fakta. Lokasi/akses P0 tetap terbuka.
-- **POV:** Jatmika hanya mengetahui jawaban yang benar-benar diucapkan dan perilaku yang diamati.
-- **Custody:** tidak ada objek baru yang diserahkan atau diterima. EV-11 tetap pada Jatmika kecuali ada adegan transfer terpisah yang belum diputuskan.
-- **Exit:** saksi menyatakan batas ingatan dan kategori sumber sebelum memberi detail yang dapat diuji.
+- **Fungsi dramatik:** menetapkan batas percakapan dan memeriksa sumber pengetahuan sebelum Jatmika memperlakukan ucapan Mbah sebagai petunjuk.
+- **Beat:** Jatmika membuka percakapan dan, bila jawaban tersedia, memilah setiap pernyataan Mbah ke dalam pengalaman pribadi (`SRC-MEM`), cerita yang diterima (`SRC-HEARSAY`), tafsir belakangan (`SRC-RETRO`), atau sumber yang belum dapat dipastikan (`SRC-UNCERTAIN`). Pertanyaan Jatmika tidak mengharuskan Mbah memiliki pengalaman langsung; jawaban yang tidak jelas tetap tidak diklasifikasikan.
+- **Batas staging:** jangan menambahkan rumah, dusun, pemilik tempat, pengantar, hubungan keluarga, janji, alasan perlindungan, atau jalur undangan sebagai fakta. Lokasi, waktu, pengatur pertemuan, dan akses tetap `OPEN/P0`.
+- **POV:** Jatmika hanya mengetahui jawaban yang benar-benar diucapkan dan perilaku yang diamati. Ia tidak boleh mengisi jawaban Mbah melalui narasi batin atau pengetahuan pengarang.
+- **Custody:** tidak ada objek baru yang diserahkan atau diterima. EV-11 tetap pada Jatmika.
+- **Exit:** percakapan memiliki pagar sumber dan keterbatasan; tidak diwajibkan menghasilkan riwayat peristiwa atau klaim langsung yang belum memiliki jangkar.
 
 #### B22-S02 — Kesaksian yang Berbeda dari Arsip
 
-- **Fungsi dramatik:** menghadirkan konflik antara ingatan lisan dan catatan tanpa memenangkan salah satunya.
-- **Beat:** Mbah menyampaikan satu atau lebih detail yang berbeda dari arsip, tetapi setiap proposisi spesifik harus ditetapkan melalui patch isi kesaksian sebelum drafting final. Dalam versi kartu ini, substansi proposisi masih `OPEN / P0`; jangan mengarang nama, tanggal, tempat, tindakan, urutan, atau pelaku.
-- **Setiap proposisi kelak wajib dicatat sebagai:** (a) apa yang Mbah klaim; (b) apakah ia melihat/mengalami sendiri; (c) jarak waktu peristiwa ke ingatan; (d) apakah detail diterima dari orang lain; (e) kondisi pengamatan; (f) tingkat keyakinan; (g) bukti silang yang mungkin menguatkan/menyangkal.
-- **Bahasa narasi:** “Mbah mengatakan/mengingat…” bukan “peristiwa itu terjadi…”.
-- **POV:** Jatmika dapat mengetahui bahwa kesaksian berbeda dari catatan; ia belum dapat menyimpulkan arsip salah, Mbah berbohong, atau ada konspirasi.
-- **Exit:** satu detail yang dapat diuji menjadi pertanyaan lanjutan; bukan jawaban final.
+- **Fungsi dramatik:** menghadirkan konflik ingatan–catatan tanpa memenangkan salah satu versi.
+- **Beat WIT-B22-01:** Mbah menyatakan ada setidaknya satu detail dalam ingatannya yang tidak selaras dengan catatan. Detail, objek/peristiwa, redaksi klaim, dan isi catatan pembanding tidak disebutkan atau disimpulkan oleh kartu ini.
+- **Beat WIT-B22-02:** Jatmika memperlakukan satu detail sebagai pertanyaan yang mungkin diuji silang. Detail ini tidak otomatis merupakan detail kedua yang berbeda dari WIT-B22-01, tidak otomatis mendukungnya, dan tidak memberikan hasil autentikasi.
+- **Beat WIT-B22-03:** batas bahwa ingatan Mbah bersifat parsial dipertahankan sebagai pagar epistemik. Jangan membuat kutipan, alasan lupa, kondisi kesehatan, trauma, usia, atau riwayat yang menjelaskan keterbatasan tersebut.
+- **Pencatatan proposisi:** untuk tiap klaim yang kelak benar-benar diucapkan, catat redaksi secukupnya, kategori sumber jika dapat dipastikan, kondisi pengamatan jika dinyatakan, jarak waktu hanya jika dapat dihitung dari jangkar, tingkat keyakinan hanya jika diungkapkan, dan peluang uji silang yang nyata. Kolom yang tidak didukung tetap `UNKNOWN/OPEN`; jangan memaksa kelengkapan.
+- **Bahasa narasi:** gunakan atribusi seperti “Mbah mengatakan” atau “menurut ingatannya”; jangan mengubah ucapan menjadi fakta objektif.
+- **POV:** Jatmika mengetahui adanya ketidakselarasan dan pertanyaan yang perlu diperiksa, bukan bahwa arsip salah, Mbah benar/berbohong, atau suatu konspirasi terbukti.
+- **Exit:** satu pertanyaan pemeriksaan tetap terbuka untuk pembandingan berikutnya; tidak ada jawaban final atau detail baru.
 
 #### B22-S03 — Uji Reliabilitas dan Konsekuensi
 
-- **Fungsi dramatik:** menilai bobot kesaksian dan menanam konsekuensi kebocoran informasi tanpa mencampur kedua jalur.
-- **Beat:** Jatmika mengulang secara netral proposisi yang ia dengar, menanyakan batas ingatan, dan membedakan ketidakpastian dari kontradiksi. Sekar dapat membantu menjaga percakapan tetap terarah hanya jika kehadirannya dan aksesnya dikunci; status hadir Sekar pada B22 masih perlu dikonfirmasi.
-- **Reliabilitas:** ingatan parsial, jarak waktu, pengaruh cerita orang lain, kondisi pengamatan, dan konsistensi internal harus ditampilkan. Tidak ada penilaian bahwa Mbah sengaja berbohong tanpa bukti.
-- **Pasca-pertemuan:** setelah pertemuan B22, Bagus terpisah sebentar untuk mengambil air dan diancam laki-laki tak dikenal; ia membocorkan secara lisan rencana kelompok berangkat pagi berikutnya ke selatan menuju kawasan Banjarwatulembu. Ini adalah rantai MSG-005, bukan bagian dari kesaksian Mbah dan bukan bukti Mbah mengetahui rute yang dibocorkan.
-- **Batas urutan:** ancaman/kebocoran terjadi setelah pertemuan, bukan sebelum atau selama kesaksian. Lokasi mengambil air, jarak dari tempat pertemuan, jam, dan rute lanjutan masih OPEN.
-- **Exit:** Jatmika menyimpan kesaksian sebagai petunjuk berisiko dan memilih pembandingan dokumen/saksi lain; ia tidak langsung mengubah teori menjadi kesimpulan.
+- **Fungsi dramatik:** memperlihatkan disiplin Jatmika dalam menilai batas kesaksian; memisahkan evaluasi kesaksian dari rantai kebocoran pasca-pertemuan.
+- **Beat:** Jatmika mengulang secara netral hanya bagian yang benar-benar ia dengar, lalu menguji apakah sumber, batas, atau tingkat kepastian klaim telah dijelaskan. Jika tidak dijelaskan, ia mencatatnya sebagai tidak diketahui, bukan mengisi kekosongan. Ia tidak menyimpulkan reliabilitas final.
+- **Batas sumber:** jangan menyajikan jarak waktu, kondisi pengamatan, konsistensi versi, pengaruh hearsay, atau keyakinan sebagai fakta adegan kecuali Mbah benar-benar menyatakannya dan ada jangkar untuk mencatatnya. Tidak ada skor reliabilitas numerik.
+- **Kehadiran Sekar:** belum dikunci. Jangan memberinya dialog, observasi, atau pengetahuan dalam B22 sebelum kehadiran dan aksesnya ditetapkan. Jatmika tetap satu-satunya pendengar terkonfirmasi.
+- **Pasca-pertemuan:** setelah pertemuan B22, Bagus terpisah untuk mengambil air, diancam laki-laki tak dikenal, lalu membocorkan secara lisan rencana kelompok berangkat pagi berikutnya ke selatan menuju kawasan Banjarwatulembu. Ini rantai MSG-005 yang terpisah dari INF-05; jangan membuat Bagus mengetahui isi kesaksian Mbah.
+- **Batas urutan:** ancaman/kebocoran terjadi setelah pertemuan. Lokasi mengambil air, jarak, jam, dan rute lanjutan tetap `OPEN`.
+- **Exit:** Jatmika menyimpan kesaksian sebagai petunjuk yang belum terverifikasi dan menunda kesimpulan sampai ada pembandingan yang sah.
 
-#### Matriks proposisi kesaksian — wajib dilengkapi sebelum drafting substansi
+#### Matriks proposisi kesaksian — fungsi terkunci, isi faktual terbuka
 
-| ID kerja | Proposisi | Dasar Mbah | Status |
+| ID kerja | Fungsi kanonis dalam beat | Yang boleh dinyatakan sekarang | Yang tetap terbuka |
 |---|---|---|---|
-| WIT-B22-01 | Detail yang berbeda dari arsip — isi belum ditetapkan | SRC-MEM atau SRC-HEARSAY harus dipilih | OPEN / P0 |
-| WIT-B22-02 | Detail pendukung/kontradiktif kedua — belum ditetapkan | Belum diketahui | OPEN |
-| WIT-B22-03 | Penjelasan Mbah tentang batas ingatan — kata-kata persis belum ditetapkan | Refleksi pribadi saat wawancara | OPEN |
+| WIT-B22-01 | Penanda konflik ingatan–catatan | Mbah menyatakan ada setidaknya satu ketidakselarasan | Detail, peristiwa, redaksi klaim, isi catatan, dan sumber klaim |
+| WIT-B22-02 | Pertanyaan untuk uji silang | Jatmika menandai satu detail sebagai hal yang perlu diperiksa | Detail, apakah sama/berbeda dari WIT-01, sumber, dan hasil uji |
+| WIT-B22-03 | Pagar epistemik | Ingatan Mbah parsial | Kutipan, alasan, cakupan, dan riwayat keterbatasan |
 
-Tidak ada ID bukti baru yang dibuat. ID kerja di atas bukan Evidence ID atau Message ID.
+`SRC-UNCERTAIN` digunakan pada tingkat indeks bila sumber klaim belum dapat ditentukan; jangan memilih `SRC-MEM` hanya karena digunakan kata “mengingat”. WIT-B22-01–03 adalah ID kerja Scene Card di bawah INF-05, bukan Message ID atau Evidence ID. Tidak ada MSG/EV/custody baru.
 
 #### Kontinuitas B21 → B22 → B23
 
