@@ -971,3 +971,15 @@ Rujukan: `000_b22_witness_proposition_resolution_002.md`. Addendum ini menyupers
 - Penggarap anonim B21 bukan penghubung Mbah. MSG-005 tetap rantai terpisah setelah pertemuan; tidak membuktikan Bagus mendengar INF-05.
 - B22 tidak boleh memakai LOC-B21-01, WELL-B20-01, rumah Mbah, atau lokasi lain sebagai tempat pertemuan.
 - Status akses: `BOUNDED / MECHANISM OPEN-P0`; B22 tetap belum tersertifikasi. Rujuk `000_b22_access_chain_resolution_001.md`.
+
+
+## B22-ACCESS-DECISION-002 — keputusan kreatif akses pertemuan
+
+**Status:** `APPLIED — FIC-R ACCESS STAGING LOCKED / HISTORICAL CLAIMS UNCHANGED`.
+
+- Mekanisme: Jatmika berpapasan dan mendekati Mbah secara langsung di ruang terbuka bersama yang netral di lingkungan permukiman; tidak ada penghubung, undangan tertulis, relasi lama, atau janji.
+- Mbah menerima percakapan singkat secara sukarela setelah tujuan terbatas Jatmika dijelaskan. Ini alasan situasional FIC-R, bukan riwayat/motif historis atau biografis Mbah.
+- Hanya Jatmika mendengar INF-05; Sekar dan Bagus tidak hadir dalam percakapan.
+- Lokasi tidak diberi nama/toponim/alamat/koordinat; bukan rumah Mbah, LOC-B21-01, atau WELL-B20-01. Tanggal, jam, durasi, rute, dan moda tetap OPEN.
+- INF-05 tetap oral; tidak ada MSG/EV/custody/rekaman/transkrip baru. Isi faktual WIT-B22-01–03 tetap OPEN.
+- Dokumen keputusan: `000_b22_access_decision_002.md`; regression audit: `000_regression_audit_b22_access_decision_002.md`.

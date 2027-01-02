@@ -505,3 +505,13 @@ WIT-B22-01 dikunci hanya sebagai fungsi konflik ingatan–catatan; WIT-B22-02 ha
 - Penggarap anonim B21 bukan penghubung Mbah. MSG-005 tetap rantai terpisah setelah pertemuan; tidak membuktikan Bagus mendengar INF-05.
 - B22 tidak boleh memakai LOC-B21-01, WELL-B20-01, rumah Mbah, atau lokasi lain sebagai tempat pertemuan.
 - Status akses: `BOUNDED / MECHANISM OPEN-P0`; B22 tetap belum tersertifikasi. Rujuk `000_b22_access_chain_resolution_001.md`.
+
+
+## B22-ACCESS-DECISION-002 — staging pertemuan (FIC-R)
+
+- Sesudah B21, Jatmika berpapasan dengan Mbah di ruang terbuka bersama yang netral di lingkungan permukiman. Jatmika melakukan pendekatan langsung; tidak ada penghubung, undangan tertulis, relasi lama, atau janji.
+- Setelah Jatmika menjelaskan tujuan terbatasnya, Mbah secara sukarela menerima percakapan singkat. Ini keputusan dramatik pengarang (`FIC-R`), bukan fakta sejarah atau riwayat Mbah.
+- Hanya Jatmika menjadi pendengar INF-05; Sekar dan Bagus tidak berada dalam percakapan.
+- Lokasi tidak diberi nama/toponim/alamat/koordinat. Tanggal, jam, durasi, rute, dan moda tetap OPEN; tidak ada ETA atau klaim kelayakan perjalanan.
+- Urutan kausal setelah percakapan tetap: Bagus terpisah mengambil air → ancaman dan penyampaian MSG-005 → informasi diteruskan → kebocoran diketahui di B23. Titik air dan jaraknya tetap OPEN.
+- INF-05 tetap oral; tidak ada Message ID, Evidence ID, artefak, atau custody baru.

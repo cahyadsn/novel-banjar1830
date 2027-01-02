@@ -700,3 +700,13 @@ Rujukan: `000_b22_witness_proposition_resolution_002.md`. Addendum ini menyupers
 - Penggarap anonim B21 bukan penghubung Mbah. MSG-005 tetap rantai terpisah setelah pertemuan; tidak membuktikan Bagus mendengar INF-05.
 - B22 tidak boleh memakai LOC-B21-01, WELL-B20-01, rumah Mbah, atau lokasi lain sebagai tempat pertemuan.
 - Status akses: `BOUNDED / MECHANISM OPEN-P0`; B22 tetap belum tersertifikasi. Rujuk `000_b22_access_chain_resolution_001.md`.
+
+## B22-ACCESS-DECISION-002 — batas pengetahuan setelah staging kreatif
+
+- **Jatmika:** mengetahui bahwa ia sendiri mendekati Mbah secara langsung di ruang terbuka bersama yang netral, menjelaskan tujuan terbatasnya, dan menerima persetujuan Mbah untuk percakapan singkat. Ia mengetahui hanya ucapan dan perilaku Mbah yang benar-benar ia dengar/lihat dalam percakapan.
+- **Mbah Kertawana:** mengetahui identitas dan tujuan terbatas Jatmika sebagaimana yang disampaikan langsung kepadanya. Ia tidak otomatis mengetahui EV-11, EV-09, isi arsip lengkap, teori Jatmika yang tidak dijelaskan, atau MSG-005.
+- **Sekar:** tidak hadir dalam percakapan dan tidak memperoleh INF-05 melalui pendengaran langsung. Pengetahuan tentang kesaksian hanya dapat masuk melalui penyampaian eksplisit yang kelak ditetapkan; patch ini tidak menetapkan penyampaian tersebut.
+- **Bagus:** tidak hadir dalam percakapan dan tidak mengetahui INF-05. Pengetahuannya dalam MSG-005 tetap terbatas pada rencana keberangkatan yang ia dengar dan bocorkan setelah pertemuan.
+- **Orang lain:** tidak ada pendengar tambahan yang ditetapkan. Kehadiran orang di sekitar ruang bersama tidak berarti mereka mendengar atau memahami percakapan.
+
+Keputusan mekanisme pertemuan dan alasan situasional Mbah adalah staging kreatif FIC-R, bukan kesaksian Mbah tentang riwayatnya dan bukan fakta sejarah. INF-05 tetap oral; tidak ada MSG/EV/custody/rekaman/transkrip baru.

@@ -339,18 +339,20 @@ Salin template ini untuk setiap adegan yang akan ditulis. Jangan mengisi tanggal
 
 #### B22 — Kesaksian Mbah Kertawana
 
-**Status:** `EXPANDED — STRUCTURE READY / TESTIMONY CONTENT HELD P0`  
+**Status:** `ACCESS STAGING DECIDED — FIC-R / TESTIMONY CONTENT HELD P0`  
 **POV:** Jatmika terbatas. Informasi Mbah hanya masuk sebagai ucapan yang didengar Jatmika; narasi tidak boleh menyatakan isi ingatan sebagai fakta objektif.  
-**Lokasi pertemuan:** `OPEN / P0`. Tidak ada lokasi B22 yang sah dalam Character Matrix, Timeline, atau Route Ledger. Jangan menempatkan pertemuan di LOC-B21-01, rumah Mbah, atau lokasi bernama lain tanpa patch lokasi/akses.  
-**Waktu:** sesudah B21 dalam urutan bab; tanggal dan jam kalender `OPEN`.  
-**Akses:** dasar kontak, siapa yang mengatur pertemuan, alasan Mbah bersedia berbicara, dan siapa yang hadir saat awal pertemuan belum dikunci. B22 hanya dapat ditulis sebagai pertemuan yang telah terjadi pada tingkat Master Plot; detail staging akses tetap ditahan sampai diputuskan.  
+**Lokasi pertemuan:** keputusan staging kreatif `FIC-R`: ruang terbuka bersama yang netral di lingkungan permukiman, bukan rumah Mbah, bukan LOC-B21-01, dan bukan WELL-B20-01. Tidak diberi nama/toponim, pemilik, alamat, atau koordinat; tidak menjadi klaim geografi/sejarah.  
+**Waktu:** sesudah B21 dalam urutan bab; tanggal, jam, dan durasi kalender tetap `OPEN`.  
+**Akses:** Jatmika mendekati Mbah secara langsung ketika berpapasan di ruang bersama tersebut; tidak ada penghubung, undangan tertulis, hubungan lama, atau janji sebelumnya. Jatmika memperkenalkan diri dan menjelaskan tujuan terbatasnya untuk menguji ketidakselarasan, bukan meminta Mbah mengesahkan teori. Mbah secara sukarela menyetujui percakapan singkat dengan batas bahwa ingatannya tidak lengkap. Ini alasan situasional yang diciptakan pengarang, bukan riwayat atau motif historis Mbah.  
+**Kehadiran:** hanya Jatmika dan Mbah berada dalam percakapan kesaksian; Sekar dan Bagus bukan pendengar INF-05. Keberadaan orang lain di sekitar ruang publik tidak ditetapkan dan tidak menjadi sumber kesaksian.  
 **Bukti lisan:** `INF-05` (kesaksian lisan; bukan pesan fisik). Tidak ada EV-12 yang terdaftar dalam Evidence Register dan tidak boleh diasumsikan ada rekaman/catatan kesaksian.
 
 #### B22-S01 — Membuka Pertemuan dan Menguji Akses
 
 - **Fungsi dramatik:** menetapkan batas percakapan dan memeriksa sumber pengetahuan sebelum Jatmika memperlakukan ucapan Mbah sebagai petunjuk.
 - **Beat:** Jatmika membuka percakapan dan, bila jawaban tersedia, memilah setiap pernyataan Mbah ke dalam pengalaman pribadi (`SRC-MEM`), cerita yang diterima (`SRC-HEARSAY`), tafsir belakangan (`SRC-RETRO`), atau sumber yang belum dapat dipastikan (`SRC-UNCERTAIN`). Pertanyaan Jatmika tidak mengharuskan Mbah memiliki pengalaman langsung; jawaban yang tidak jelas tetap tidak diklasifikasikan.
-- **Batas staging:** jangan menambahkan rumah, dusun, pemilik tempat, pengantar, hubungan keluarga, janji, alasan perlindungan, atau jalur undangan sebagai fakta. Lokasi, waktu, pengatur pertemuan, dan akses tetap `OPEN/P0`.
+- **Staging kreatif FIC-R:** Jatmika berpapasan dengan Mbah di ruang terbuka bersama yang netral di lingkungan permukiman. Ia memperkenalkan diri dan meminta percakapan langsung; tidak ada penghubung, undangan tertulis, relasi lama, atau janji. Mbah menerima secara sukarela untuk percakapan singkat setelah tujuan Jatmika dijelaskan.
+- **Batas:** ruang ini tidak diberi nama/toponim/pemilik/alamat/koordinat. Jangan mengubahnya menjadi rumah Mbah, LOC-B21-01, atau WELL-B20-01. Tidak ada riwayat, motif personal, atau fakta historis Mbah yang ditambahkan. Tanggal/jam/durasi tetap `OPEN`.
 - **POV:** Jatmika hanya mengetahui jawaban yang benar-benar diucapkan dan perilaku yang diamati. Ia tidak boleh mengisi jawaban Mbah melalui narasi batin atau pengetahuan pengarang.
 - **Custody:** tidak ada objek baru yang diserahkan atau diterima. EV-11 tetap pada Jatmika.
 - **Exit:** percakapan memiliki pagar sumber dan keterbatasan; tidak diwajibkan menghasilkan riwayat peristiwa atau klaim langsung yang belum memiliki jangkar.
@@ -371,7 +373,7 @@ Salin template ini untuk setiap adegan yang akan ditulis. Jangan mengisi tanggal
 - **Fungsi dramatik:** memperlihatkan disiplin Jatmika dalam menilai batas kesaksian; memisahkan evaluasi kesaksian dari rantai kebocoran pasca-pertemuan.
 - **Beat:** Jatmika mengulang secara netral hanya bagian yang benar-benar ia dengar, lalu menguji apakah sumber, batas, atau tingkat kepastian klaim telah dijelaskan. Jika tidak dijelaskan, ia mencatatnya sebagai tidak diketahui, bukan mengisi kekosongan. Ia tidak menyimpulkan reliabilitas final.
 - **Batas sumber:** jangan menyajikan jarak waktu, kondisi pengamatan, konsistensi versi, pengaruh hearsay, atau keyakinan sebagai fakta adegan kecuali Mbah benar-benar menyatakannya dan ada jangkar untuk mencatatnya. Tidak ada skor reliabilitas numerik.
-- **Kehadiran Sekar:** belum dikunci. Jangan memberinya dialog, observasi, atau pengetahuan dalam B22 sebelum kehadiran dan aksesnya ditetapkan. Jatmika tetap satu-satunya pendengar terkonfirmasi.
+- **Kehadiran:** keputusan staging kreatif menetapkan hanya Jatmika sebagai pendengar INF-05; Sekar dan Bagus tidak berada dalam percakapan kesaksian. Orang lain di sekitar ruang bersama tidak ditetapkan sebagai pendengar atau sumber informasi.
 - **Pasca-pertemuan:** setelah pertemuan B22, Bagus terpisah untuk mengambil air, diancam laki-laki tak dikenal, lalu membocorkan secara lisan rencana kelompok berangkat pagi berikutnya ke selatan menuju kawasan Banjarwatulembu. Ini rantai MSG-005 yang terpisah dari INF-05; jangan membuat Bagus mengetahui isi kesaksian Mbah.
 - **Batas urutan:** ancaman/kebocoran terjadi setelah pertemuan. Lokasi mengambil air, jarak, jam, dan rute lanjutan tetap `OPEN`.
 - **Exit:** Jatmika menyimpan kesaksian sebagai petunjuk yang belum terverifikasi dan menunda kesimpulan sampai ada pembandingan yang sah.
@@ -389,7 +391,7 @@ Salin template ini untuk setiap adegan yang akan ditulis. Jangan mengisi tanggal
 #### Kontinuitas B21 → B22 → B23
 
 - B21 hanya menghasilkan kebutuhan menguji hipotesis melalui kesaksian; B21 tidak menetapkan tempat pertemuan B22.
-- B22 tidak boleh menganggap penggarap anonim LOC-B21-01 sebagai Mbah Kertawana.
+- B22 tidak boleh menganggap penggarap anonim LOC-B21-01 sebagai Mbah Kertawana. Ruang pertemuan B22 adalah staging baru FIC-R yang terpisah dari LOC-B21-01 dan WELL-B20-01.
 - Mbah tidak otomatis mengetahui EV-11, isi fragmen, sumur, pencurian EV-09, atau identitas pencuri.
 - Jatmika hanya mengetahui ucapan Mbah yang didengar langsung; Sekar hanya mengetahui bagian yang ia dengar jika kehadirannya kelak dikunci.
 - Setelah pertemuan, Bagus memperoleh tekanan dan menyampaikan MSG-005. Jatmika/Sekar tidak mengetahui Bagus sebagai sumber kebocoran sampai pengakuan B46.
@@ -2588,11 +2590,12 @@ B21 kini memiliki titik awal, titik akhir fiktif, moda, rentang jarak, durasi, d
 
 ### B22 — Kesaksian Mbah Kertawana
 
-**Status:** `EXPANDED — STRUCTURE READY / TESTIMONY CONTENT HELD P0`  
+**Status:** `ACCESS STAGING DECIDED — FIC-R / TESTIMONY CONTENT HELD P0`  
 **POV:** Jatmika terbatas. Informasi Mbah hanya masuk sebagai ucapan yang didengar Jatmika; narasi tidak boleh menyatakan isi ingatan sebagai fakta objektif.  
-**Lokasi pertemuan:** `OPEN / P0`. Tidak ada lokasi B22 yang sah dalam Character Matrix, Timeline, atau Route Ledger. Jangan menempatkan pertemuan di LOC-B21-01, rumah Mbah, atau lokasi bernama lain tanpa patch lokasi/akses.  
-**Waktu:** sesudah B21 dalam urutan bab; tanggal dan jam kalender `OPEN`.  
-**Akses:** dasar kontak, siapa yang mengatur pertemuan, alasan Mbah bersedia berbicara, dan siapa yang hadir saat awal pertemuan belum dikunci. B22 hanya dapat ditulis sebagai pertemuan yang telah terjadi pada tingkat Master Plot; detail staging akses tetap ditahan sampai diputuskan.  
+**Lokasi pertemuan:** keputusan staging kreatif `FIC-R`: ruang terbuka bersama yang netral di lingkungan permukiman, bukan rumah Mbah, bukan LOC-B21-01, dan bukan WELL-B20-01. Tidak diberi nama/toponim, pemilik, alamat, atau koordinat; tidak menjadi klaim geografi/sejarah.  
+**Waktu:** sesudah B21 dalam urutan bab; tanggal, jam, dan durasi kalender tetap `OPEN`.  
+**Akses:** Jatmika mendekati Mbah secara langsung ketika berpapasan di ruang bersama tersebut; tidak ada penghubung, undangan tertulis, hubungan lama, atau janji sebelumnya. Jatmika memperkenalkan diri dan menjelaskan tujuan terbatasnya untuk menguji ketidakselarasan, bukan meminta Mbah mengesahkan teori. Mbah secara sukarela menyetujui percakapan singkat dengan batas bahwa ingatannya tidak lengkap. Ini alasan situasional yang diciptakan pengarang, bukan riwayat atau motif historis Mbah.  
+**Kehadiran:** hanya Jatmika dan Mbah berada dalam percakapan kesaksian; Sekar dan Bagus bukan pendengar INF-05. Keberadaan orang lain di sekitar ruang publik tidak ditetapkan dan tidak menjadi sumber kesaksian.  
 **Bukti lisan:** `INF-05` (kesaksian lisan; bukan pesan fisik). Tidak ada EV-12 yang terdaftar dalam Evidence Register dan tidak boleh diasumsikan ada rekaman/catatan kesaksian.
 
 #### B22-S01 — Membuka Pertemuan dan Menguji Akses
@@ -2635,7 +2638,7 @@ Tidak ada ID bukti baru yang dibuat. ID kerja di atas bukan Evidence ID atau Mes
 #### Kontinuitas B21 → B22 → B23
 
 - B21 hanya menghasilkan kebutuhan menguji hipotesis melalui kesaksian; B21 tidak menetapkan tempat pertemuan B22.
-- B22 tidak boleh menganggap penggarap anonim LOC-B21-01 sebagai Mbah Kertawana.
+- B22 tidak boleh menganggap penggarap anonim LOC-B21-01 sebagai Mbah Kertawana. Ruang pertemuan B22 adalah staging baru FIC-R yang terpisah dari LOC-B21-01 dan WELL-B20-01.
 - Mbah tidak otomatis mengetahui EV-11, isi fragmen, sumur, pencurian EV-09, atau identitas pencuri.
 - Jatmika hanya mengetahui ucapan Mbah yang didengar langsung; Sekar hanya mengetahui bagian yang ia dengar jika kehadirannya kelak dikunci.
 - Setelah pertemuan, Bagus memperoleh tekanan dan menyampaikan MSG-005. Jatmika/Sekar tidak mengetahui Bagus sebagai sumber kebocoran sampai pengakuan B46.
@@ -2661,3 +2664,18 @@ Rujukan: `000_b22_witness_proposition_resolution_002.md`. Addendum ini menyupers
 - Penggarap anonim B21 bukan penghubung Mbah. MSG-005 tetap rantai terpisah setelah pertemuan; tidak membuktikan Bagus mendengar INF-05.
 - B22 tidak boleh memakai LOC-B21-01, WELL-B20-01, rumah Mbah, atau lokasi lain sebagai tempat pertemuan.
 - Status akses: `BOUNDED / MECHANISM OPEN-P0`; B22 tetap belum tersertifikasi. Rujuk `000_b22_access_chain_resolution_001.md`.
+
+
+## B22-ACCESS-DECISION-002 — keputusan kreatif mekanisme pertemuan
+
+**Status:** `APPLIED — FIC-R ACCESS STAGING LOCKED / HISTORICAL CLAIMS UNCHANGED`.
+
+- Jatmika mendekati Mbah secara langsung ketika berpapasan di ruang terbuka bersama yang netral di lingkungan permukiman. Tidak ada penghubung, undangan tertulis, relasi lama, atau janji sebelumnya.
+- Jatmika menjelaskan bahwa ia hendak menguji satu ketidakselarasan antara ingatan dan catatan; ia tidak meminta Mbah membenarkan teori atau memberi jawaban tertentu.
+- Mbah menerima secara sukarela percakapan singkat dengan batas bahwa ingatannya parsial. Ini motivasi situasional untuk kebutuhan adegan, bukan penjelasan biografis, psikologis, atau historis tentang Mbah.
+- Hanya Jatmika mendengar INF-05. Sekar dan Bagus tidak hadir dalam percakapan kesaksian. Orang lain di sekitar ruang bersama tidak ditetapkan sebagai pendengar.
+- Ruang pertemuan tidak diberi nama/toponim, pemilik, alamat, koordinat, atau identitas bangunan. Ini lokasi staging FIC-R, bukan lokasi sejarah. Bukan rumah Mbah, LOC-B21-01, atau WELL-B20-01.
+- Tanggal, jam, durasi, rute, moda, dan titik air pasca-pertemuan tetap OPEN. Urutan B22 → Bagus mengambil air → ancaman/MSG-005 → kebocoran B23 tidak berubah.
+- INF-05 tetap kesaksian lisan. Tidak dibuat MSG, EV, rekaman, transkrip, atau custody baru. WIT-B22-01–03 tetap hanya fungsi konflik, uji silang, dan batas epistemik; substansi faktual tetap OPEN.
+
+Rujukan: `000_b22_access_decision_002.md`.
