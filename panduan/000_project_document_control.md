@@ -925,3 +925,17 @@ Dokumen pemilik yang dipropagasi: `000_evidance_register.md`, `000_custody_ledge
 - B22 location/time/access remain separate; B21 only creates a narrative need to test the hypothesis through testimony.
 - Two pre-resolution B21 OPEN notes in the Scene Card Matrix are marked SUPERSEDED to prevent conflicting drafting instructions.
 - Historical route/location claims are not certified.
+
+
+## SCENE-CARD-EXPANSION-005 / SCENE-CERTIFICATION-AUDIT-007 — B22
+
+**Status:** `STRUCTURE EXPANDED; CERTIFICATION HELD — P0`.
+
+- B22-S01–S03 expanded with scene function, beats, POV, access boundaries, testimony reliability, and exit.
+- Mbah Kertawana's personal memory, hearsay, and retrospective interpretation must be separated for every proposition.
+- Specific conflicting testimony content, meeting location/time, invitation/access route, attendee list, and Sekar's presence remain OPEN/P0.
+- `INF-05` remains oral testimony. No new MSG or custody item is created.
+- `EV-12` is absent from Evidence Register; CL-18 now marks the EV-12 reference `NOT REGISTERED / DO NOT USE` pending a separate decision.
+- MSG-005 remains a separate post-meeting threat and oral leak by Bagus; Jatmika/Sekar do not know Bagus is the source until B46.
+- No new physical evidence, named character, historical claim, or calendar time was added.
+- B22 is not certified until source propositions and access chain are resolved.

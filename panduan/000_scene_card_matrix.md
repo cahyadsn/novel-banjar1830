@@ -337,7 +337,64 @@ Salin template ini untuk setiap adegan yang akan ditulis. Jangan mengisi tanggal
 - **Exit beat:** tetapkan perubahan/pertanyaan/ancaman yang secara kausal mendorong bab berikutnya; jangan memakai cliffhanger dekoratif.
 - **Status:** `PROVISIONAL`.
 
-#### B23 — Pengkhianatan Pertama
+#### B22 — Kesaksian Mbah Kertawana
+
+**Status:** `EXPANDED — STRUCTURE READY / TESTIMONY CONTENT HELD P0`  
+**POV:** Jatmika terbatas. Informasi Mbah hanya masuk sebagai ucapan yang didengar Jatmika; narasi tidak boleh menyatakan isi ingatan sebagai fakta objektif.  
+**Lokasi pertemuan:** `OPEN / P0`. Tidak ada lokasi B22 yang sah dalam Character Matrix, Timeline, atau Route Ledger. Jangan menempatkan pertemuan di LOC-B21-01, rumah Mbah, atau lokasi bernama lain tanpa patch lokasi/akses.  
+**Waktu:** sesudah B21 dalam urutan bab; tanggal dan jam kalender `OPEN`.  
+**Akses:** dasar kontak, siapa yang mengatur pertemuan, alasan Mbah bersedia berbicara, dan siapa yang hadir saat awal pertemuan belum dikunci. B22 hanya dapat ditulis sebagai pertemuan yang telah terjadi pada tingkat Master Plot; detail staging akses tetap ditahan sampai diputuskan.  
+**Bukti lisan:** `INF-05` (kesaksian lisan; bukan pesan fisik). Tidak ada EV-12 yang terdaftar dalam Evidence Register dan tidak boleh diasumsikan ada rekaman/catatan kesaksian.
+
+#### B22-S01 — Membuka Pertemuan dan Menguji Akses
+
+- **Fungsi dramatik:** memastikan siapa yang berbicara, bagaimana Jatmika memperoleh kesempatan mendengar, dan batas apa yang diakui saksi sebelum substansi kesaksian disampaikan.
+- **Beat:** Jatmika mengonfirmasi identitas panggilan saksi tanpa mengungkap identitas saksi tersamarkan lain; menanyakan apakah Mbah mengalami sendiri atau mendengar dari orang lain; meminta Mbah membedakan ingatan langsung, cerita yang diterima, dan tafsir belakangan.
+- **Batas staging:** jangan menambahkan rumah, dusun, pemilik tempat, pengantar, hubungan keluarga, janji, atau alasan perlindungan sebagai fakta. Lokasi/akses P0 tetap terbuka.
+- **POV:** Jatmika hanya mengetahui jawaban yang benar-benar diucapkan dan perilaku yang diamati.
+- **Custody:** tidak ada objek baru yang diserahkan atau diterima. EV-11 tetap pada Jatmika kecuali ada adegan transfer terpisah yang belum diputuskan.
+- **Exit:** saksi menyatakan batas ingatan dan kategori sumber sebelum memberi detail yang dapat diuji.
+
+#### B22-S02 — Kesaksian yang Berbeda dari Arsip
+
+- **Fungsi dramatik:** menghadirkan konflik antara ingatan lisan dan catatan tanpa memenangkan salah satunya.
+- **Beat:** Mbah menyampaikan satu atau lebih detail yang berbeda dari arsip, tetapi setiap proposisi spesifik harus ditetapkan melalui patch isi kesaksian sebelum drafting final. Dalam versi kartu ini, substansi proposisi masih `OPEN / P0`; jangan mengarang nama, tanggal, tempat, tindakan, urutan, atau pelaku.
+- **Setiap proposisi kelak wajib dicatat sebagai:** (a) apa yang Mbah klaim; (b) apakah ia melihat/mengalami sendiri; (c) jarak waktu peristiwa ke ingatan; (d) apakah detail diterima dari orang lain; (e) kondisi pengamatan; (f) tingkat keyakinan; (g) bukti silang yang mungkin menguatkan/menyangkal.
+- **Bahasa narasi:** “Mbah mengatakan/mengingat…” bukan “peristiwa itu terjadi…”.
+- **POV:** Jatmika dapat mengetahui bahwa kesaksian berbeda dari catatan; ia belum dapat menyimpulkan arsip salah, Mbah berbohong, atau ada konspirasi.
+- **Exit:** satu detail yang dapat diuji menjadi pertanyaan lanjutan; bukan jawaban final.
+
+#### B22-S03 — Uji Reliabilitas dan Konsekuensi
+
+- **Fungsi dramatik:** menilai bobot kesaksian dan menanam konsekuensi kebocoran informasi tanpa mencampur kedua jalur.
+- **Beat:** Jatmika mengulang secara netral proposisi yang ia dengar, menanyakan batas ingatan, dan membedakan ketidakpastian dari kontradiksi. Sekar dapat membantu menjaga percakapan tetap terarah hanya jika kehadirannya dan aksesnya dikunci; status hadir Sekar pada B22 masih perlu dikonfirmasi.
+- **Reliabilitas:** ingatan parsial, jarak waktu, pengaruh cerita orang lain, kondisi pengamatan, dan konsistensi internal harus ditampilkan. Tidak ada penilaian bahwa Mbah sengaja berbohong tanpa bukti.
+- **Pasca-pertemuan:** setelah pertemuan B22, Bagus terpisah sebentar untuk mengambil air dan diancam laki-laki tak dikenal; ia membocorkan secara lisan rencana kelompok berangkat pagi berikutnya ke selatan menuju kawasan Banjarwatulembu. Ini adalah rantai MSG-005, bukan bagian dari kesaksian Mbah dan bukan bukti Mbah mengetahui rute yang dibocorkan.
+- **Batas urutan:** ancaman/kebocoran terjadi setelah pertemuan, bukan sebelum atau selama kesaksian. Lokasi mengambil air, jarak dari tempat pertemuan, jam, dan rute lanjutan masih OPEN.
+- **Exit:** Jatmika menyimpan kesaksian sebagai petunjuk berisiko dan memilih pembandingan dokumen/saksi lain; ia tidak langsung mengubah teori menjadi kesimpulan.
+
+#### Matriks proposisi kesaksian — wajib dilengkapi sebelum drafting substansi
+
+| ID kerja | Proposisi | Dasar Mbah | Status |
+|---|---|---|---|
+| WIT-B22-01 | Detail yang berbeda dari arsip — isi belum ditetapkan | SRC-MEM atau SRC-HEARSAY harus dipilih | OPEN / P0 |
+| WIT-B22-02 | Detail pendukung/kontradiktif kedua — belum ditetapkan | Belum diketahui | OPEN |
+| WIT-B22-03 | Penjelasan Mbah tentang batas ingatan — kata-kata persis belum ditetapkan | Refleksi pribadi saat wawancara | OPEN |
+
+Tidak ada ID bukti baru yang dibuat. ID kerja di atas bukan Evidence ID atau Message ID.
+
+#### Kontinuitas B21 → B22 → B23
+
+- B21 hanya menghasilkan kebutuhan menguji hipotesis melalui kesaksian; B21 tidak menetapkan tempat pertemuan B22.
+- B22 tidak boleh menganggap penggarap anonim LOC-B21-01 sebagai Mbah Kertawana.
+- Mbah tidak otomatis mengetahui EV-11, isi fragmen, sumur, pencurian EV-09, atau identitas pencuri.
+- Jatmika hanya mengetahui ucapan Mbah yang didengar langsung; Sekar hanya mengetahui bagian yang ia dengar jika kehadirannya kelak dikunci.
+- Setelah pertemuan, Bagus memperoleh tekanan dan menyampaikan MSG-005. Jatmika/Sekar tidak mengetahui Bagus sebagai sumber kebocoran sampai pengakuan B46.
+- B23 tetap mengungkap adanya kebocoran, bukan pelaku.
+
+
+
+### B23 — Pengkhianatan Pertama
 
 - **Fungsi dramatik:** Membuka kebocoran dari lingkaran dekat.
 - **POV kerja:** Jatmika (PROVISIONAL; konfirmasi dengan kebutuhan informasi dan POV knowledge ledger).
@@ -2522,3 +2579,62 @@ B21 kini memiliki titik awal, titik akhir fiktif, moda, rentang jarak, durasi, d
 - **B21 → B22:** B21 berakhir dengan kebutuhan menguji hipotesis melalui kesaksian. B22 tetap mengikuti Character Matrix untuk identitas, lokasi, dan akses Mbah Kertawana; jangan menganggap penggarap anonim adalah Mbah Kertawana atau menganggap B22 berlangsung di LOC-B21-01.
 - **Batas waktu:** RT-008 memiliki durasi dramaturgis, tetapi tidak menetapkan jam tiba atau jeda antarhari. Sinkronkan waktu B22 sebelum memberi jam absolut.
 - **Batas misteri:** EV-09 tetap `MISSING`; EV-10 tetap terpisah; identitas pencuri/pembuat tiruan tetap UNKNOWN.
+
+
+## SCENE-CARD-EXPANSION-005 — B22
+
+### B22 — Kesaksian Mbah Kertawana
+
+**Status:** `EXPANDED — STRUCTURE READY / TESTIMONY CONTENT HELD P0`  
+**POV:** Jatmika terbatas. Informasi Mbah hanya masuk sebagai ucapan yang didengar Jatmika; narasi tidak boleh menyatakan isi ingatan sebagai fakta objektif.  
+**Lokasi pertemuan:** `OPEN / P0`. Tidak ada lokasi B22 yang sah dalam Character Matrix, Timeline, atau Route Ledger. Jangan menempatkan pertemuan di LOC-B21-01, rumah Mbah, atau lokasi bernama lain tanpa patch lokasi/akses.  
+**Waktu:** sesudah B21 dalam urutan bab; tanggal dan jam kalender `OPEN`.  
+**Akses:** dasar kontak, siapa yang mengatur pertemuan, alasan Mbah bersedia berbicara, dan siapa yang hadir saat awal pertemuan belum dikunci. B22 hanya dapat ditulis sebagai pertemuan yang telah terjadi pada tingkat Master Plot; detail staging akses tetap ditahan sampai diputuskan.  
+**Bukti lisan:** `INF-05` (kesaksian lisan; bukan pesan fisik). Tidak ada EV-12 yang terdaftar dalam Evidence Register dan tidak boleh diasumsikan ada rekaman/catatan kesaksian.
+
+#### B22-S01 — Membuka Pertemuan dan Menguji Akses
+
+- **Fungsi dramatik:** memastikan siapa yang berbicara, bagaimana Jatmika memperoleh kesempatan mendengar, dan batas apa yang diakui saksi sebelum substansi kesaksian disampaikan.
+- **Beat:** Jatmika mengonfirmasi identitas panggilan saksi tanpa mengungkap identitas saksi tersamarkan lain; menanyakan apakah Mbah mengalami sendiri atau mendengar dari orang lain; meminta Mbah membedakan ingatan langsung, cerita yang diterima, dan tafsir belakangan.
+- **Batas staging:** jangan menambahkan rumah, dusun, pemilik tempat, pengantar, hubungan keluarga, janji, atau alasan perlindungan sebagai fakta. Lokasi/akses P0 tetap terbuka.
+- **POV:** Jatmika hanya mengetahui jawaban yang benar-benar diucapkan dan perilaku yang diamati.
+- **Custody:** tidak ada objek baru yang diserahkan atau diterima. EV-11 tetap pada Jatmika kecuali ada adegan transfer terpisah yang belum diputuskan.
+- **Exit:** saksi menyatakan batas ingatan dan kategori sumber sebelum memberi detail yang dapat diuji.
+
+#### B22-S02 — Kesaksian yang Berbeda dari Arsip
+
+- **Fungsi dramatik:** menghadirkan konflik antara ingatan lisan dan catatan tanpa memenangkan salah satunya.
+- **Beat:** Mbah menyampaikan satu atau lebih detail yang berbeda dari arsip, tetapi setiap proposisi spesifik harus ditetapkan melalui patch isi kesaksian sebelum drafting final. Dalam versi kartu ini, substansi proposisi masih `OPEN / P0`; jangan mengarang nama, tanggal, tempat, tindakan, urutan, atau pelaku.
+- **Setiap proposisi kelak wajib dicatat sebagai:** (a) apa yang Mbah klaim; (b) apakah ia melihat/mengalami sendiri; (c) jarak waktu peristiwa ke ingatan; (d) apakah detail diterima dari orang lain; (e) kondisi pengamatan; (f) tingkat keyakinan; (g) bukti silang yang mungkin menguatkan/menyangkal.
+- **Bahasa narasi:** “Mbah mengatakan/mengingat…” bukan “peristiwa itu terjadi…”.
+- **POV:** Jatmika dapat mengetahui bahwa kesaksian berbeda dari catatan; ia belum dapat menyimpulkan arsip salah, Mbah berbohong, atau ada konspirasi.
+- **Exit:** satu detail yang dapat diuji menjadi pertanyaan lanjutan; bukan jawaban final.
+
+#### B22-S03 — Uji Reliabilitas dan Konsekuensi
+
+- **Fungsi dramatik:** menilai bobot kesaksian dan menanam konsekuensi kebocoran informasi tanpa mencampur kedua jalur.
+- **Beat:** Jatmika mengulang secara netral proposisi yang ia dengar, menanyakan batas ingatan, dan membedakan ketidakpastian dari kontradiksi. Sekar dapat membantu menjaga percakapan tetap terarah hanya jika kehadirannya dan aksesnya dikunci; status hadir Sekar pada B22 masih perlu dikonfirmasi.
+- **Reliabilitas:** ingatan parsial, jarak waktu, pengaruh cerita orang lain, kondisi pengamatan, dan konsistensi internal harus ditampilkan. Tidak ada penilaian bahwa Mbah sengaja berbohong tanpa bukti.
+- **Pasca-pertemuan:** setelah pertemuan B22, Bagus terpisah sebentar untuk mengambil air dan diancam laki-laki tak dikenal; ia membocorkan secara lisan rencana kelompok berangkat pagi berikutnya ke selatan menuju kawasan Banjarwatulembu. Ini adalah rantai MSG-005, bukan bagian dari kesaksian Mbah dan bukan bukti Mbah mengetahui rute yang dibocorkan.
+- **Batas urutan:** ancaman/kebocoran terjadi setelah pertemuan, bukan sebelum atau selama kesaksian. Lokasi mengambil air, jarak dari tempat pertemuan, jam, dan rute lanjutan masih OPEN.
+- **Exit:** Jatmika menyimpan kesaksian sebagai petunjuk berisiko dan memilih pembandingan dokumen/saksi lain; ia tidak langsung mengubah teori menjadi kesimpulan.
+
+#### Matriks proposisi kesaksian — wajib dilengkapi sebelum drafting substansi
+
+| ID kerja | Proposisi | Dasar Mbah | Status |
+|---|---|---|---|
+| WIT-B22-01 | Detail yang berbeda dari arsip — isi belum ditetapkan | SRC-MEM atau SRC-HEARSAY harus dipilih | OPEN / P0 |
+| WIT-B22-02 | Detail pendukung/kontradiktif kedua — belum ditetapkan | Belum diketahui | OPEN |
+| WIT-B22-03 | Penjelasan Mbah tentang batas ingatan — kata-kata persis belum ditetapkan | Refleksi pribadi saat wawancara | OPEN |
+
+Tidak ada ID bukti baru yang dibuat. ID kerja di atas bukan Evidence ID atau Message ID.
+
+#### Kontinuitas B21 → B22 → B23
+
+- B21 hanya menghasilkan kebutuhan menguji hipotesis melalui kesaksian; B21 tidak menetapkan tempat pertemuan B22.
+- B22 tidak boleh menganggap penggarap anonim LOC-B21-01 sebagai Mbah Kertawana.
+- Mbah tidak otomatis mengetahui EV-11, isi fragmen, sumur, pencurian EV-09, atau identitas pencuri.
+- Jatmika hanya mengetahui ucapan Mbah yang didengar langsung; Sekar hanya mengetahui bagian yang ia dengar jika kehadirannya kelak dikunci.
+- Setelah pertemuan, Bagus memperoleh tekanan dan menyampaikan MSG-005. Jatmika/Sekar tidak mengetahui Bagus sebagai sumber kebocoran sampai pengakuan B46.
+- B23 tetap mengungkap adanya kebocoran, bukan pelaku.
+

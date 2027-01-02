@@ -149,7 +149,7 @@ Misteri investigatif dan moral harus berkembang bersama. Penemuan manuskrip buka
 | CL-15 | Bab 17; payoff Bab 30/51 | Daftar saksi berisi nama yang disamarkan. | Daftar palsu atau saksi fiktif. | Orangnya mungkin nyata, tetapi nama diganti untuk perlindungan; kunci berada pada Bagian III. | Jatmika tahu ada alias, bukan identitas asli. | EV-09, CL-24 | PLANTED |
 | CL-16 | Bab 19; payoff Bab 34/45 | Dokumen dicuri, tetapi salinan palsu tertinggal. | Pencuri salah mengambil atau ingin menyesatkan. | Ada pihak yang mengincar versi tertentu; salinan palsu harus dapat dikenali melalui ciri yang ditanam. | Pemegang salinan tahu objek yang ia pegang, belum tentu tahu asalnya. | EV-10, CU, CL-13 | PLANTED |
 | CL-17 | Bab 20; payoff Bab 45/50 | Satu paket berupa wadah tertutup bersama kelompok fragmen kertas ditemukan di sumur `WELL-B20-01`. “Tahan air” belum menjadi kesimpulan material. | Petunjuk harta atau pesan tersembunyi. | Paket adalah EV-11/CU-015; fragmen mungkin bagian catatan, tetapi fungsi dan relasi dokumennya belum terautentikasi. | Jatmika menemukan dan menjadi pembaca tunggal pada B20-S03; hanya bagian yang benar-benar terbaca yang masuk pengetahuan. | EV-11, CU-015, CE-008, CA-009, CL-12 | PLANTED / BOUNDED-RESOLUTION; CONTENT AND PROVENANCE OPEN |
-| CL-18 | Bab 22; payoff Bab 40/51 | Mbah Kertawana mengingat detail yang bertentangan dengan arsip. | Saksi tua keliru atau sengaja berbohong. | Ingatannya parsial; satu detail dapat membantu menguji versi, tetapi bukan jawaban tunggal. | Mbah hanya mengetahui pengalaman/cerita yang ia alami; Jatmika menerima sebagai kesaksian berisiko bias. | EV-12, POV | PLANTED |
+| CL-18 | Bab 22; payoff Bab 40/51 | Mbah Kertawana mengingat detail yang bertentangan dengan arsip. | Saksi tua keliru atau sengaja berbohong. | Ingatannya parsial; satu detail dapat membantu menguji versi, tetapi bukan jawaban tunggal. | Mbah hanya mengetahui pengalaman/cerita yang ia alami; Jatmika menerima sebagai kesaksian berisiko bias. | INF-05, POV; EV-12 NOT REGISTERED / DO NOT USE | PLANTED — TESTIMONY CONTENT OPEN |
 | CL-19 | Bab 23; payoff Bab 46 | Informasi perjalanan bocor dari lingkaran Jatmika. | Salah satu rekan adalah pengkhianat berencana jahat. | Bagus membocorkan informasi karena takut/tertekan; fakta kebocoran benar, motif dan skala pengkhianatan disalahartikan. | Jatmika mengetahui ada kebocoran; identitas pelaku belum pasti. | MSG, POV, CL-25 | PLANTED |
 | CL-20 | Bab 24; payoff Bab 36/43/52 | Tiga nama memiliki motif, tetapi hanya satu terbukti memiliki akses tertentu. | Akses berarti pelaku. | Akses adalah syarat kesempatan, bukan bukti tindakan atau motif. | Jatmika menyusun teori dari data parsial. | EV, CU, POV | PLANTED |
 | CL-21 | Bab 25; payoff Bab 34/45 | Sisa arsip yang dibakar memperlihatkan halaman tertentu dipilih. | Semua arsip sengaja dimusnahkan oleh satu pihak. | Pembakaran selektif menunjukkan upaya menghilangkan bagian tertentu, tetapi pelaku, waktu, dan motif harus dibuktikan. | Pengamat hanya dapat menyimpulkan pola kerusakan. | EV-13, CU | PLANTED |
@@ -563,3 +563,11 @@ Status misteri: tindakan dan mekanisme minimum B11/B19/B23 terkunci; identitas p
 - Detail ini `FIC-R / STAGING-REKONSTRUKSI`; bukan klaim tradisi lokal atau bukti siapa yang mengakses sumur.
 - CL-14 tidak berubah menjadi lambang keluarga. Tidak ada Evidence ID baru.
 - G20-01 `CLOSED — EDITORIAL FIC-R SEED`; provenance pra-penemuan EV-11 tetap UNKNOWN.
+
+
+## SCENE-CARD-EXPANSION-005 — CL-18 testimony boundary
+
+- CL-18 remains a planted oral-testimony clue, not a physical evidence item.
+- Prior cross-reference `EV-12` is not supported by the current Evidence Register: no EV-12 entry exists. It is therefore marked `NOT REGISTERED / DO NOT USE` pending an explicit decision whether any physical record is intended.
+- `INF-05` is the active oral-information reference. No EV-12, custody chain, recording, or written transcript is created by this patch.
+- Specific conflicting proposition(s) remain OPEN/P0. The clue cannot be drafted as a complete historical account.

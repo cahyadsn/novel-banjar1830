@@ -483,3 +483,12 @@ MSG-002 hanya memiliki waktu penerimaan 2 Mei 08.30; MSG-001 hanya memiliki wakt
 3. Mereka mengamati batu dari batas lahan setelah izin penggarap anonim.
 4. B21 berakhir dengan kebutuhan menguji hipotesis melalui kesaksian B22.
 5. Tidak ada jam tiba, tanggal baru, atau klaim bahwa B22 berlangsung di lokasi B21. Urutan bab tetap B20 → B21 → B22.
+
+
+## SCENE-CARD-EXPANSION-005 — B22 sequencing and open anchors
+
+- B22 follows B21 in chapter order. The meeting location, date, clock time, invitation/arrangement route, and attendee list remain OPEN/P0.
+- Mbah's testimony is oral (`INF-05`); no physical item or custody transfer is established.
+- After the B22 meeting, Bagus separates briefly to fetch water and is threatened; he verbally discloses the group's plan to leave the following morning toward the south and return toward Banjarwat lembu. This is the MSG-005 sequence.
+- The water point, its distance from the meeting, exact time, and route are not fixed. Do not create an ETA or infer that Mbah knew the plan.
+- B22→B23 causal order remains: meeting → Bagus separates for water → threat and oral disclosure → information reaches an observer → B23 group discovers route leak.

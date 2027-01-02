@@ -579,3 +579,31 @@ Untuk kesinambungan B20–B21, sumur fiktif WELL-B20-01 ditempatkan pada kaki le
 | B21-S03 | Mengamati batu dari batas setelah izin; tidak mengambil/memindahkan | Meminta izin dan mengamati bersama; tidak membaca EV-11 | Memberi izin situasional untuk pengamatan visual terbatas saja |
 
 **Batas pengetahuan:** Jatmika dan Sekar tidak mengetahui pembuat, umur, atau fungsi historis batu. Penggarap anonim tidak memberi kesaksian tentang EV-11 atau sejarah batu. Tidak ada akses baru bagi Bagus, Ki Wirasentika, atau Mbah Kertawana. B22 tetap memakai lokasi dan akses Mbah Kertawana yang ditetapkan terpisah.
+
+
+## SCENE-CARD-EXPANSION-005 — B22: profil akses dan batas kesaksian
+
+### Mbah Kertawana
+- Memiliki ingatan pribadi atas sebagian peristiwa masa lalu; peristiwa spesifik yang ia alami/saksikan belum ditetapkan.
+- Tidak diberi kronologi lengkap, identitas orang, motif, atau detail dokumen yang tidak berasal dari pengalaman/cerita yang jelas.
+- Sebelum substansi kesaksian, ia harus membedakan: pengalaman langsung, penglihatan sekilas, cerita orang lain, dan tafsir yang terbentuk belakangan.
+- Setiap proposisi harus memiliki sumber, jarak waktu, kondisi pengamatan, tingkat keyakinan, dan peluang pemeriksaan silang.
+- Tidak ada relasi keluarga, jabatan, rumah, atau afiliasi baru yang ditetapkan.
+
+### Jatmika
+- Menjadi pendengar/penanya; mengetahui hanya ucapan yang ia dengar dan perilaku yang ia amati.
+- Tidak boleh mengubah klaim Mbah menjadi fakta objektif tanpa pembanding.
+- Tidak boleh menyimpulkan kebohongan hanya karena kesaksian berbeda dari arsip.
+
+### Sekar
+- Kehadiran dan aksesnya selama wawancara B22 belum dikunci. Jika ia hadir, ia hanya mengetahui bagian yang ia dengar; jika tidak hadir, ia tidak boleh mengulang isi kesaksian tanpa jalur informasi kemudian.
+- Tidak otomatis mendapat akses ke detail yang disampaikan secara privat kepada Jatmika.
+
+### Bagus
+- Setelah pertemuan B22, terpisah sebentar untuk mengambil air dan diancam laki-laki tak dikenal; ia menyampaikan MSG-005.
+- Kebocoran rute bukan bukti bahwa Bagus mencuri EV-09 atau terlibat dalam serangan B11.
+- Tidak otomatis mendengar isi kesaksian Mbah atau mengetahui substansi dokumen.
+
+### Lokasi dan akses
+- Lokasi pertemuan, pihak yang mengatur, jalur undangan, alasan Mbah bersedia, siapa yang hadir, serta lokasi mengambil air setelah pertemuan masih OPEN/P0.
+- Tidak boleh memakai LOC-B21-01 atau menjadikan penggarap anonim sebagai penghubung Mbah tanpa patch tersendiri.

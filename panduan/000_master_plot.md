@@ -707,3 +707,12 @@ B23: Bagus membocorkan secara lisan rencana kelompok meninggalkan lokasi Mbah Ke
 - **B21-S02:** Jatmika dan Sekar menempuh RT-008 dengan berjalan kaki; EV-11 tetap di bawah custody Jatmika.
 - **B21-S03:** setelah izin penggarap anonim, keduanya mengamati batu dari batas lahan. Batu bukan EV dan bukan autentikasi.
 - Exit B21 mengarah pada kebutuhan menguji hipotesis lewat kesaksian B22. Lokasi/waktu B22 tetap mengikuti Character Matrix dan Timeline; tidak dipindahkan ke LOC-B21-01.
+
+
+## SCENE-CARD-EXPANSION-005 — B22 testimony guardrails
+
+- B22 dramatizes an oral memory that conflicts with an archive, not an authoritative correction of the archive.
+- Mbah's remembered experience, hearsay, and later interpretation must be separated proposition by proposition.
+- Specific testimony content and meeting access remain OPEN/P0; do not invent names, dates, locations, actors, or a complete chronology.
+- Bagus's later threat and MSG-005 leak are a separate post-meeting causal chain. Jatmika/Sekar do not know Bagus is the source until B46.
+- The prior CL-18 reference to EV-12 is unsupported by the Evidence Register; use INF-05 only unless an EV-12 physical artifact is explicitly established.

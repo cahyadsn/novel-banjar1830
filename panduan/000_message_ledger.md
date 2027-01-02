@@ -740,3 +740,25 @@ Lihat matriks temporal lengkap pada TEMPORAL-PATCH-001.
 - B11 tidak menghasilkan Message ID atau Custody ID baru: identitas catatan kedua dan pemegangnya belum ditetapkan.
 - **Status MSG-005:** `OPEN / P0 — PLOT ACTOR LOCKED, TRANSMISSION CHAIN UNRESOLVED`.
 
+## P0-RESOLUTION-PATCH-003 — rantai informasi MSG-005 dan pengakuan MSG-013
+
+### MSG-005 — kebocoran rencana perjalanan
+- **Sumber informasi Bagus:** ia hadir saat Jatmika dan Sekar membahas rencana perjalanan setelah pertemuan Mbah Kertawana.
+- **Isi yang dibocorkan:** kelompok akan meninggalkan lokasi pertemuan pada pagi berikutnya, bergerak ke arah selatan, dan kembali menuju kawasan Banjarwatulembu. Bagus tidak menyampaikan isi manuskrip, identitas saksi, atau seluruh tujuan penyelidikan.
+- **Tekanan:** setelah B22 Bagus terpisah sebentar untuk mengambil air; seorang laki-laki tak dikenal mengancam akan mencederainya jika ia tidak memberi informasi.
+- **Medium:** lisan, tatap muka. Tidak ada surat, catatan, benda, atau Custody ID.
+- **Penerima langsung:** laki-laki tak dikenal, penghubung jaringan pengawas. Ia meneruskan informasi kepada seorang pengamat di persimpangan jalur selatan. Identitas keduanya dan pemberi perintah tetap UNKNOWN.
+- **Dampak:** pengamat tampak telah menunggu di persimpangan. Jatmika/Sekar mengetahui rute bocor, tetapi tidak mengetahui Bagus sebagai sumber.
+
+### MSG-013 — pengakuan Bagus B46
+Bagus mengakui bahwa ia secara lisan memberi tahu penghubung tak dikenal tentang rencana keberangkatan kelompok karena ancaman fisik. Ia tidak mengetahui identitas atasan penghubung atau tujuan akhir penerima. Pengakuan membuktikan tindakan yang diakui Bagus; ia tidak membuktikan seluruh struktur jaringan atau menghubungkan Bagus dengan serangan B11/pencurian B19.
+
+
+
+## SCENE-CARD-EXPANSION-005 — INF-05 B22 oral testimony
+
+- `INF-05` tetap kategori informasi/kesaksian lisan pada Bab 22, bukan surat, catatan, rekaman, atau benda yang berpindah.
+- Tidak dibuat MSG baru atau Custody ID hanya karena Mbah berbicara.
+- Substansi proposisi, jalur pertemuan, siapa yang hadir, dan waktu/lokasi wawancara tetap OPEN sampai diputuskan dalam patch isi/akses.
+- Batas: Mbah menyampaikan hanya pengalaman/cerita yang benar-benar ia miliki; pendengar hanya mengetahui bagian yang didengar langsung.
+- `MSG-005` adalah jalur terpisah setelah pertemuan: Bagus membocorkan rencana perjalanan karena ancaman. Jangan campur isi MSG-005 dengan kesaksian Mbah.

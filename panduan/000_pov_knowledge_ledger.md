@@ -667,3 +667,15 @@ Detail akses, sumber, dan batas inferensi mengikuti matriks tokoh pada TEMPORAL-
 - **Jatmika, B16:** melihat torehan pendek sekunder pada tanda pohon tua dan arah visualnya ke jalur menurun/sumber air lama. Pengetahuannya hanya berupa kemungkinan penanda lokasi; ia belum tahu itu sumur atau tempat penyimpanan.
 - **Jatmika, B20-S01:** mengingat tanda tersebut dan menguji jalur bersama Sekar. Ia boleh menyimpulkan jalur mencapai sumur yang ia periksa, tetapi tidak boleh menyimpulkan siapa yang membuat tanda atau menaruh EV-11.
 - **Sekar, B20:** mengetahui jalur dan penemuan melalui kehadiran/observasi langsung; tidak membaca fragmen. Isi EV-11 tetap hanya diketahui Jatmika kecuali ada adegan pembacaan lisan yang disahkan terpisah.
+
+
+## SCENE-CARD-EXPANSION-005 — B22 knowledge boundary
+
+| Tokoh | Yang boleh diketahui | Sumber | Yang belum boleh diketahui |
+|---|---|---|---|
+| Mbah Kertawana | Pengalaman pribadi dan cerita yang benar-benar ia terima; detail yang masih diingat | SRC-MEM / SRC-HEARSAY, harus dipilah per proposisi | Isi lengkap arsip, EV-11, EV-09, identitas pencuri, teori Jatmika yang tidak disampaikan |
+| Jatmika | Ucapan Mbah yang ia dengar; perbedaan yang ia amati terhadap catatan yang benar-benar ia akses | SRC-WIT / INF-05 | Bahwa Mbah salah/berbohong; bahwa arsip pasti salah; detail yang tidak diucapkan |
+| Sekar | Hanya bagian kesaksian yang ia dengar langsung jika kehadirannya ditetapkan | SRC-WIT bila hadir | Isi percakapan privat Jatmika–Mbah bila tidak hadir |
+| Bagus | Rencana keberangkatan yang ia dengar dan yang kemudian ia bocorkan karena ancaman | MSG-005 | Isi kesaksian Mbah, EV-11, seluruh rencana kelompok, identitas atasan penghubung |
+
+**Pagar:** B22 tidak menetapkan kebenaran final. Setiap proposisi WIT-B22 harus diberi sumber ingatan, kondisi pengamatan, jarak waktu, tingkat keyakinan, dan bukti silang. ID WIT-B22 adalah ID kerja, bukan Evidence/Message ID.
