@@ -682,3 +682,28 @@ B23: Bagus membocorkan secara lisan rencana kelompok meninggalkan lokasi Mbah Ke
 - B20 menguji ulang petunjuk tersebut; ia tidak berasal dari EV-06, CL-10, CL-12, EV-09, atau EV-10.
 - Isi EV-11 tetap terbatas pada `“… watu cacah ing punggung tanah …”`.
 - B21 hanya memiliki handoff investigatif. Route Ledger menahan rute fisik karena titik awal/akhir, moda, jarak, durasi, medan, dan jangkar waktu belum tersedia.
+
+
+## SCENE-CERTIFICATION-AUDIT-005 / B21-LOCATION-RESOLUTION-001
+
+- B20-S01–S03 telah dinyatakan `CERTIFIED FOR DRAFTING — BOUNDED FIC-R STAGING`, dengan sumber lead CL-14 yang ditanam pada B16, custody EV-11/CU-015, CE-008, CA-009, dan batas pembacaan yang konsisten.
+- B20 tidak mengungkap provenance EV-11, identitas penempat, riwayat akses sumur, atau kaitan dengan pencurian B19.
+- Banjarmangu hanya menjadi kawasan referensi investigasi B21; tidak ada lokasi pembanding fisik yang disahkan.
+- B21 belum route-certified. Jangan menetapkan Mbah Kertawana atau PT-008 sebagai tujuan tanpa dasar tambahan.
+
+
+## B21-LOCATION-SEED-DECISION-002 / B21-ROUTE-RESOLUTION-002
+
+- Lokasi pembanding B21 ditetapkan sebagai `LOC-B21-01 — Pematang Watu Cacah`, lokasi mikro fiktif pada punggung/pematang lahan garapan di kawasan referensi Banjarmangu (`FIC-R`).
+- EV-11 hanya memberi dorongan hipotesis topografis; tidak menyebut nama lokasi. Jatmika dan Sekar menguji pembanding visual, bukan mengautentikasi EV-11.
+- Akses dilakukan dengan meminta izin penggarap anonim dan mengamati batu dari batas lahan. Tidak ada penggalian, pemindahan, pengambilan benda, atau Evidence ID baru.
+- RT-008 menghubungkan WELL-B20-01 (kaki lereng) dengan LOC-B21-01 (punggung lahan), berjalan kaki 2,5–3,5 km selama 1,5–2,5 jam (`FIC-R`).
+- B22/Mbah Kertawana tetap bab berikutnya; lokasi B22 tidak ditetapkan melalui lokasi B21.
+
+
+## SCENE-CARD-EXPANSION-004 — B21 three-scene structure
+
+- **B21-S01:** hipotesis EV-11 menjadi keputusan mencari pembanding di LOC-B21-01; fragmen tidak menyebut nama lokasi.
+- **B21-S02:** Jatmika dan Sekar menempuh RT-008 dengan berjalan kaki; EV-11 tetap di bawah custody Jatmika.
+- **B21-S03:** setelah izin penggarap anonim, keduanya mengamati batu dari batas lahan. Batu bukan EV dan bukan autentikasi.
+- Exit B21 mengarah pada kebutuhan menguji hipotesis lewat kesaksian B22. Lokasi/waktu B22 tetap mengikuti Character Matrix dan Timeline; tidak dipindahkan ke LOC-B21-01.

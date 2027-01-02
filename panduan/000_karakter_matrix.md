@@ -568,3 +568,14 @@ Urutan sinkronisasi minimum:
 ### WELL-B20-01 — batas regional
 
 Untuk kesinambungan B20–B21, sumur fiktif WELL-B20-01 ditempatkan pada kaki lereng kawasan cerita Banjarmangu (`FIC-R`). Ini tidak menetapkan alamat, desa, koordinat, pemilik, akses historis, atau riwayat penempatan EV-11.
+
+
+## SCENE-CARD-EXPANSION-004 — B21: akses per scene
+
+| Scene | Jatmika | Sekar | Penggarap anonim |
+|---|---|---|---|
+| B21-S01 | Membawa EV-11; menyusun hipotesis dan memilih pembanding | Mengetahui tujuan yang dijelaskan; membantu menguji akses | Belum hadir |
+| B21-S02 | Membawa EV-11 sepanjang RT-008; tidak membuka paket | Berjalan bersama; membantu orientasi dan mengingatkan pijakan | Belum hadir |
+| B21-S03 | Mengamati batu dari batas setelah izin; tidak mengambil/memindahkan | Meminta izin dan mengamati bersama; tidak membaca EV-11 | Memberi izin situasional untuk pengamatan visual terbatas saja |
+
+**Batas pengetahuan:** Jatmika dan Sekar tidak mengetahui pembuat, umur, atau fungsi historis batu. Penggarap anonim tidak memberi kesaksian tentang EV-11 atau sejarah batu. Tidak ada akses baru bagi Bagus, Ki Wirasentika, atau Mbah Kertawana. B22 tetap memakai lokasi dan akses Mbah Kertawana yang ditetapkan terpisah.

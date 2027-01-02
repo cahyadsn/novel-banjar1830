@@ -1122,3 +1122,12 @@ Sumber pemerintah dan kajian geografi menggambarkan Banjarmangu sebagai kawasan 
 `RT-008 = NARRATIVE FEASIBLE — FIC-R ONLY`.
 
 B21 kini memiliki titik awal, titik akhir fiktif, moda, rentang jarak, durasi, dan risiko yang cukup untuk drafting. RT-008 tidak boleh dikutip sebagai rute historis terverifikasi, tidak memiliki koordinat, dan tidak membuktikan lokasi penanda batu nyata.
+
+
+## SCENE-CARD-EXPANSION-004 — pemakaian RT-008 pada B21
+
+- B21-S01 menggunakan RT-008 sebagai keputusan perjalanan dari WELL-B20-01 ke LOC-B21-01.
+- B21-S02 menampilkan lintasan berjalan kaki, tanjakan, pijakan tidak rata, jeda, dan custody EV-11 tetap pada Jatmika.
+- B21-S03 berlangsung di tepi lahan LOC-B21-01 setelah izin situasional penggarap anonim; tidak ada perluasan rute atau titik geografis baru.
+- Rentang 2,5–3,5 km dan 1,5–2,5 jam adalah angka dramaturgis FIC-R. Tidak boleh diubah menjadi ETA kalender tanpa Timeline patch.
+- RT-008 tidak menghubungkan LOC-B21-01 ke lokasi Mbah Kertawana/B22.

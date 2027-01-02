@@ -466,3 +466,20 @@ MSG-002 hanya memiliki waktu penerimaan 2 Mei 08.30; MSG-001 hanya memiliki wakt
 - **B16:** dalam pemeriksaan tanda pohon tua, Jatmika melihat torehan pendek sekunder yang menghadap jalur menurun ke sumber air lama di kaki lereng. Ia mencatatnya sebagai kemungkinan penanda lokasi; belum mengidentifikasi sumur atau isi yang mungkin tersimpan. `FIC-R`.
 - **B20:** Jatmika mengingat dan menguji petunjuk visual B16 bersama Sekar, lalu menemukan `WELL-B20-01`. Waktu penempatan paket EV-11 tetap UNKNOWN.
 - **B21:** perjalanan antartempat belum memiliki titik awal/akhir dan jangkar waktu. Hanya keputusan/persiapan mencari pembanding di bentang tinggi yang boleh ditulis sampai route resolution lanjutan.
+
+
+## B21-LOCATION-SEED-DECISION-002 / RT-008 — addendum urutan
+
+- Setelah B20-S03, Jatmika dan Sekar memutuskan mencari pembanding topografis di `LOC-B21-01 — Pematang Watu Cacah` (`FIC-R`) pada kawasan cerita Banjarmangu.
+- Perjalanan dimulai dari `WELL-B20-01` di kaki lereng dan mengikuti RT-008. Jarak 2,5–3,5 km dan durasi 1,5–2,5 jam adalah rentang dramaturgis, bukan waktu kalender atau rute historis.
+- Tanggal dan jam keberangkatan/kedatangan B21 tetap OPEN. Urutan bab B20 → B21 → B22 tidak berubah.
+- Tidak ada jangkar waktu baru untuk Mbah Kertawana atau B22.
+
+
+## SCENE-CARD-EXPANSION-004 — urutan B21 tanpa jam absolut
+
+1. Setelah B20, Jatmika dan Sekar memutuskan mencari pembanding di LOC-B21-01.
+2. Mereka berjalan mengikuti RT-008; durasi dramaturgis 1,5–2,5 jam termasuk jeda dan izin.
+3. Mereka mengamati batu dari batas lahan setelah izin penggarap anonim.
+4. B21 berakhir dengan kebutuhan menguji hipotesis melalui kesaksian B22.
+5. Tidak ada jam tiba, tanggal baru, atau klaim bahwa B22 berlangsung di lokasi B21. Urutan bab tetap B20 → B21 → B22.

@@ -1748,14 +1748,76 @@ Kartu di bawah merupakan pemecahan individual tingkat kerja. Detail yang belum d
 
 ### B21 — Jejak Menuju Pegunungan
 
-**Lokasi:** `LOC-B21-01 — Pematang Watu Cacah`, lokasi mikro fiktif pada punggung/pematang lahan garapan di kawasan referensi Banjarmangu (`FIC-R`). Bukan situs arkeologi, punden, atau toponim historis.
+**Status:** `EXPANDED — READY FOR CERTIFICATION / FIC-R`  
+**Lokasi:** `LOC-B21-01 — Pematang Watu Cacah`, lokasi mikro fiktif pada punggung/pematang lahan garapan di kawasan referensi Banjarmangu.  
+**Rute:** `RT-008`, `WELL-B20-01` → `LOC-B21-01`, berjalan kaki (`MD-01`), jarak dramaturgis 2,5–3,5 km, durasi 1,5–2,5 jam termasuk orientasi, jeda, dan permintaan izin. Tidak ada jam kalender absolut.  
+**POV:** Jatmika terbatas; informasi Sekar hanya masuk melalui dialog/perilaku yang dapat diamati.  
+**Kustodi:** EV-11/CU-015 tetap dibawa Jatmika dalam paket tertutup; tidak dibuka ulang, diserahkan, atau dibaca Sekar.  
+**Label:** lokasi, jalur, penggarap, dan batu pembanding adalah FIC-R, bukan klaim sejarah.
 
-**Rute:** `RT-008`, dari `WELL-B20-01` di kaki lereng menuju `LOC-B21-01`; berjalan kaki (`MD-01`), jarak dramaturgis 2,5–3,5 km, durasi 1,5–2,5 jam termasuk orientasi/jeda/permintaan izin. Tanggal dan jam kalender tetap OPEN.
+#### B21-S01 — Menyusun Perjalanan
 
-- **B21-S01 — Menyusun Perjalanan:** Jatmika dan Sekar membandingkan satu-satunya gugus kata EV-11 dengan kebutuhan mencari pembanding penanda batu. Mereka memilih Pematang Watu Cacah berdasarkan hipotesis topografis, bukan karena fragmen menyebut nama tempat. Rute mengikuti RT-008.
-- **B21-S02 — Perjalanan dan Kerja Sama:** Mereka berjalan dari kaki lereng menuju punggung lahan. Tanjakan, tanah tidak rata, dan jeda memperlambat perjalanan. Jatmika membawa EV-11 dalam custody; Sekar tidak membaca atau memegang paket.
-- **B21-S03 — Konsekuensi Perjalanan:** Mereka meminta izin kepada penggarap anonim dan hanya mengamati batu tetap di batas lahan dari tepi. Batu menjadi pembanding visual/topografis, bukan bukti autentikasi EV-11; tidak disentuh, dipindahkan, atau diambil. Exit: pertanyaan tentang makna penanda tetap terbuka dan mendorong pemeriksaan kesaksian B22.
-- **Status:** `READY FOR DRAFTING — FIC-R ROUTE`; bukan sertifikasi rute historis.
+- **Fungsi dramatik:** mengubah pembacaan awal EV-11 menjadi hipotesis yang dapat diuji, tanpa mengubahnya menjadi kepastian.
+- **Tujuan Jatmika:** mencari pembanding visual/topografis untuk frasa “… watu cacah ing punggung tanah …”.
+- **Tujuan Sekar:** membantu menguji kelayakan tujuan dan akses secara praktis; ia tidak menafsirkan fragmen sebagai ahli atau mengaku mengenal lokasi.
+- **Lokasi/waktu:** titik keberangkatan `WELL-B20-01`, setelah peristiwa B20; tanggal dan jam tetap OPEN.
+- **Blocking awal:** Jatmika menjaga paket EV-11 tetap bersama dirinya. Sekar berada di sisi Jatmika dan meninjau jalur kaki yang telah ditetapkan secara fiktif.
+- **Pemicu:** gugus kata EV-11 yang terbaca Jatmika pada B20-S03, ditambah hipotesis catatan batas/tanah yang masih provisional.
+- **Beat:**
+  1. Jatmika mengulang hanya frasa yang telah disahkan; tidak menambahkan kata yang tidak terbaca.
+  2. Ia membedakan “pembanding” dari “identifikasi”: lokasi yang dipilih tidak disebut secara eksplisit dalam fragmen.
+  3. Sekar mempertanyakan apakah batu di punggung lahan bisa diamati tanpa melanggar hak penggarap.
+  4. Mereka memutuskan menuju `LOC-B21-01` melalui RT-008 dan meminta izin sebelum mengamati.
+- **Akses/props:** EV-11 tetap dalam custody Jatmika; tidak ada peta baru, surat, alat modern, atau bukti baru.
+- **Pengetahuan POV:** Jatmika mengetahui hipotesisnya; Sekar mengetahui tujuan pencarian yang disampaikan kepadanya. Keduanya belum tahu siapa pembuat batu, umurnya, atau fungsinya.
+- **Hambatan:** petunjuk tidak menyebut nama tempat; pemilihan Pematang Watu Cacah adalah keputusan investigatif fiktif, bukan deduksi pasti.
+- **Exit beat:** keduanya memulai perjalanan dengan status hipotesis, bukan keyakinan bahwa lokasi tersebut pasti benar.
+
+#### B21-S02 — Perjalanan dan Kerja Sama
+
+- **Fungsi dramatik:** menguji kerja sama dan memperlihatkan biaya fisik perjalanan tanpa menambah kejadian misteri yang tidak didukung.
+- **Lokasi:** koridor RT-008 dari kaki lereng menuju punggung lahan; segmen tanah tidak rata dan tanjakan ringan-menengah dalam rekonstruksi fiktif.
+- **Blocking:** Jatmika membawa EV-11 dekat tubuhnya; Sekar berjalan berdampingan atau sedikit di depan ketika memeriksa pijakan. Tidak ada pemisahan yang membuat custody tidak terpantau.
+- **Beat:**
+  1. Mereka meninggalkan area sumur dan mengikuti jalur kaki yang telah dipilih.
+  2. Tanjakan dan tanah tidak rata memaksa tempo berjalan stabil; jeda singkat digunakan untuk orientasi dan memulihkan napas.
+  3. Jatmika menolak membuka paket di perjalanan; Sekar tidak meminta atau mengambilnya.
+  4. Percakapan menguji perbedaan antara petunjuk tertulis dan kesimpulan yang ingin mereka tarik.
+  5. Mereka tiba di tepi lahan garapan, bukan langsung memasuki petak.
+- **Rute/waktu:** RT-008; 2,5–3,5 km dan 1,5–2,5 jam termasuk jeda/izin. Angka adalah rentang dramaturgis FIC-R. Jangan menambahkan ETA absolut.
+- **Risiko:** tanah licin bila basah; cuaca tidak ditetapkan. Tidak ada penyeberangan sungai yang ditampilkan.
+- **Akses:** tidak ada hak akses otomatis. Mereka berhenti di batas lahan dan mencari penggarap untuk meminta izin.
+- **Pengetahuan POV:** pengalaman medan hanya memberi informasi tentang kesulitan jalur, bukan tentang umur/fungsi batu atau riwayat sumur.
+- **Custody:** EV-11/CU-015 tetap bersama Jatmika; Sekar tidak menjadi kustodian dan tidak membaca isi.
+- **Exit beat:** mereka mencapai batas lahan dan menunda pemeriksaan sampai izin diperoleh.
+
+#### B21-S03 — Pembanding di Pematang
+
+- **Fungsi dramatik:** memberi pembanding konkret, tetapi mempertahankan ketidakpastian isi EV-11 dan sejarah batu.
+- **Lokasi:** tepi petak lahan di `LOC-B21-01 — Pematang Watu Cacah`.
+- **Tokoh hadir:** Jatmika, Sekar, dan seorang penggarap anonim yang hanya berfungsi memberi izin situasional; tidak diberi nama, latar, atau pengetahuan rahasia.
+- **Blocking:** Sekar menyampaikan permintaan dengan sopan; Jatmika menjelaskan bahwa mereka hanya ingin mengamati batu dari batas. Penggarap mengizinkan pengamatan terbatas. Ketiganya tetap di tepi lahan; batu tidak disentuh.
+- **Beat:**
+  1. Penggarap menanyakan maksud kedatangan; Sekar menjelaskan tujuan secara terbatas tanpa mengungkap isi dokumen rahasia.
+  2. Setelah izin, Jatmika dan Sekar mengamati batu tetap yang berada pada punggung/batas dua petak.
+  3. Jatmika membandingkan bentuk dan posisinya dengan hipotesis “watu cacah ing punggung tanah”, tetapi tidak menyatakan kecocokan sebagai bukti.
+  4. Sekar mengingatkan bahwa kemiripan visual tidak memberi tahu siapa yang meletakkan batu atau kapan.
+  5. Mereka tidak menggali, menyentuh, mengukur dengan alat modern, memindahkan, atau mengambil sampel.
+- **Akses:** izin hanya untuk pengamatan visual dari batas; tidak menjadi akses permanen dan tidak memberi hak atas lahan.
+- **Props/evidence:** batu tetap merupakan fitur lokasi FIC-R, bukan EV. EV-11 tetap paket terpisah dalam custody Jatmika.
+- **POV:** Jatmika dan Sekar hanya mengetahui apa yang mereka lihat dan dengar langsung. Penggarap tidak mengonfirmasi sejarah atau hubungan batu dengan fragmen.
+- **Hambatan/hasil:** pembanding mempersempit pertanyaan, tetapi tidak mengautentikasi EV-11, S-01, Serat Watu Lembu, atau lokasi asal paket.
+- **Exit beat:** mereka menyadari perlu membandingkan temuan visual dengan kesaksian manusia yang relevan. Ini menjadi dorongan menuju B22, tetapi B21 tidak menetapkan lokasi pertemuan, waktu, atau isi kesaksian Mbah Kertawana.
+- **Status:** `READY FOR DRAFTING — FIC-R ROUTE / LIMITED ACCESS`.
+
+#### Kontinuitas B20 → B21 → B22
+
+- **B20 → B21:** satu-satunya dasar motivasi adalah gugus kata EV-11 yang dibaca Jatmika. Lokasi B21 dipilih sebagai pembanding fiktif; fragmen tidak menyebut nama tempat.
+- **Custody:** EV-11/CU-015 tetap di tangan Jatmika sepanjang B21. Tidak ada transfer custody atau akses baca baru.
+- **B21 → B22:** B21 berakhir dengan kebutuhan menguji hipotesis melalui kesaksian. B22 tetap mengikuti Character Matrix untuk identitas, lokasi, dan akses Mbah Kertawana; jangan menganggap penggarap anonim adalah Mbah Kertawana atau menganggap B22 berlangsung di LOC-B21-01.
+- **Batas waktu:** RT-008 memiliki durasi dramaturgis, tetapi tidak menetapkan jam tiba atau jeda antarhari. Sinkronkan waktu B22 sebelum memberi jam absolut.
+- **Batas misteri:** EV-09 tetap `MISSING`; EV-10 tetap terpisah; identitas pencuri/pembuat tiruan tetap UNKNOWN.
+
 
 ### B22 — Kesaksian Mbah Kertawana
 - **B22-S01 — Pertemuan Saksi:** Usia, lokasi, dan akses saksi mengikuti Character Matrix; jangan mengarang riwayat melihat.
@@ -2247,9 +2309,9 @@ Semua detail tata ruang mikro yang tidak tercatat dalam ledger diberi label **`S
 - Exit ke B21 hanya berupa pertanyaan investigatif menuju pembanding di kawasan tinggi; bukan rute atau tujuan geografis yang sudah ditetapkan.
 - Status: `CONTENT BOUNDED / SCENE HELD — P0 LEAD SOURCE`.
 
-### B21 — Jejak Menuju Pegunungan
-- Handoff tematik dari gugus kata EV-11 dapat memotivasi pencarian penanda batu di bentang tinggi.
-- Tujuan, titik awal/akhir, rute, moda, jarak, durasi, dan kelayakan tetap OPEN. Jangan menganggap lokasi Mbah Kertawana sebagai tujuan tanpa dukungan terpisah.
+### B21 — catatan pra-resolusi (SUPERSEDED)
+- Handoff tematik EV-11 pernah hanya berupa hipotesis umum; status tujuan/rute OPEN pada tahap tersebut.
+- Catatan ini digantikan oleh `SCENE-CARD-EXPANSION-004` setelah LOC-B21-01 dan RT-008 diputuskan. Larangan menetapkan lokasi Mbah Kertawana sebagai tujuan tetap berlaku.
 
 
 ## B20-LEAD-SOURCE-DECISION-003 — integrasi seed CL-14
@@ -2269,10 +2331,9 @@ Semua detail tata ruang mikro yang tidak tercatat dalam ledger diberi label **`S
 - EV-11/CU-015, CE-008, CA-009, pembaca tunggal Jatmika, dan batas isi fragmen tidak berubah.
 - Status B20: `LEAD SOURCE DECIDED — FIC-R`; provenance EV-11 tetap UNKNOWN.
 
-### B21 — Jejak Menuju Pegunungan
-- Handoff isi EV-11 hanya memotivasi pencarian pembanding penanda batu di bentang tinggi.
-- Tidak ada rute fisik yang disahkan. B21 hanya boleh menampilkan keputusan/persiapan pencarian sampai titik awal/akhir dan jangkar waktu tersedia.
-- Jangan menetapkan Mbah Kertawana sebagai tujuan perjalanan.
+### B21 — catatan pra-resolusi (SUPERSEDED)
+- Handoff isi EV-11 dan status rute OPEN merupakan keadaan sebelum `B21-LOCATION-SEED-DECISION-002` dan `B21-ROUTE-RESOLUTION-002`.
+- Digantikan oleh `SCENE-CARD-EXPANSION-004`; larangan menganggap Mbah Kertawana sebagai tujuan B21 tetap berlaku.
 
 
 ## SCENE-CERTIFICATION-AUDIT-005 — keputusan B20
@@ -2386,3 +2447,78 @@ Sumber pemerintah dan kajian geografi menggambarkan Banjarmangu sebagai kawasan 
 `RT-008 = NARRATIVE FEASIBLE — FIC-R ONLY`.
 
 B21 kini memiliki titik awal, titik akhir fiktif, moda, rentang jarak, durasi, dan risiko yang cukup untuk drafting. RT-008 tidak boleh dikutip sebagai rute historis terverifikasi, tidak memiliki koordinat, dan tidak membuktikan lokasi penanda batu nyata.
+
+
+## SCENE-CARD-EXPANSION-004 — B21
+
+### B21 — Jejak Menuju Pegunungan
+
+**Status:** `EXPANDED — READY FOR CERTIFICATION / FIC-R`  
+**Lokasi:** `LOC-B21-01 — Pematang Watu Cacah`, lokasi mikro fiktif pada punggung/pematang lahan garapan di kawasan referensi Banjarmangu.  
+**Rute:** `RT-008`, `WELL-B20-01` → `LOC-B21-01`, berjalan kaki (`MD-01`), jarak dramaturgis 2,5–3,5 km, durasi 1,5–2,5 jam termasuk orientasi, jeda, dan permintaan izin. Tidak ada jam kalender absolut.  
+**POV:** Jatmika terbatas; informasi Sekar hanya masuk melalui dialog/perilaku yang dapat diamati.  
+**Kustodi:** EV-11/CU-015 tetap dibawa Jatmika dalam paket tertutup; tidak dibuka ulang, diserahkan, atau dibaca Sekar.  
+**Label:** lokasi, jalur, penggarap, dan batu pembanding adalah FIC-R, bukan klaim sejarah.
+
+#### B21-S01 — Menyusun Perjalanan
+
+- **Fungsi dramatik:** mengubah pembacaan awal EV-11 menjadi hipotesis yang dapat diuji, tanpa mengubahnya menjadi kepastian.
+- **Tujuan Jatmika:** mencari pembanding visual/topografis untuk frasa “… watu cacah ing punggung tanah …”.
+- **Tujuan Sekar:** membantu menguji kelayakan tujuan dan akses secara praktis; ia tidak menafsirkan fragmen sebagai ahli atau mengaku mengenal lokasi.
+- **Lokasi/waktu:** titik keberangkatan `WELL-B20-01`, setelah peristiwa B20; tanggal dan jam tetap OPEN.
+- **Blocking awal:** Jatmika menjaga paket EV-11 tetap bersama dirinya. Sekar berada di sisi Jatmika dan meninjau jalur kaki yang telah ditetapkan secara fiktif.
+- **Pemicu:** gugus kata EV-11 yang terbaca Jatmika pada B20-S03, ditambah hipotesis catatan batas/tanah yang masih provisional.
+- **Beat:**
+  1. Jatmika mengulang hanya frasa yang telah disahkan; tidak menambahkan kata yang tidak terbaca.
+  2. Ia membedakan “pembanding” dari “identifikasi”: lokasi yang dipilih tidak disebut secara eksplisit dalam fragmen.
+  3. Sekar mempertanyakan apakah batu di punggung lahan bisa diamati tanpa melanggar hak penggarap.
+  4. Mereka memutuskan menuju `LOC-B21-01` melalui RT-008 dan meminta izin sebelum mengamati.
+- **Akses/props:** EV-11 tetap dalam custody Jatmika; tidak ada peta baru, surat, alat modern, atau bukti baru.
+- **Pengetahuan POV:** Jatmika mengetahui hipotesisnya; Sekar mengetahui tujuan pencarian yang disampaikan kepadanya. Keduanya belum tahu siapa pembuat batu, umurnya, atau fungsinya.
+- **Hambatan:** petunjuk tidak menyebut nama tempat; pemilihan Pematang Watu Cacah adalah keputusan investigatif fiktif, bukan deduksi pasti.
+- **Exit beat:** keduanya memulai perjalanan dengan status hipotesis, bukan keyakinan bahwa lokasi tersebut pasti benar.
+
+#### B21-S02 — Perjalanan dan Kerja Sama
+
+- **Fungsi dramatik:** menguji kerja sama dan memperlihatkan biaya fisik perjalanan tanpa menambah kejadian misteri yang tidak didukung.
+- **Lokasi:** koridor RT-008 dari kaki lereng menuju punggung lahan; segmen tanah tidak rata dan tanjakan ringan-menengah dalam rekonstruksi fiktif.
+- **Blocking:** Jatmika membawa EV-11 dekat tubuhnya; Sekar berjalan berdampingan atau sedikit di depan ketika memeriksa pijakan. Tidak ada pemisahan yang membuat custody tidak terpantau.
+- **Beat:**
+  1. Mereka meninggalkan area sumur dan mengikuti jalur kaki yang telah dipilih.
+  2. Tanjakan dan tanah tidak rata memaksa tempo berjalan stabil; jeda singkat digunakan untuk orientasi dan memulihkan napas.
+  3. Jatmika menolak membuka paket di perjalanan; Sekar tidak meminta atau mengambilnya.
+  4. Percakapan menguji perbedaan antara petunjuk tertulis dan kesimpulan yang ingin mereka tarik.
+  5. Mereka tiba di tepi lahan garapan, bukan langsung memasuki petak.
+- **Rute/waktu:** RT-008; 2,5–3,5 km dan 1,5–2,5 jam termasuk jeda/izin. Angka adalah rentang dramaturgis FIC-R. Jangan menambahkan ETA absolut.
+- **Risiko:** tanah licin bila basah; cuaca tidak ditetapkan. Tidak ada penyeberangan sungai yang ditampilkan.
+- **Akses:** tidak ada hak akses otomatis. Mereka berhenti di batas lahan dan mencari penggarap untuk meminta izin.
+- **Pengetahuan POV:** pengalaman medan hanya memberi informasi tentang kesulitan jalur, bukan tentang umur/fungsi batu atau riwayat sumur.
+- **Custody:** EV-11/CU-015 tetap bersama Jatmika; Sekar tidak menjadi kustodian dan tidak membaca isi.
+- **Exit beat:** mereka mencapai batas lahan dan menunda pemeriksaan sampai izin diperoleh.
+
+#### B21-S03 — Pembanding di Pematang
+
+- **Fungsi dramatik:** memberi pembanding konkret, tetapi mempertahankan ketidakpastian isi EV-11 dan sejarah batu.
+- **Lokasi:** tepi petak lahan di `LOC-B21-01 — Pematang Watu Cacah`.
+- **Tokoh hadir:** Jatmika, Sekar, dan seorang penggarap anonim yang hanya berfungsi memberi izin situasional; tidak diberi nama, latar, atau pengetahuan rahasia.
+- **Blocking:** Sekar menyampaikan permintaan dengan sopan; Jatmika menjelaskan bahwa mereka hanya ingin mengamati batu dari batas. Penggarap mengizinkan pengamatan terbatas. Ketiganya tetap di tepi lahan; batu tidak disentuh.
+- **Beat:**
+  1. Penggarap menanyakan maksud kedatangan; Sekar menjelaskan tujuan secara terbatas tanpa mengungkap isi dokumen rahasia.
+  2. Setelah izin, Jatmika dan Sekar mengamati batu tetap yang berada pada punggung/batas dua petak.
+  3. Jatmika membandingkan bentuk dan posisinya dengan hipotesis “watu cacah ing punggung tanah”, tetapi tidak menyatakan kecocokan sebagai bukti.
+  4. Sekar mengingatkan bahwa kemiripan visual tidak memberi tahu siapa yang meletakkan batu atau kapan.
+  5. Mereka tidak menggali, menyentuh, mengukur dengan alat modern, memindahkan, atau mengambil sampel.
+- **Akses:** izin hanya untuk pengamatan visual dari batas; tidak menjadi akses permanen dan tidak memberi hak atas lahan.
+- **Props/evidence:** batu tetap merupakan fitur lokasi FIC-R, bukan EV. EV-11 tetap paket terpisah dalam custody Jatmika.
+- **POV:** Jatmika dan Sekar hanya mengetahui apa yang mereka lihat dan dengar langsung. Penggarap tidak mengonfirmasi sejarah atau hubungan batu dengan fragmen.
+- **Hambatan/hasil:** pembanding mempersempit pertanyaan, tetapi tidak mengautentikasi EV-11, S-01, Serat Watu Lembu, atau lokasi asal paket.
+- **Exit beat:** mereka menyadari perlu membandingkan temuan visual dengan kesaksian manusia yang relevan. Ini menjadi dorongan menuju B22, tetapi B21 tidak menetapkan lokasi pertemuan, waktu, atau isi kesaksian Mbah Kertawana.
+- **Status:** `READY FOR DRAFTING — FIC-R ROUTE / LIMITED ACCESS`.
+
+#### Kontinuitas B20 → B21 → B22
+
+- **B20 → B21:** satu-satunya dasar motivasi adalah gugus kata EV-11 yang dibaca Jatmika. Lokasi B21 dipilih sebagai pembanding fiktif; fragmen tidak menyebut nama tempat.
+- **Custody:** EV-11/CU-015 tetap di tangan Jatmika sepanjang B21. Tidak ada transfer custody atau akses baca baru.
+- **B21 → B22:** B21 berakhir dengan kebutuhan menguji hipotesis melalui kesaksian. B22 tetap mengikuti Character Matrix untuk identitas, lokasi, dan akses Mbah Kertawana; jangan menganggap penggarap anonim adalah Mbah Kertawana atau menganggap B22 berlangsung di LOC-B21-01.
+- **Batas waktu:** RT-008 memiliki durasi dramaturgis, tetapi tidak menetapkan jam tiba atau jeda antarhari. Sinkronkan waktu B22 sebelum memberi jam absolut.
+- **Batas misteri:** EV-09 tetap `MISSING`; EV-10 tetap terpisah; identitas pencuri/pembuat tiruan tetap UNKNOWN.

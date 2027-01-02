@@ -898,3 +898,30 @@ Dokumen pemilik yang dipropagasi: `000_evidance_register.md`, `000_custody_ledge
 - Mbah Kertawana tidak ditetapkan sebagai tujuan B21 karena lokasi tinggal/pertemuan belum tercatat.
 - PT-008 tetap lokasi B53, bukan B21.
 - Route calculation B21 tetap ditahan sampai titik awal, lokasi pembanding fisik, akses, dan jangkar waktu tersedia.
+
+
+## B21-LOCATION-SEED-DECISION-002 / B21-ROUTE-RESOLUTION-002
+
+**Status:** `APPLIED — FIC-R LOCATION AND NARRATIVE ROUTE`.
+
+- `LOC-B21-01 — Pematang Watu Cacah` dipilih sebagai lokasi pembanding fiktif di kawasan referensi Banjarmangu.
+- `WELL-B20-01` dibatasi sebagai sumur fiktif di kaki lereng kawasan cerita Banjarmangu untuk kesinambungan rute B20–B21.
+- RT-008: berjalan kaki, 2,5–3,5 km, 1,5–2,5 jam termasuk orientasi/jeda/izin; tanggal dan jam kalender tetap OPEN.
+- Scene Card Matrix dan Character Matrix telah menerima detail staging, akses, POV, dan custody.
+- Lokasi mikro, izin penggarap, batu penanda, serta rute adalah FIC-R; tidak boleh diklaim sebagai situs, toponim, atau rute historis.
+- EV-11/CU-015 tetap dalam custody Jatmika; EV-09/CU-013 tetap MISSING; EV-10/CU-014 tetap terpisah.
+- B21 boleh masuk drafting dengan label FIC-R. Sertifikasi rute historis tidak diberikan.
+
+
+## SCENE-CARD-EXPANSION-004 / SCENE-CERTIFICATION-AUDIT-006 — B21
+
+**Status:** `B21 CERTIFIED FOR DRAFTING — FIC-R ROUTE / LIMITED ACCESS`.
+
+- Three individual cards B21-S01–S03 have been expanded with purpose, POV, blocking, beats, access, props, custody, obstacle, and exit.
+- RT-008 is used consistently: WELL-B20-01 → LOC-B21-01; walking; 2.5–3.5 km; 1.5–2.5 hours; all FIC-R.
+- Character Matrix limits access to Jatmika, Sekar, and an unnamed grower who grants observation-only permission.
+- EV-11/CU-015 remains with Jatmika; Sekar does not read or handle the packet.
+- The stone is not collected or made into a new Evidence ID.
+- B22 location/time/access remain separate; B21 only creates a narrative need to test the hypothesis through testimony.
+- Two pre-resolution B21 OPEN notes in the Scene Card Matrix are marked SUPERSEDED to prevent conflicting drafting instructions.
+- Historical route/location claims are not certified.
