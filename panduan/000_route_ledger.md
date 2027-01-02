@@ -1017,3 +1017,108 @@ Ini bukan kegagalan kontinuitas naratif B21; ini adalah penahanan parameter perj
 - Tempat Mbah Kertawana tidak boleh menjadi tujuan B21: lokasi tinggal/pertemuan dan aksesnya belum ditetapkan dalam Character Matrix.
 - PT-008 tetap lokasi pondok singgah fiktif B53, bukan tujuan B21.
 - Tidak dibuat RT-ID, jarak, moda, durasi, ETA, atau koordinat. B21 route calculation tetap blocked.
+
+
+## B21-LOCATION-SEED-DECISION-002
+
+# B21-LOCATION-SEED-DECISION-002 — lokasi pembanding fiktif Banjarmangu
+
+**Status:** `APPLIED — FIC-R LOCATION SELECTED`  
+**Cakupan:** lokasi pembanding B21, akses karakter, dan batas penggunaan geografis.  
+**Acuan:** `000_panduan_utama.md`, `000_riset_sejarah.md`, Master Plot, Scene Card Matrix, Character Matrix, Route Ledger.  
+**Label epistemik:** `FIC-R` untuk lokasi mikro, penanda batu, izin akses, dan jalur adegan. Banjarmangu sebagai kawasan geografis nyata hanya dipakai sebagai konteks topografi umum.
+
+## 1. Dasar kawasan
+
+Banjarmangu dipilih sebagai kawasan referensi karena sudah tercatat di Route Ledger dan Master Plot. Sumber pemerintah menggambarkan wilayah kecamatan sebagai dataran tinggi/perbukitan; laporan daerah juga menegaskan adanya kombinasi zona perbukitan utara dan bagian lembah yang lebih landai. Ini cukup untuk mendukung latar fiktif berupa jalur kaki lereng menuju punggung/pematang lahan, tetapi tidak membuktikan lokasi penanda batu tertentu.
+
+## 2. Keputusan lokasi mikro
+
+- **ID lokasi cerita:** `LOC-B21-01` (ID lokasi fiktif, bukan Evidence ID atau RT-ID).
+- **Nama kerja:** **Pematang Watu Cacah**.
+- **Posisi naratif:** punggung/pematang lahan garapan di kawasan referensi Banjarmangu, pada elevasi relatif lebih tinggi daripada sumur B20.
+- **Bentuk lokasi:** batas dua petak lahan garapan yang bertemu pada punggung tanah; satu batu tetap berfungsi sebagai penanda batas/ukur setempat dalam rekonstruksi fiktif.
+- **Fungsi pembanding:** memberi Jatmika dan Sekar kesempatan membandingkan gagasan “watu cacah ing punggung tanah” dengan bentuk penanda batu pada bentang lahan. Ini pembanding visual/topografis, bukan autentikasi EV-11 atau bukti bahwa batu tersebut sama dengan batu dalam fragmen.
+- **Batas toponim:** “Pematang Watu Cacah” adalah nama kerja internal novel. Jangan menyatakannya sebagai nama desa, situs, punden, tempat keramat, situs arkeologi, atau toponim historis nyata.
+- **Batas objek:** batu tidak diambil, digali, dipindahkan, diberi tanda baru, atau dijadikan EV. Tidak dibuat Evidence ID baru.
+
+## 3. Relasi dengan B20
+
+Untuk membuat rute B21 dapat diuji secara internal, `WELL-B20-01` kini dibatasi sebagai sumur fiktif pada kaki lereng di kawasan cerita Banjarmangu yang sama. Penetapan regional ini adalah keputusan kontinuitas FIC-R; tidak memberi koordinat, desa, riwayat sumur, akses pra-B20, atau provenance EV-11.
+
+Jalur B21 bergerak dari sumur di kaki lereng menuju Pematang Watu Cacah pada punggung lahan. Ini hubungan ruang fiktif untuk kontinuitas novel, bukan klaim jalur 1830-an yang ditemukan dalam sumber sejarah.
+
+## 4. Akses dan karakter
+
+- Jatmika dan Sekar mendekati lokasi melalui jalur kaki yang dipakai warga/penggarap dalam rekonstruksi.
+- Mereka berhenti di tepi lahan dan meminta izin kepada seorang penggarap yang tidak diberi nama. Tidak dibuat tokoh bernama atau riwayat baru.
+- Izin hanya untuk mengamati batu dari batas lahan; tidak memberi hak menggali, memindahkan, mengukur dengan alat modern, atau mengambil sampel.
+- Sekar menggunakan kecakapan sosial dan pengamatan lokal yang sudah menjadi bagian profilnya untuk menyampaikan permintaan secara sopan; ini bukan bukti ia sebelumnya mengenal pemilik lahan.
+- Jatmika memimpin pembandingan teks/hipotesis dengan bentuk lokasi; ia tidak memiliki akses otomatis.
+- Tidak ada peran atau akses baru untuk Ki Wirasentika, Bagus, atau Mbah Kertawana. Lokasi ini bukan rumah/tempat tinggal Mbah Kertawana.
+
+## 5. Pengetahuan dan batas inferensi
+
+- Jatmika mengetahui bahwa satu batu tetap berada pada batas/punggung lahan dan dapat dibandingkan secara visual dengan hipotesis EV-11.
+- Sekar mengetahui hal yang sama melalui pengamatan langsung.
+- Mereka belum mengetahui siapa yang meletakkan batu, kapan, apakah batu itu pernah dipakai menghitung bidang, atau apakah ada hubungan historis dengan EV-11/S-01.
+- Tidak ada kesimpulan bahwa penanda itu membuktikan isi fragmen.
+- EV-11 tetap satu paket komposit EV-11/CU-015 dalam custody Jatmika; tidak dibuka ulang dan tidak diserahkan kepada penggarap.
+- EV-09/CU-013 tetap `MISSING`; EV-10/CU-014 tetap terpisah.
+
+## 6. Keputusan
+
+`B21-LOCATION-SEED-DECISION-002 = APPLIED — LOC-B21-01 / FIC-R`.
+
+Lokasi pembanding fisik kini dipilih untuk kebutuhan cerita. Kelayakan rute diuji terpisah melalui `B21-ROUTE-RESOLUTION-002`. Tidak ada klaim sejarah atau autentikasi bukti yang timbul dari keputusan lokasi ini.
+
+
+## B21-ROUTE-RESOLUTION-002 — RT-008
+
+# B21-ROUTE-RESOLUTION-002 — perjalanan fiktif WELL-B20-01 ke LOC-B21-01
+
+**Status:** `APPLIED — NARRATIVE ROUTE FEASIBLE / FIC-R; NOT HISTORICALLY CERTIFIED`  
+**RT-ID:** `RT-008`  
+**Moda:** `MD-01` — berjalan kaki.  
+**Jangkar waktu:** setelah B20; tanggal kalender dan jam keberangkatan tetap OPEN.
+
+## 1. Titik dan koridor
+
+| Elemen | Keputusan |
+|---|---|
+| Titik awal | `WELL-B20-01`, sumur fiktif di kaki lereng kawasan cerita Banjarmangu |
+| Titik akhir | `LOC-B21-01`, Pematang Watu Cacah, punggung/pematang lahan garapan fiktif |
+| Koridor | jalur kaki dari kaki lereng, mengikuti akses lokal menuju punggung lahan |
+| Titik antara | tidak diberi nama; satu bagian jalur tanah tidak rata dan satu area jeda/orientasi |
+| Moda | berjalan kaki (`MD-01`) |
+| Jarak dramaturgis | `2,5–3,5 km` |
+| Durasi bergerak dan orientasi | `1,5–2,5 jam`, termasuk jeda singkat dan permintaan izin di tepi lahan |
+| ETA/jam kalender | tidak ditetapkan; tanggal dan jam B21 tetap OPEN |
+| Penyeberangan | tidak ada penyeberangan sungai yang ditampilkan; ini bukan klaim tidak ada sungai di kawasan |
+| Medan | jalur kaki menanjak/bergelombang, tanah tidak rata, segmen licin bila basah |
+| Muatan | Jatmika membawa paket EV-11/CU-015 dalam custody pribadi; Sekar tidak mengambil atau membaca fragmen |
+
+## 2. Dasar kelayakan
+
+Sumber pemerintah dan kajian geografi menggambarkan Banjarmangu sebagai kawasan dataran tinggi/perbukitan dengan relief beragam; beberapa bagian berada di zona berbukit dan lereng cukup curam. Karena itu, lintasan fiktif dari kaki lereng ke punggung lahan masuk akal sebagai adegan berjalan kaki, dengan tempo lambat dan risiko pijakan. Angka jarak/durasi di atas adalah asumsi dramaturgis FIC-R, bukan pengukuran peta atau klaim rute 1830-an.
+
+## 3. Uji waktu internal
+
+- Rentang 1,5–2,5 jam cocok untuk lintasan pendek-menengah dengan tanjakan, orientasi, dan berhenti meminta izin.
+- Jangan menggambarkan perjalanan sebagai lari cepat atau perpindahan seketika.
+- Jika adegan membutuhkan kedatangan pada jam tertentu, Timeline harus terlebih dahulu menetapkan waktu keberangkatan yang kompatibel; patch ini tidak menciptakan jam absolut.
+- Tidak ada dasar untuk menyatakan Jatmika dan Sekar tiba sebelum/ sesudah peristiwa B22 pada jam tertentu. Urutan bab tetap B21 sebelum B22.
+
+## 4. Risiko dan blocking
+
+1. Jalur menanjak dan tanah tidak rata memperlambat langkah; Sekar dapat mengingatkan soal pijakan, tanpa berubah menjadi pemandu ahli geologi.
+2. Jika hujan atau tanah basah dipilih saat drafting, durasi dapat bergerak ke ujung atas rentang; cuaca aktual tetap tidak ditetapkan.
+3. Mereka berhenti di tepi lahan, meminta izin, lalu mengamati batu dari batas. Tidak ada akses paksa atau pelanggaran lahan.
+4. Batu tidak disentuh/dipindahkan; tidak ada sampel atau Evidence ID baru.
+5. EV-11 tetap dalam custody Jatmika sepanjang perjalanan. Sekar tidak menjadi kustodian atau pembaca.
+
+## 5. Keputusan akhir
+
+`RT-008 = NARRATIVE FEASIBLE — FIC-R ONLY`.
+
+B21 kini memiliki titik awal, titik akhir fiktif, moda, rentang jarak, durasi, dan risiko yang cukup untuk drafting. RT-008 tidak boleh dikutip sebagai rute historis terverifikasi, tidak memiliki koordinat, dan tidak membuktikan lokasi penanda batu nyata.

@@ -548,3 +548,23 @@ Urutan sinkronisasi minimum:
 - **Ki Wirasentika:** tidak hadir pada serangan B11; jangan beri pengetahuan dini tentang EV-06 atau identitas penyerang.
 - **Penyerang B11, pencuri/pembuat EV-10, penghubung dan pengamat B23:** peran fiktif anonim; tidak diberi nama, biografi, afiliasi spesifik, atau relasi baru sampai ada keputusan/payoff berikutnya.
 
+
+
+---
+
+## LAMPIRAN — AKSES KARAKTER PADA LOKASI B21 (FIC-R)
+
+### LOC-B21-01 — Pematang Watu Cacah
+
+- **Jenis:** lokasi mikro fiktif; punggung/pematang lahan garapan di kawasan referensi Banjarmangu.
+- **Status epistemik:** `FIC-R`; bukan toponim historis, situs arkeologi, punden, atau tempat keramat.
+- **Akses Jatmika:** tidak memiliki hak atau akses otomatis. Ia datang bersama Sekar, menjelaskan tujuan pemeriksaan, dan meminta izin sebelum mengamati batu.
+- **Akses Sekar:** menggunakan kecakapan sosial/pengamatan lokal yang telah menjadi bagian profilnya untuk membantu komunikasi dengan penggarap. Ini tidak berarti ia sudah mengenal penggarap atau pemilik lahan.
+- **Izin:** diberikan secara situasional oleh penggarap anonim hanya untuk mengamati batu dari batas lahan. Tidak ada izin menggali, menyentuh, memindahkan, atau mengambil sampel.
+- **Pengetahuan:** setelah B21, Jatmika dan Sekar sama-sama mengetahui bentuk dan posisi batu yang mereka amati. Mereka tidak mengetahui pembuat, umur, fungsi historis, atau hubungan batu dengan EV-11.
+- **Batas:** tidak ada tokoh bernama baru, hubungan keluarga baru, kepemilikan lahan yang ditetapkan, atau akses permanen yang diberikan kepada tokoh mana pun.
+- **Kustodi:** EV-11 tetap di bawah custody Jatmika; Sekar tidak menjadi kustodian dan tidak membaca fragmen.
+
+### WELL-B20-01 — batas regional
+
+Untuk kesinambungan B20–B21, sumur fiktif WELL-B20-01 ditempatkan pada kaki lereng kawasan cerita Banjarmangu (`FIC-R`). Ini tidak menetapkan alamat, desa, koordinat, pemilik, akses historis, atau riwayat penempatan EV-11.
