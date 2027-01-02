@@ -34,7 +34,7 @@ Pada 1833, **Raden Jatmika** kembali ke kawasan Banjarmangu setelah menerima kab
 Repositori terdiri dari dua direktori utama:
 
 - **`panduan/`** — Dokumen induk, riset sejarah, register/ledger kanonis, matriks karakter, matriks kartu adegan, dan dokumen audit utama (17 file).
-- **`docs/`** — Patch kanonis, resolusi temuan kritis (P0), uji kelayakan rute/waktu, ekspansi Scene Card, dan laporan *regression/certification audit* (41 file).
+- **`docs/`** — Patch kanonis, resolusi temuan kritis (P0), uji kelayakan rute/waktu, ekspansi Scene Card, dan laporan *regression/certification audit* (43 file).
 
 ### 1. Dokumen Induk & Kendali (`panduan/`)
 
@@ -101,12 +101,14 @@ Repositori terdiri dari dua direktori utama:
 - [000_regression_audit_scene_certification_005_b21_location_001.md](docs/000_regression_audit_scene_certification_005_b21_location_001.md)
 - [000_regression_audit_b21_location_seed_route_002.md](docs/000_regression_audit_b21_location_seed_route_002.md)
 - [000_regression_audit_scene_card_expansion_004_certification_006.md](docs/000_regression_audit_scene_card_expansion_004_certification_006.md)
+- [000_regression_audit_scene_card_expansion_005_certification_007.md](docs/000_regression_audit_scene_card_expansion_005_certification_007.md)
 - [000_scene_certification_audit_001.md](docs/000_scene_certification_audit_001.md)
 - [000_scene_certification_audit_002.md](docs/000_scene_certification_audit_002.md)
 - [000_scene_certification_audit_003.md](docs/000_scene_certification_audit_003.md)
 - [000_scene_certification_audit_004.md](docs/000_scene_certification_audit_004.md)
 - [000_scene_certification_audit_005.md](docs/000_scene_certification_audit_005.md)
 - [000_scene_certification_audit_006.md](docs/000_scene_certification_audit_006.md)
+- [000_scene_certification_audit_007.md](docs/000_scene_certification_audit_007.md)
 
 **Ekspansi Scene Card Individual:**
 - [000_scene_card_expansion_001.md](docs/000_scene_card_expansion_001.md)
@@ -198,6 +200,24 @@ flowchart TD
 ## Change Log
 
 Riwayat perubahan di bawah ini disusun berdasarkan catatan commit Git repositori (urut dari terbaru ke terawal).
+
+### 2027-01-02 — `cbc1e66` — SCENE-CARD-EXPANSION-005 — B22
+**Perubahan:** `+313 / -2` baris pada 10 file.
+- **Ditambahkan (`docs/`):**
+  - `docs/000_scene_certification_audit_007.md` (`+76` baris) — Laporan audit sertifikasi adegan tahap 007 (B22).
+  - `docs/000_regression_audit_scene_card_expansion_005_certification_007.md` (`+17` baris) — Laporan *regression audit* untuk ekspansi Scene Card 005 dan sertifikasi 007.
+- **Diperbarui (`panduan/`):**
+  - `panduan/000_scene_card_matrix.md` (`+118` baris)
+  - `panduan/000_karakter_matrix.md` (`+28` baris)
+  - `panduan/000_message_ledger.md` (`+22` baris)
+  - `panduan/000_project_document_control.md` (`+14` baris)
+  - `panduan/000_pov_knowledge_ledger.md` (`+12` baris)
+  - `panduan/000_mystery_ledger.md` (`+10` baris)
+  - `panduan/000_master_plot.md` (`+9` baris)
+  - `panduan/000_timeline.md` (`+9` baris)
+
+### 2027-01-02 — `6a96cd1` — Update README.md (SCENE-CARD-EXPANSION-004 & SCENE-CERTIFICATION-AUDIT-006)
+- Memperbarui dokumentasi repositori dan Change Log hingga `SCENE-CARD-EXPANSION-004 & SCENE-CERTIFICATION-AUDIT-006`.
 
 ### 2027-01-02 — `4b7f6f4` — SCENE-CARD-EXPANSION-004 & SCENE-CERTIFICATION-AUDIT-006
 **Perubahan:** `+325 / -15` baris pada 9 file.
